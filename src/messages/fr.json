@@ -1,22 +1,22 @@
 {
   "Metadata": {
-    "title": "Momento - Glace Artisanale & Desserts",
+    "title": "Momento - Glacier Artisanal & Desserts",
     "description": "MOMENTO - Des desserts givrés artisanaux qui transforment chaque instant en une expérience inoubliable.",
     "home": {
-      "title": "Momento | Glace Artisanale & Desserts Givrés Premium",
+      "title": "Momento | Excellence Artisanale & Desserts Givrés Premium",
       "description": "Découvrez Momento : verrines gourmandes, glaces artisanales et créations givrées uniques. La perfection à chaque bouchée."
     },
     "about": {
-      "title": "Notre Histoire & Nos Valeurs | La Passion Derrière Momento",
-      "description": "De l'artisanat traditionnel à l'innovation créative. Découvrez comment Momento redéfinit les desserts givrés avec qualité et savoir-faire."
+      "title": "Notre Histoire & Nos Valeurs | La Passion Momento",
+      "description": "De l’artisanat traditionnel à l’innovation créative. Découvrez comment Momento redéfinit le dessert avec qualité et savoir-faire."
     },
     "faq": {
       "title": "FAQ & Aide | Vos Questions, Nos Réponses - Momento",
-      "description": "Des questions sur nos ingrédients, nos commandes ou notre savoir-faire ? Trouvez toutes les réponses ici."
+      "description": "Des questions sur nos ingrédients, nos commandes ou notre savoir-faire ? Toutes les réponses sont ici."
     },
     "contact": {
-      "title": "Contact",
-      "description": "Une question, une suggestion ou une douce idée ? Écrivez à Momento."
+      "title": "Contact | Parlons de Gourmandise - Momento",
+      "description": "Contactez l’équipe Momento pour vos événements, partenariats ou simplement pour nous saluer. Nous sommes à votre écoute."
     },
     "becomeClient": {
       "title": "Devenir Partenaire | Grossiste - Momento",
@@ -79,20 +79,20 @@
   },
   "Footer": {
     "joingMomento": "REJOIGNEZ L'EXPÉRIENCE MOMENTO",
-    "textMomento": "Le dessert qui redéfinit vos moments. Rejoignez-nous et restez à jour avec nos créations artisanales et innovations givrées.",
+    "textMomento": "Le dessert qui redéfinit vos moments. Rejoignez-nous pour ne rien manquer de nos créations artisanales et nouveautés glacées.",
     "placeholder": "Votre adresse e-mail",
     "subscribe": "S'abonner",
     "sending": "Envoi en cours...",
-    "failed": "L'abonnement a échoué. Veuillez réessayer plus tard.",
+    "failed": "Échec de l'abonnement. Veuillez réessayer plus tard.",
     "popup": {
-      "title": "MERCI DE VOTRE ABONNEMENT !",
-      "message": "Vous faites maintenant partie de la communauté MOMENTO. Préparez-vous à recevoir nos dernières créations et offres exclusives !",
-      "decorativeText": "BIENTÔT ? ALORS IL Y A UN"
+      "title": "MERCI POUR VOTRE INSCRIPTION !",
+      "message": "Vous faites maintenant partie de la communauté MOMENTO. Préparez-vous à découvrir nos dernières créations et offres exclusives !",
+      "decorativeText": "BIENTÔT ? IL Y A ALORS UN"
     },
     "contact": {
       "heading": "UNE QUESTION ? NOUS AVONS LA RÉPONSE !",
-      "doneTitle": "COMPLÉTÉ : VOTRE DEMANDE EST EN COURS DE TRAITEMENT",
-      "doneMessage": "Nous avons envoyé le formulaire à votre adresse e-mail pour complétion. Soyez assuré que vos réponses seront examinées sous peu. Merci de faire partie de ce voyage passionnant !",
+      "doneTitle": "TERMINÉ : VOTRE DEMANDE EST EN COURS DE TRAITEMENT",
+      "doneMessage": "Nous vous avons envoyé le formulaire à remplir à votre adresse e-mail. Soyez assuré que vos informations seront examinées sous peu. Merci de faire partie de cette aventure passionnante !",
       "labels": {
         "cooperation": "Type de coopération",
         "city": "Ville",
@@ -125,14 +125,14 @@
   },
   "HomePage": {
     "title": "Accueil",
-    "welcome": "Bienvenue à Momento",
-    "description": "Capturez les moments, créez des souvenirs.",
+    "welcome": "Bienvenue chez Momento",
+    "description": "Capturer des instants, créer des souvenirs.",
     "catalogueButton": "Catalogue",
     "MainHeading1": "Le secret est dans",
     "MainHeading2": "la crème",
-    "MainDescription": "Des desserts raffinés, des verrines gourmandes et des glaces artisanales, créés pour offrir une expérience unique à chaque moment. Le secret est dans la crème.",
+    "MainDescription": "Des desserts raffinés, verrines gourmandes et glaces artisanales, créés pour offrir une expérience unique à chaque instant. The secret is in the crème.",
     "HeroMarquee": {
-      "row1Part1": "VIVEZ VOTRE MOMENT *",
+      "row1Part1": "TAKE YOUR MOMENT *",
       "row1Part2": "Petits moments, grands souvenirs *",
       "row2Part1": "Le secret est dans la crème *",
       "row2Part2": "Recettes artisanales *",
@@ -144,44 +144,44 @@
       "newBadge": "NOUVEAU",
       "weightLabel": "Poids",
       "iceCreamRange": "Gamme Glace",
-      "dubaiChocolate": "Chocolat Dubaï"
+      "dubaiChocolate": "Dubaï Chocolat"
     },
     "BannerSection": {
       "line1": "Un dessert glacé",
       "line2": "qui fait fondre",
-      "line3": "chaque moment.",
+      "line3": "chaque instant.",
       "titleLine1": "Ceux qui ont goûté le savent déjà.",
-      "titleLine2": "Les autres le découvriront bientôt.",
-      "description1": "Notre ambition va au-delà de créer un dessert glacé. Nous visons à éveiller les sens et à faire de chaque bouchée une expérience émotionnelle.",
-      "description2": "Chez MOMENTO, aucun raccourci n'est permis – ni dans les saveurs, ni dans les ingrédients, ni dans le savoir-faire. Chaque création est pensée pour offrir une expérience authentique et mémorable.",
-      "about_us_button": "À Propos de Nous",
-      "imageAlt1": "Une femme savourant la glace Mr. Pops",
-      "imageAlt2": "Une femme savourant une glace",
-      "imageAlt3": "Une femme goûtant une glace"
+      "titleLine2": "Les autres comprendront bientôt.",
+      "description1": "Notre ambition dépasse la simple fabrication d'un dessert glacé. Nous cherchons à éveiller les sens et à faire de chaque bouchée une expérience émotionnelle.",
+      "description2": "Chez MOMENTO, aucun raccourci n'est permis, que ce soit pour les saveurs, les ingrédients ou l'artisanat. Chaque création est pensée avec exigence pour offrir une expérience authentique et mémorable.",
+      "about_us_button": "À propos",
+      "imageAlt1": "Femme dégustant une glace Mr. Pops",
+      "imageAlt2": "Femme savourant une glace",
+      "imageAlt3": "Femme goûtant une glace"
     },
     "PartnershipSection": {
-      "titleLine1": "Nous aimons",
-      "titleLine2": "les partenariats",
-      "descriptionPart1": "Imaginez votre établissement – café, restaurant ou boutique – offrant bien plus qu'un simple dessert.",
-      "descriptionPart2": "Avec MOMENTO, vous offrez des créations artisanales conçues pour rehausser l'expérience de vos clients et enrichir votre offre, simplement et efficacement."
+      "titleLine1": "Nous aimons les",
+      "titleLine2": "partenariats",
+      "descriptionPart1": "Imaginez votre établissement café, restaurant ou espace de vente  offrant bien plus qu’un simple dessert.",
+      "descriptionPart2": "Avec MOMENTO, vous proposez des créations artisanales conçues pour sublimer l'expérience de vos clients et valoriser votre offre, simplement et efficacement."
     },
     "Features": {
       "section1": {
-        "title": "Fait avec soin",
-        "description": "Chaque création MOMENTO est faite avec précision et soin, respectant le vrai savoir-faire artisanal. Les textures sont soigneusement affinées pour atteindre l'équilibre parfait entre douceur, onctuosité et indulgence."
+        "title": "Fabriqué avec soin",
+        "description": "Chaque création MOMENTO est réalisée avec précision et dévouement, dans le respect d'un véritable savoir-faire artisanal. Les textures sont travaillées pour atteindre l'équilibre parfait entre douceur, onctuosité et gourmandise."
       },
       "section2": {
         "title": "Des saveurs qui inspirent",
-        "description": "Inspirées par la tradition et portées par la créativité, nos recettes offrent une gamme riche et équilibrée de saveurs. Chaque dégustation est une invitation à découvrir de nouvelles sensations tout en restant fidèle à l'authenticité."
+        "description": "Inspirées par la tradition et portées par la créativité, nos recettes offrent une palette de saveurs riches et équilibrées. Chaque dégustation est une invitation à découvrir de nouvelles sensations tout en restant fidèle à l'authenticité."
       },
       "section3": {
         "title": "Des moments à partager",
-        "description": "MOMENTO est plus qu'un dessert – c'est un moment à vivre et partager. Pour chaque occasion, nos créations accompagnent les petits moments qui deviennent des souvenirs durables."
+        "description": "MOMENTO est plus qu’un dessert : c’est un instant à vivre et à partager. Pour chaque occasion, nos créations accompagnent les petits moments qui deviennent des souvenirs durables."
       }
     }
   },
   "AboutPage": {
-    "title": "À Propos de Nous",
+    "title": "À Propos",
     "description": "Nous sommes une équipe de créateurs passionnés.",
     "InANutshell": {
       "titles": [
@@ -191,96 +191,96 @@
         "RACONTE",
         "UNE HISTOIRE"
       ],
-      "description1": "Née d'une passion pour la pâtisserie artisanale, Momento propose des desserts combinant expertise et créativité, avec une attention particulière à la qualité des ingrédients.",
-      "description2": "La marque a évolué vers une gamme diverse de créations gourmandes, des classiques revisités aux recettes signature, conçues pour offrir une expérience unique.",
-      "description3": "Aujourd'hui, Momento continue d'innover avec des desserts modernes, conçus pour créer des moments simples et mémorables de plaisir.",
-      "rotatingText": "MOMENTO • GLACIER ARTISAN • GLACIER ARTISAN • MOMENTO • GLACIER ARTISAN • MOMENTO • GLACIER ARTISAN • MOMENTO • GLACIER ARTISAN • MOMENTO • GLACIER ARTISAN • MOMENTO • GLACIER ARTISAN • MOMENTO •",
-      "imageAlt": "Une femme souriante savourant une glace Momento"
+      "description1": "Née d’une passion pour la pâtisserie artisanale, Momento propose des desserts alliant savoir-faire et créativité, avec une attention particulière à la qualité des ingrédients.",
+      "description2": "La marque a évolué vers une gamme variée de créations gourmandes, entre classiques revisités et recettes signature, pensées pour offrir une expérience unique.",
+      "description3": "Aujourd’hui, Momento continue d’innover avec des desserts modernes, conçus pour créer des moments de plaisir simples et mémorables.",
+      "rotatingText": "MOMENTO • MAÎTRE ARTISAN GLACIER • MAÎTRE ARTISAN GLACIER • MOMENTO • MAÎTRE ARTISAN GLACIER • MOMENTO • MAÎTRE ARTISAN GLACIER • MOMENTO • MAÎTRE ARTISAN GLACIER • MOMENTO • MAÎTRE ARTISAN GLACIER • MOMENTO • MAÎTRE ARTISAN GLACIER • MOMENTO •",
+      "imageAlt": "Femme souriante dégustant une glace Momento"
     },
     "section1": {
       "badge": "Notre Histoire",
-      "est": "Fondée.",
-      "title": "Où les <instants>moments</instants> gourmands prennent vie",
-      "imageAlt": "Une glace artisanale étant soigneusement préparée",
-      "subtitle": "Une passion née d'une amour pour les desserts exceptionnels",
-      "text": "Le voyage MOMENTO est né d'un simple désir : transformer chaque bouchée en un moment mémorable. Inspirés par le savoir-faire et la créativité, nous avons affiné nos techniques pour proposer des desserts et glaces qui reflètent notre amour du détail."
+      "est": "Fondée en",
+      "title": "Là où les <instants>moments</instants> gourmands prennent vie",
+      "imageAlt": "Préparation soigneuse d'une glace artisanale",
+      "subtitle": "Une passion née de l'amour des desserts d'exception",
+      "text": "L'aventure MOMENTO est née d'un désir simple : transformer chaque bouchée en un moment mémorable. Inspirés par l'artisanat et portés par la créativité, nous avons perfectionné nos techniques pour offrir des desserts et des glaces qui reflètent notre amour du détail."
     },
     "philosophy": {
-      "badge": "Nos Valeurs",
-      "title": "<authentiques>Authenticité</authentiques>, Innovation & Savoir-faire",
-      "imageAlt": "Des ingrédients frais et de haute qualité utilisés dans nos recettes",
-      "text": "Chez Momento, nous privilégions la qualité des ingrédients, l'innovation et le savoir-faire artisanal pour créer des desserts exceptionnels.",
+      "badge": "NOS VALEURS",
+      "title": "L’<authentiques>authenticité</authentiques>, l’Innovation et le Savoir-faire",
+      "imageAlt": "Ingrédients frais et de qualité supérieure utilisés dans nos recettes",
+      "text": "Chez Momento, nous privilégions la qualité des ingrédients, l’innovation et le savoir-faire artisanal pour créer des desserts d’exception.",
       "stats": {
-        "artisanal": "Artisanal",
-        "artisanalSub": "Savoir-faire Traditionnel",
+        "artisanal": "Artisanat",
+        "artisanalSub": "Savoir-faire traditionnel",
         "quality": "Qualité",
-        "qualitySub": "Sélection des ingrédients",
+        "qualitySub": "Sélection rigoureuse",
         "creativity": "Innovation",
-        "creativitySub": "Recettes Signature"
+        "creativitySub": "Recettes signatures"
       }
     },
     "craft": {
-      "badge": "Savoir-faire",
-      "title": "Des créations <artisanales>artisanales</artisanales> faites avec passion",
+      "badge": "Artisanat",
+      "title": "Des créations <artisanales>artisanales</artisanales> façonnées avec passion",
       "imageAlt": "Préparation artisanale d'un dessert Momento",
-      "text": "Chaque dessert est préparé avec soin, respectant les véritables techniques artisanales. Nous accordons une attention particulière aux textures pour offrir une expérience uniquement lisse et indulgente.",
+      "text": "Chaque dessert est préparé avec le plus grand soin, dans le respect des techniques artisanales. Nous accordons une attention particulière aux textures pour offrir une expérience fondante et gourmande unique.",
       "gallery": {
-        "step1": "Brassage",
+        "step1": "Barattage",
         "step2": "Perfection",
         "step3": "Service"
       }
     },
     "promise": {
-      "badge": "Pourquoi Nous Choisir ?",
+      "badge": "Pourquoi nous choisir ?",
       "title": "Chaque bouchée, <moment>une expérience unique</moment>",
-      "text": "Momento propose des desserts artisanaux, des verrines gourmandes et des glaces premium. Découvrez des créations uniques combinant qualité, goût et expertise.",
+      "text": "Momento propose des desserts artisanaux, verrines gourmandes et glaces premium. Découvrez des créations uniques alliant qualité, goût et savoir-faire",
       "items": [
         "Desserts artisanaux premium",
-        "Ingrédients de haute qualité",
+        "Ingrédients de qualité",
         "Large choix de verrines et glaces",
         "Expérience gourmande unique"
       ],
-      "button": "Découvrez notre menu"
+      "button": "Découvrir notre menu"
     }
   },
   "FAQPage": {
-    "description": "Questions Fréquemment Posées",
+    "description": "Questions Fréquentes",
     "title": "Questions",
     "items": {
       "history": {
         "question": "Comment tout a commencé",
         "answer": [
-          "Le voyage MOMENTO est né d'une passion pour les desserts et glaces exceptionnels.",
-          "Poussés par le désir de combiner tradition et créativité, nous avons commencé avec une idée simple : transformer chaque bouchée en un moment mémorable.",
-          "Au fil du temps, nous avons affiné nos recettes et techniques pour proposer des créations qui reflètent notre amour du détail et notre quête d'excellence."
+          "L'aventure MOMENTO est née d'une passion pour les desserts et les glaces d'exception.",
+          "Animés par le désir d'allier tradition et créativité, nous avons commencé avec une idée simple : faire de chaque bouchée un moment inoubliable.",
+          "Au fil du temps, nous avons affiné nos recettes et nos techniques pour proposer des créations qui reflètent notre amour du détail et notre quête d'excellence."
         ]
       },
       "partnership": {
         "question": "Notre approche du partenariat",
         "answer": [
-          "MOMENTO est une marque artisanale, profondément engagée dans la qualité et la cohérence de son univers. Pour cette raison, nous sélectionnons soigneusement nos partenaires.",
-          "Nous privilégions les établissements qui partagent nos valeurs, nos hauts standards de qualité et notre attention à l'expérience client."
+          "MOMENTO est une marque artisanale attachée à la qualité et à la cohérence de son univers. C'est pourquoi nous sélectionnons nos partenaires avec soin.",
+          "Nous privilégions les établissements qui partagent nos valeurs, notre exigence de qualité et notre attention portée à l'expérience client."
         ]
       },
       "ingredients": {
         "question": "Nos ingrédients",
         "answer": [
-          "Nous accordons une grande importance à la sélection des ingrédients, privilégiant la qualité, l'authenticité et le respect de nos recettes.",
-          "Chaque création est conçue pour offrir un équilibre parfait de saveurs, textures et indulgence, sans compromettre les normes."
+          "Nous accordons une importance primordiale à la sélection des ingrédients, en privilégiant la qualité, l'authenticité et le respect de nos recettes.",
+          "Chaque création est conçue pour offrir un équilibre entre saveurs, textures et gourmandise, sans aucun compromis sur l'exigence."
         ]
       },
       "events": {
         "question": "Commandes et événements",
         "answer": [
-          "MOMENTO soutient également les moments spéciaux grâce à des commandes dédiées pour les événements professionnels ou privés.",
-          "Pour toute demande spécifique, nous vous invitons à nous contacter pour explorer les possibilités ensemble selon vos besoins."
+          "MOMENTO accompagne aussi les moments privilégiés à travers des commandes dédiées pour des événements professionnels ou privés.",
+          "Pour toute demande spécifique, nous vous invitons à nous contacter afin d'étudier ensemble les possibilités selon vos besoins."
         ]
       },
       "locations": {
         "question": "Où trouver MOMENTO",
         "answer": [
-          "Les créations MOMENTO sont disponibles par nos partenaires sélectionnés et points de vente.",
-          "Nous étendons progressivement notre présence pour assurer une qualité cohérente et une expérience fidèle à l'univers de la marque."
+          "Les créations MOMENTO sont disponibles auprès de nos partenaires et points de vente sélectionnés.",
+          "Nous développons notre présence progressivement afin de garantir une qualité constante et une expérience fidèle à l'esprit de la marque."
         ]
       }
     }
@@ -290,8 +290,8 @@
     "description": "Nos délicieuses offres"
   },
   "ContactPage": {
-    "title": "Nous Contacter",
-    "description": "Entrez en contact avec nous"
+    "title": "Contact",
+    "description": "Contactez-nous"
   },
   "Navigation": {
     "home": "Accueil",
@@ -300,9 +300,9 @@
     "menu": "Menu",
     "contact": "Contact",
     "becomeClient": "Devenir Client",
-    "creations": "Nos Créations",
-    "universe": "Notre monde",
-    "franchise": "Devenir Franchisé",
+    "creations": "Nos créations",
+    "universe": "Notre univers",
+    "franchise": "Devenir franchisé",
     "findShop": "Trouver une boutique",
     "world": "Le Monde Momento",
     "characters": "Rencontrez Marcelo & Milo",
@@ -315,8 +315,8 @@
     "allergens": "Allergènes & Nutrition"
   },
   "Common": {
-    "toggleTheme": "Basculer le Thème",
-    "changeLanguage": "Changer la Langue"
+    "toggleTheme": "Changer le thème",
+    "changeLanguage": "Changer la langue"
   },
   "Languages": {
     "en": "Anglais",
@@ -333,48 +333,48 @@
   "Desserts": {
     "Categories": {
       "dubaiChocolat": "Chocolat Dubaï",
-      "gammeGlace": "Gamme Glace",
-      "verrineRange": "Gamme Verrine"
+      "gammeGlace": "Gamme de glaces",
+      "verrineRange": "Gamme de verrines"
     },
     "Common": {
-      "storageTitle": "Conditions de Stockage",
-      "defrosting": "Temps de décongélation au réfrigérateur à +4°C : 4 heures",
-      "potsPerBox": "12 pots par boîte",
+      "storageTitle": "Conditions de conservation",
+      "defrosting": "Temps de décongélation au réfrigérateur à +4°C : 4 h.",
+      "potsPerBox": "12 pots par carton",
       "noColorants": "Sans colorants artificiels",
       "fishGelatin": "Sans Gélatine",
       "halal": "100% HALAL",
-      "quickService": "Prêt pour le service rapide",
-      "longStorage": "Adapté au stockage à long terme au réfrigérateur"
+      "quickService": "Prêt pour un service rapide",
+      "longStorage": "Convient pour une conservation prolongée au réfrigérateur"
     },
     "Products": {
       "dubaiChocolatSnackBar": {
-        "name": "Barre Chocolat Dubaï",
-        "description": "Barre gourmande avec du chocolat fin, pistache crémeuse et kunafa croustillante.",
+        "name": "Barre snack au chocolat Dubaï",
+        "description": "Barre snack gourmande avec un chocolat fin, une pistache crémeuse et du kunafa croustillant.",
         "allergens": "Contient : lait, soja, pistache, blé, noix, sésame."
       },
       "dubaiChocolatTablet": {
-        "name": "Tablette Chocolat Dubaï",
-        "description": "Grande barre de chocolat style Dubaï avec farce riche pistache et kunafa croustillante.",
+        "name": "Tablette de chocolat Dubaï",
+        "description": "Grande tablette de chocolat style Dubaï avec une riche garniture à la pistache et au kunafa croustillant.",
         "allergens": "Contient : lait, soja, pistache, blé, noix, sésame."
       },
       "citron": {
         "name": "Citron",
-        "description": "Glace artisanale citron rafraîchissante avec un tourbillon agrume savoureux et une base croustillante.",
+        "description": "Glace artisanale rafraîchissante au citron avec un tourbillon d'agrumes et une base croustillante.",
         "allergens": "Lait, sucre, beurre, yaourt, crème, blé, œufs, soja."
       },
       "madagascarVanilla": {
-        "name": "Vanille Madagascar",
-        "description": "Glace vanille premium faite avec de vrais gousses de Madagascar pour une expérience riche et aromatique.",
-        "allergens": "Lait, biscuits chocolatés, blé, noix de coco, palme, beurre, crème, soja."
+        "name": "Vanille de Madagascar",
+        "description": "Glace à la vanille premium élaborée avec de véritables gousses de Madagascar pour une expérience riche et aromatique.",
+        "allergens": "Lait, biscuits au chocolat, blé, noix de coco, palme, beurre, crème, soja."
       },
       "speculoos": {
-        "name": "Speculoos Chocolat Blanc",
-        "description": "Glace biscuit épicé classique avec des morceaux de speculoos croustillants et une touche de cannelle.",
-        "allergens": "Lait, biscuits speculoos, blé, palme, soja, beurre, chocolat blanc, crème."
+        "name": "Chocolat Blanc Spéculoos",
+        "description": "Glace classique aux biscuits épicés avec des morceaux de spéculoos croquants et une note de cannelle.",
+        "allergens": "Lait, biscuits spéculoos, blé, palme, soja, beurre, chocolat blanc, crème."
       },
       "supremeChocolateBrownie": {
         "name": "Suprême Chocolat & Brownie",
-        "description": "Glace chocolat lisse avec des morceaux de brownie fondant et un fin tourbillon de cacao.",
+        "description": "Glace au chocolat fondante avec des morceaux de brownie moelleux et un fin tourbillon de cacao.",
         "allergens": "Lait, chocolat, morceaux de brownie, œufs, blé, beurre, soja."
       },
       "tiramisu": {
@@ -384,113 +384,113 @@
       },
       "classicTiramisu": {
         "name": "Tiramisu Classique",
-        "description": "Véritable verrine tiramisu italien avec doigts de dame, café fort et crème mascarpone.",
+        "description": "Verrine italienne authentique avec biscuits à la cuillère, café intense et mascarpone crémeux.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, noix de pécan, soja, blé, noix."
       },
       "chocolateMousse": {
         "name": "Mousse au Chocolat",
-        "description": "Mousse au chocolat belge légère et aérée, créée pour l'ultime expérience gourmande.",
+        "description": "Mousse au chocolat belge aérienne et légère, créée pour une expérience gourmande ultime.",
         "allergens": "Œuf, lactose, lait, soja."
       },
       "kinderBueno": {
         "name": "Kinder Bueno",
-        "description": "Dessert crème noisette inspiré du célèbre Kinder Bueno, garni de chocolat croustillant.",
+        "description": "Dessert à la crème de noisettes inspiré du célèbre Kinder Bueno, nappé de chocolat croquant.",
         "allergens": "Œuf, gluten, noisette, lactose, lait, soja, blé, pistaches."
       },
       "lemonCheesecake": {
         "name": "Cheesecake Citron",
-        "description": "Verrine cheesecake crémeuse avec un coulis citron savoureux et une base biscuit friable.",
+        "description": "Verrine de cheesecake crémeuse avec un coulis de citron acidulé et un fond de biscuit sablé.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, soja, blé, noix."
       },
       "mangoCheesecake": {
         "name": "Cheesecake Mangue",
-        "description": "Verrine cheesecake exotique accompagnée d'un coulis mangue tropical et biscuit croustillant.",
+        "description": "Verrine de cheesecake exotique accompagnée d'un coulis de mangue tropicale et d'un biscuit croustillant.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, soja, blé, noix."
       },
       "oreoCrumble": {
-        "name": "Oreo Crumble",
-        "description": "Verrine ludique avec des couches de crème veloutée et généreuse miette de biscuit Oreo.",
+        "name": "Crumble Oreo",
+        "description": "Verrine ludique avec des couches de crème veloutée et un généreux crumble de biscuits Oreo.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, soja, blé, noix."
       },
       "pistachioCream": {
-        "name": "Crème Pistache",
-        "description": "Couches luxueuses de mousse pistache et chocolat blanc, inspirées par les recettes traditionnelles.",
+        "name": "Crème de Pistache",
+        "description": "Luxueuses couches de mousse à la pistache et au chocolat blanc, inspirées de recettes traditionnelles.",
         "allergens": "Œuf, gluten, noisette, lactose, lait, soja, blé, pistaches."
       },
       "raspberryCheesecake": {
         "name": "Cheesecake Framboise",
-        "description": "Verrine cheesecake douce et acidulée avec un coulis framboise vibrant en garniture.",
+        "description": "Verrine de cheesecake sucrée-acidulée avec un nappage éclatant au coulis de framboise.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, soja, blé, noix."
       },
       "redVelvetTiramisu": {
-        "name": "Velours Rouge",
-        "description": "Le gâteau Red Velvet emblématique réinterprété en une expérience tiramisu sophistiquée.",
+        "name": "Red Velvet",
+        "description": "L'emblématique Red Velvet Cake réinterprété pour une expérience tiramisu sophistiquée.",
         "allergens": "Œuf, gluten, noisettes, lactose, lait, soja, blé, noix."
       },
       "saltedCaramel": {
-        "name": "Speculoos & Caramel Beurre Salé",
-        "description": "Dessert fondant en bouche avec la signature Speculoos & Caramel Beurre Salé de Momento.",
+        "name": "Speculoos & Caramel au beurre salé",
+        "description": "Dessert fondant avec la crème au Speculoos & Caramel au beurre salé caractéristique de Momento.",
         "allergens": "Œuf, gluten, noisette, lactose, lait, soja, blé, noix."
       },
       "snickersTiramisu": {
         "name": "Snickers",
-        "description": "Une interprétation audacieuse de tiramisu avec cacahuètes rôties, caramel et couche style Snickers.",
+        "description": "Une variante audacieuse du tiramisu avec des cacahuètes grillées, du caramel et une couche façon Snickers.",
         "allergens": "Œuf, gluten, noisette, lactose, lait, cacahuètes, soja, blé."
       },
       "speculoosTiramisu": {
-        "name": "Tiramisu Speculoos",
-        "description": "Un favori local avec des couches de biscuit speculoos épicé et fine crème mascarpone.",
+        "name": "Tiramisu Spéculoos",
+        "description": "Un favori local avec des couches de biscuits spéculoos épicés et une fine crème au mascarpone.",
         "allergens": "Œuf, gluten, noisette, lactose, lait, soja, blé, noix."
       }
     }
   },
   "NotFound": {
-    "title": "Oups ! Fondu.",
-    "description": "Il semble que la page que vous recherchez a fondu ou n'a jamais existé. Ne vous inquiétez pas, nos gâteries vous attendent ailleurs.",
-    "button": "Retour à la douceur"
+    "title": "Oups ! Tout a fondu.",
+    "description": "Il semble que la page que vous cherchez ait fondu ou n'ait jamais existé. Pas d'inquiétude, nos douceurs vous attendent ailleurs.",
+    "button": "Retour à la gourmandise"
   },
   "BecomeClientPage": {
     "heading": "DEVENIR PARTENAIRE",
     "subheading": "Rejoignez la famille MOMENTO et proposez des desserts artisanaux premium à vos clients",
-    "formTitle": "REMPLISSEZ VOS INFORMATIONS",
+    "formTitle": "RENSEIGNEZ VOS INFORMATIONS",
     "labels": {
-      "businessName": "Nom de l'Entreprise",
-      "contactName": "Personne de Contact",
+      "businessName": "Nom de l'établissement",
+      "contactName": "Personne de contact",
       "phone": "Téléphone",
       "email": "E-mail",
       "city": "Ville",
-      "businessType": "Type d'Établissement",
-      "quantity": "Quantité Mensuelle Estimée",
-      "message": "Informations Supplémentaires"
+      "businessType": "Type d'établissement",
+      "quantity": "Quantité mensuelle estimée",
+      "message": "Informations complémentaires"
     },
     "businessTypes": {
       "restaurant": "Restaurant",
-      "cafe": "Café / Salon de Thé",
+      "cafe": "Café / Coffee Shop",
       "hotel": "Hôtel",
-      "retail": "Boutique",
-      "caterer": "Service de Traiteur",
+      "retail": "Commerce de détail",
+      "caterer": "Service traiteur",
       "other": "Autre"
     },
     "placeholders": {
-      "businessName": "Nom de votre entreprise",
+      "businessName": "Nom de votre établissement",
       "contactName": "Votre nom complet",
       "phone": "+33 6 00 00 00 00",
-      "email": "contact@votreentreprise.com",
+      "email": "contact@votrebusiness.com",
       "city": "Votre ville",
-      "quantity": "ex. 100 unités/mois",
-      "message": "Parlez-nous plus de votre projet..."
+      "quantity": "Ex. 100 unités/mois",
+      "message": "Parlez-nous de votre projet..."
     },
-    "button": "Envoyer Ma Demande",
+    "button": "Envoyer ma demande",
     "sending": "Envoi en cours...",
-    "error": "Échec de l'envoi de votre demande. Veuillez réessayer.",
+    "error": "L'envoi a échoué. Veuillez réessayer.",
     "doneTitle": "DEMANDE REÇUE !",
-    "doneMessage": "Merci de votre intérêt pour devenir partenaire MOMENTO. Notre équipe examinera votre demande et vous contactera très bientôt.",
+    "doneMessage": "Merci pour votre intérêt à devenir partenaire MOMENTO. Notre équipe examinera votre demande et vous contactera très prochainement.",
     "benefits": {
       "title": "POURQUOI NOUS REJOINDRE ?",
-      "item1": "Tarifs de gros exclusifs",
-      "item2": "Livraison directe à votre établissement",
-      "item3": "Gestionnaire de compte dédié",
-      "item4": "Soutien marketing inclus"
+      "item1": "Tarifs grossiste exclusifs",
+      "item2": "Livraison directe dans votre établissement",
+      "item3": "Responsable de compte dédié",
+      "item4": "Support marketing inclus"
     }
   },
   "ProductPage": {
@@ -498,13 +498,13 @@
     "allergens": "Allergènes",
     "nutritionTitle": "Valeurs nutritionnelles",
     "galleryTitle": "En images",
-    "moreFromRange": "Plus de cette gamme",
-    "youMayLike": "Vous aimerez peut-être aussi",
-    "seeFullMenu": "Voir le menu complet",
+    "moreFromRange": "Dans la même gamme",
+    "youMayLike": "Vous aimerez aussi",
+    "seeFullMenu": "Voir tout le menu",
     "nutrients": {
       "energy": "Énergie",
-      "fat": "Matières Grasses",
-      "saturated_fat": "dont saturées",
+      "fat": "Matières grasses",
+      "saturated_fat": "dont acides gras saturés",
       "carbohydrates": "Glucides",
       "sugars": "dont sucres",
       "fiber": "Fibres",
@@ -513,112 +513,112 @@
     }
   },
   "ComingSoon": {
-    "titleStart": "La marque obtient un",
-    "titleEmphasis": "nouveau look frais.",
-    "badge": "À venir bientôt",
+    "titleStart": "La marque fait",
+    "titleEmphasis": "peau neuve.",
+    "badge": "Bientôt disponible",
     "language": "Langue"
   },
   "HomeV2": {
     "heroEyebrow": "Desserts artisanaux en pot",
-    "heroTitle": "Chaque moment|a sa|<accent>douceur</accent>.",
+    "heroTitle": "Chaque instant|a sa|<accent>douceur</accent>.",
     "eyebrow": "Momento",
-    "heroTitle1": "Chaque moment",
+    "heroTitle1": "Chaque instant",
     "heroTitle2": "a sa douceur.",
-    "heroText": "Des desserts généreux, faits avec passion et savoir-faire.",
-    "heroCta": "Découvrez nos créations",
+    "heroText": "Des desserts généreux, préparés avec passion et savoir-faire.",
+    "heroCta": "Découvrir nos créations",
     "f1": "Savoir-faire artisanal",
     "f2": "Ingrédients de qualité",
     "f3": "Recettes généreuses",
-    "f4": "Moments à partager",
+    "f4": "Des moments à partager",
     "creationsTitle": "Nos créations",
-    "creationsText": "Une collection de desserts faits pour chaque envie.",
-    "seeAll": "Voir le menu complet",
+    "creationsText": "Une collection de desserts pensés pour toutes vos envies.",
+    "seeAll": "Voir tout le menu",
     "prev": "Précédent",
     "next": "Suivant",
-    "universEyebrow": "Notre monde",
+    "universEyebrow": "Notre univers",
     "universTitle1": "Dans la cuisine",
     "universTitle2": "de Momento",
-    "universText": "Deux chefs passionnés, partenaires de crime, toujours à la recherche de nouvelles créations pour vous apporter des moments délicieux.",
-    "universCta": "Découvrez notre histoire",
+    "universText": "Deux chefs passionnés, complices et toujours en quête de nouvelles créations pour vous faire vivre des moments gourmands.",
+    "universCta": "Découvrir notre histoire",
     "ctaTitle": "Devenir client",
-    "ctaText": "Et si vous écriviez le prochain chapitre de l'histoire Momento avec nous ?",
-    "ctaButton": "Rejoignez-nous",
+    "ctaText": "Et si vous écriviez la suite de l'histoire Momento avec nous ?",
+    "ctaButton": "Nous rejoindre",
     "heroAlt": "Les chefs Momento dans leur cuisine",
     "universAlt": "L'atelier Momento"
   },
   "Sections": {
     "chefsIntro": {
       "eyebrow": "Deux chefs, une cuisine",
-      "title": "Marcelo s'occupe des recettes. Milo ne cesse jamais <accent>d'inventer</accent> de nouvelles.",
-      "text": "Entre tradition et audace, il y a une cuisine, une cuillère à déguster et beaucoup d'indulgence.",
-      "cta": "Rencontrez Marcelo & Milo",
-      "imageAlt": "Marcelo et Milo debout dos à dos dans leur cuisine, derrière les desserts Momento"
+      "title": "Marcelo veille sur les recettes. Milo n’arrête pas d’en <accent>inventer</accent>.",
+      "text": "Entre la tradition et l’audace, il y a une cuisine, une cuillère de dégustation et beaucoup de gourmandise.",
+      "cta": "Rencontrer Marcelo & Milo",
+      "imageAlt": "Marcelo et Milo dos à dos dans leur cuisine, derrière les desserts Momento"
     },
     "whyMomento": {
       "eyebrow": "Pourquoi Momento",
-      "title": "Trois raisons de vivre <accent>votre moment</accent>.",
+      "title": "Trois raisons de prendre <accent>son moment</accent>.",
       "homemade": {
-        "title": "Fait Maison",
-        "text": "Des recettes artisanales, créées par Marcelo et goûtées avant d'être servies."
+        "title": "Fait maison",
+        "text": "Des recettes artisanales, pensées par Marcelo, goûtées avant d’être servies."
       },
       "onePot": {
         "title": "Un pot, un moment",
-        "text": "Individuels et généreux, à emporter partout et à déguster à la cuillère."
+        "text": "Individuel, généreux, à emporter partout et à savourer à la cuillère."
       },
       "layers": {
-        "title": "Des couches que l'on voit",
-        "text": "Le pot est transparent : vous voyez déjà ce que vous allez déguster."
+        "title": "Des couches à voir",
+        "text": "Le pot est transparent : on voit déjà ce qu’on va goûter."
       }
     },
     "storyQuote": {
       "eyebrow": "Notre histoire en une phrase",
-      "quote": "Tout a commencé dans une cuisine, avec le « Et si on essayait ? » de Milo et un sourcil levé de Marcelo.",
+      "quote": "Tout a commencé dans une cuisine, par un « Et si on essayait ? » de Milo et un sourcil levé de Marcelo.",
       "cta": "Lire notre histoire",
-      "imageAlt": "Marcelo et Milo écrivant « Momento » sur le tableau noir de leur boutique"
+      "imageAlt": "Marcelo et Milo écrivent « Momento » sur l’ardoise de leur boutique"
     },
     "findUs": {
-      "eyebrow": "Devenir Franchisé",
-      "title": "Devenez <accent>partenaire</accent> Momento",
-      "text": "Rejoignez une marque avec une histoire à raconter : des desserts faits maison, une gamme claire et un monde prêt à prendre vie dans votre espace.",
-      "listPlaceholder": "[À compléter : liste de boutiques et horaires d'ouverture]",
+      "eyebrow": "Devenir franchisé",
+      "title": "Devenir <accent>partenaire</accent> Momento",
+      "text": "Rejoignez une marque qui raconte une histoire : des desserts faits maison, une gamme claire et un univers prêt à prendre vie chez vous.",
+      "listPlaceholder": "[À compléter : liste des boutiques et horaires]",
       "cta": "Trouver une boutique",
-      "countriesLabel": "Choisissez un pays",
+      "countriesLabel": "Choisir un pays",
       "belgium": "Belgique",
       "morocco": "Maroc",
       "shopName": "Boutique Momento",
-      "shopPlaceholder": "[À compléter : adresse, horaires, téléphone]",
-      "pitch": "Café, restaurant, hôtel ou épicerie fine : offrez à vos clients un moment worth savourer. Parlez-nous de votre commerce.",
-      "imageAlt": "Marcelo versant de la crème au chocolat dans un pot Momento",
+      "shopPlaceholder": "[À compléter : adresse, horaires, téléphone]",
+      "pitch": "Café, restaurant, hôtel ou épicerie fine : offrez à vos clients un moment à savourer. Parlez-nous de votre commerce.",
+      "imageAlt": "Marcelo garnit un pot Momento de crème au chocolat",
       "form": {
-        "typeLabel": "Votre commerce",
+        "typeLabel": "Votre établissement",
         "types": {
           "cafe": "Café",
           "restaurant": "Restaurant",
           "hotel": "Hôtel",
-          "shop": "Épicerie Fine"
+          "shop": "Épicerie fine"
         },
-        "business": "Nom de l'établissement",
+        "business": "Nom de l’établissement",
         "city": "Ville",
         "email": "E-mail",
         "cta": "Devenir partenaire"
       }
     },
     "franchise": {
-      "eyebrow": "Devenir Franchisé",
-      "title": "Envie d'ouvrir votre propre <accent>cuisine</accent> Momento ?",
-      "text": "Rejoignez une marque qui raconte une histoire, avec une gamme claire et un monde prêt à prendre vie dans votre boutique.",
+      "eyebrow": "Devenir franchisé",
+      "title": "Envie d’ouvrir votre propre <accent>cuisine</accent> Momento ?",
+      "text": "Rejoignez une marque qui raconte une histoire, avec une gamme claire et un univers prêt à vivre en boutique.",
       "cta": "Devenir franchisé",
-      "imageAlt": "Marcelo versant de la crème au chocolat dans un pot Momento"
+      "imageAlt": "Marcelo garnit un pot Momento de crème au chocolat"
     },
     "episodes": {
       "eyebrow": "Suivez les épisodes",
-      "title": "L'histoire continue sur Instagram, TikTok et <accent>Facebook</accent>.",
-      "text": "Chaque grand moment de l'année a sa propre mini-série. Suivez Marcelo et Milo, épisode après épisode.",
+      "title": "La suite de l’histoire est sur Instagram, TikTok et <accent>Facebook</accent>.",
+      "text": "Chaque grand moment de l’année a sa mini-série. Rejoignez Marcelo et Milo, épisode après épisode.",
       "episode": "Épisode {number}",
-      "ep1": "Une idée en cuisine",
+      "ep1": "Une idée dans la cuisine",
       "ep2": "La naissance du concept",
       "ep3": "Les premières créations",
-      "ep4": "Bienvenue à Momento",
+      "ep4": "Bienvenue chez Momento",
       "instagram": "Instagram",
       "tiktok": "TikTok",
       "facebook": "Facebook"
@@ -655,12 +655,12 @@
         },
         "grid": "Vue Grille",
         "list": "Vue Liste",
-        "count": "Affichage {count, plural, one {# création} other {# créations}}",
+        "count": "{count, plural, one {# création affichée} other {# créations affichées}}",
         "reset": "Réinitialiser tous les filtres"
       },
       "card": {
         "view": "Voir le produit",
-        "imageAlt": "{name}, un pot Momento avec son couvercle entrouverts"
+        "imageAlt": "{name}, un pot Momento au couvercle entrouvert"
       },
       "empty": {
         "title": "Aucune création trouvée",
@@ -671,7 +671,7 @@
         "eyebrow": "Pourquoi le pot ?",
         "title": "Fait pour être emporté, fait pour être <accent>savouré</accent>",
         "text": "Marcelo et Milo avaient une idée : un dessert que vous pouvez emporter partout. Individuel, généreux et facile à transporter, chaque pot est prêt quand votre moment arrive.",
-        "imageAlt": "Trois pots Momento en gros plan, leurs couches transparentes par le pot clair"
+        "imageAlt": "Trois pots Momento en gros plan, leurs couches visibles à travers le pot transparent"
       },
       "seasonal": {
         "eyebrow": "Saisonnier",
@@ -729,14 +729,14 @@
         "tiramisuClassique": {
           "name": "Tiramisu Classique",
           "short": "Le tiramisu intemporel",
-          "description": "Le tiramisu intemporel, fait à la traditionnelle et servi dans un pot que vous pouvez emporter partout.",
+          "description": "Le tiramisu intemporel, préparé à l’ancienne et servi dans un pot à emporter partout.",
           "quote": "Café, mascarpone, patience. Je n'ai rien changé, et je ne changerai jamais."
         },
         "oreo": {
           "name": "Oreo",
           "short": "Crémeux et croustillant",
           "description": "Crémeux et croustillant. Un pot ludique pour les amateurs de biscuits.",
-          "quote": "Je voulais voir ce qui se passe quand la crème rencontre un biscuit. Maintenant personne ne veut qu'ça finisse."
+          "quote": "Je voulais voir ce qui se passe quand la crème rencontre un biscuit. Maintenant, personne ne veut que ça finisse."
         },
         "snickers": {
           "name": "Snickers",
@@ -746,8 +746,8 @@
         },
         "pistache": {
           "name": "Pistache",
-          "short": "Lisse et noisette",
-          "description": "Lisse et noisette, avec la saveur délicate de la pistache.",
+          "short": "Onctueux, au goût de fruit sec",
+          "description": "Onctueux, avec la saveur délicate de la pistache.",
           "quote": "La pistache a besoin d'une main douce. Trop et elle crie ; juste assez et elle chuchote."
         },
         "bueno": {
@@ -777,14 +777,14 @@
         "nutellaCrousti": {
           "name": "Nutella Crousti",
           "short": "Riche et croustillant",
-          "description": "Riche et croustillant. Un pot noisette-chocolat avec un coup de croustille.",
-          "quote": "Écoutez bien : ce petit croustillement est le plus beau son de toute la cuisine."
+          "description": "Riche et croustillant. Un pot noisette et chocolat qui croque sous la dent.",
+          "quote": "Écoutez bien : ce petit croustillant est le plus beau son de toute la cuisine."
         },
         "redVelvet": {
           "name": "Velours Rouge",
           "short": "Doux et velouté",
-          "description": "Doux et velouté. Un dessert lisse et élégant avec une douceur douce.",
-          "quote": "Le velours rouge devrait se sentir comme un foulard doux : élégant, délicat, jamais trop."
+          "description": "Doux et velouté. Un dessert fin et élégant, délicatement sucré.",
+          "quote": "Un red velvet doit être comme une écharpe douce : élégant, délicat, jamais trop."
         },
         "mousseAuChocolat": {
           "name": "Mousse au Chocolat",
@@ -886,7 +886,7 @@
         "name": "Marcelo",
         "intro": "Marcelo est le cœur de Momento. Passionné par la pâtisserie et dévoué au savoir-faire, il imagine les recettes, choisit les accords de saveurs et s'assure que chaque création est parfaite.",
         "traits": [
-          "Généreux et chaleureuse",
+          "Généreux et chaleureux",
           "Passionné et perfectionniste",
           "Créatif, mais fidèle à la tradition",
           "Un peu rêveur et parfois maladroit"
@@ -937,7 +937,7 @@
         "imageAlt": "Le nom Momento écrit à la craie sur un tableau dans une cuisine ensoleillée"
       },
       "began": {
-        "eyebrow": "Comment c'est commencé",
+        "eyebrow": "Comment tout a commencé",
         "title": "Une idée en <accent>cuisine</accent>",
         "text": "Momento a commencé avec deux chefs et une question : comment pouvons-nous rendre les desserts plus faciles à savourer, sans perdre le soin de la pâtisserie maison ? Marcelo connaissait les traditions. Milo avait les idées. Ensemble, ils ont trouvé la réponse : des pots individuels, généreux et faciles à emporter partout.",
         "imageAlt": "Milo levant un pot vide, plein d'idées, tandis que Marcelo observe"
@@ -950,7 +950,7 @@
       },
       "values": {
         "eyebrow": "Nos Valeurs",
-        "title": "Ce qui nous <accent>importe</accent>",
+        "title": "Ce qui nous tient à <accent>cœur</accent>",
         "items": [
           {
             "title": "Savoir-faire",
@@ -970,7 +970,7 @@
           },
           {
             "title": "Moments",
-            "text": "Chaque dessert est fait pour un moment worth déguster."
+            "text": "Chaque dessert est fait pour un moment qui se savoure."
           }
         ]
       },
@@ -1003,8 +1003,8 @@
         "imageAlt": "Des pots Momento affichés sur le comptoir d'un café partenaire"
       },
       "who": {
-        "eyebrow": "Pour Qui C'est",
-        "title": "Pour chaque endroit qui aime un doux <accent>Moment</accent>",
+        "eyebrow": "Pour qui",
+        "title": "Pour tous les lieux qui aiment les doux <accent>moments</accent>",
         "items": [
           "Cafés et salons de thé",
           "Restaurants et hôtels",
@@ -1039,7 +1039,7 @@
       },
       "order": {
         "eyebrow": "Détails de Commande",
-        "title": "Le Côté Pratique <accent>de</accent> Choses",
+        "title": "Le côté <accent>pratique</accent>",
         "rows": [
           {
             "label": "Commande minimale",
@@ -1122,7 +1122,7 @@
       },
       "franchiseOffer": {
         "eyebrow": "Ce Que Nous Offrons",
-        "title": "À Vos Côtés dès le <accent>Jour</accent> Un",
+        "title": "À vos côtés dès le premier <accent>jour</accent>",
         "items": [
           "Identité de marque et univers visuel",
           "Gamme de produits et recettes [à confirmer]",
@@ -1144,7 +1144,7 @@
       },
       "franchiseSteps": {
         "eyebrow": "Comment Ça Marche",
-        "title": "Du Premier Bonjour au Jour de l' <accent>Ouverture</accent>",
+        "title": "Du premier bonjour au jour de l’<accent>ouverture</accent>",
         "items": [
           "Prenez contact",
           "Première conversation",
@@ -1157,7 +1157,7 @@
       "franchiseForm": {
         "eyebrow": "Demande de Franchise",
         "title": "Parlez-nous de Votre <accent>Projet</accent>",
-        "text": "Partager quelques mots sur vous-même et l'endroit que vous avez en tête. Nous lisons chaque demande.",
+        "text": "Partagez quelques mots sur vous et sur le lieu que vous avez en tête. Nous lisons chaque demande.",
         "fields": {
           "name": "Nom complet",
           "email": "E-mail",
@@ -1470,7 +1470,7 @@
           {
             "title": "Vos Choix",
             "body": [
-              "Vous pouvez accepter, refuser ou personnaliser les cookies via la banneau de cookies, et changer votre choix à tout moment. Vous pouvez également gérer les cookies dans les paramètres de votre navigateur."
+              "Vous pouvez accepter, refuser ou personnaliser les cookies via le bandeau de cookies, et modifier votre choix à tout moment. Vous pouvez également gérer les cookies dans les paramètres de votre navigateur."
             ]
           }
         ],
@@ -1559,7 +1559,7 @@
       },
       "notice": {
         "title": "Avis Important",
-        "text": "Nos desserts sont faits dans une cuisine qui manipule le lait, les œufs, le gluten, les noix, les cacahuètes, le soja et d'autres allergènes. Nous ne pouvons pas garantir qu'aucun produit est complètement exempt de traces d'allergènes. Si vous avez une allergie ou une intolérance, demandez à un membre de notre équipe avant de commander."
+        "text": "Nos desserts sont préparés dans une cuisine qui manipule le lait, les œufs, le gluten, les noix, les cacahuètes, le soja et d’autres allergènes. Nous ne pouvons garantir qu’un produit soit totalement exempt de traces d’allergènes. Si vous avez une allergie ou une intolérance, demandez à un membre de notre équipe avant de commander."
       },
       "table": {
         "eyebrow": "Allergènes",
@@ -1616,7 +1616,7 @@
     "notFound": {
       "code": "404",
       "title": "Oups, cette page a <accent>Fondu</accent>",
-      "text": "Marcelo la cherche en cuisine, et Milo pense qu'il a peut-être la mangée. Revenons à quelque chose de sucré.",
+      "text": "Marcelo la cherche en cuisine, et Milo pense qu’il l’a peut-être mangée. Revenons à quelque chose de sucré.",
       "home": "Retour à l'Accueil",
       "creations": "Voir Nos Créations",
       "line": "Chaque moment a sa douceur, même celui-ci.",
@@ -1624,12 +1624,12 @@
     }
   },
   "SiteFooter": {
-    "tagline": "Desserts Artisanaux",
+    "tagline": "Desserts artisanaux",
     "rights": "© {year} Momento. Tous droits réservés.",
-    "createdBy": "Site par",
+    "createdBy": "Site réalisé par",
     "contact": "Contact",
-    "explore": "Explorer",
-    "follow": "Suivez-nous",
+    "explore": "Découvrir",
+    "follow": "Nous suivre",
     "social": {
       "instagram": "Instagram",
       "tiktok": "TikTok",
