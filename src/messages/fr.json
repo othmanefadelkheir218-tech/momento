@@ -556,7 +556,7 @@
     },
     "whyMomento": {
       "eyebrow": "Pourquoi Momento",
-      "title": "Trois raisons de prendre <accent>son moment</accent>.",
+      "title": "Trois raisons de prendre <accent>votre moment</accent>.",
       "homemade": {
         "title": "Fait maison",
         "text": "Des recettes artisanales, pensées par Marcelo, goûtées avant d’être servies."
@@ -567,7 +567,7 @@
       },
       "layers": {
         "title": "Des couches à voir",
-        "text": "Le pot est transparent : on voit déjà ce qu’on va goûter."
+        "text": "Le pot est transparent : vous voyez déjà ce que vous allez goûter."
       }
     },
     "storyQuote": {
@@ -689,14 +689,11 @@
         "format": "Format",
         "formatValue": "Pot individuel",
         "formatWeight": "Pot individuel, {weight}",
-        "formatTbc": "Pot individuel [taille en g ou ml à confirmer]",
         "availability": "Disponibilité",
         "availabilityValues": {
           "everyday": "Gamme Quotidienne",
           "seasonal": "Saisonnier"
         },
-        "allergens": "Allergènes",
-        "allergensValue": "Voir le tableau des allergènes",
         "storage": "Stockage",
         "storageValue": "À conserver au réfrigérateur. [Durée de conservation à confirmer]",
         "sayEyebrow": "Marcelo & Milo disent",
@@ -712,83 +709,107 @@
         "relatedTitle": "Vous aimerez peut-être aussi <accent>ceci</accent>",
         "seeAll": "Voir toutes nos créations"
       },
+      "inside": {
+        "eyebrow": "Allergènes et nutrition",
+        "title": "Ce qu'il y a <accent>dedans</accent>",
+        "allergensTitle": "Allergènes",
+        "contains": "Contient",
+        "traces": "Peut contenir des traces de",
+        "none": "Aucun indiqué",
+        "tbc": "[À confirmer]",
+        "nutritionTitle": "Valeurs nutritionnelles pour 100 g",
+        "seeTable": "Comparer toutes nos créations"
+      },
       "products": {
         "speculoosSaltedCaramel": {
           "name": "Spéculoos Caramel Beurre Salé",
           "short": "Crémeux, caramel salé, croustillant speculoos",
-          "description": "Crémeux, caramel salé avec un croustillant speculoos. Un pot sucré-salé pour ceux qui aiment un peu de contraste.",
+          "tagline": "La rivière d'ambre",
+          "description": "Quelque part au-dessus de la crème, une rivière de caramel salé coule, lente et dorée. Des miettes de speculoos bordent ses rives, croustillantes et joliment épicées. Une cuillerée, et vous voilà emporté.",
           "quote": "Une pincée de sel dans le caramel, et le speculoos chante un peu plus fort. C'est tout le secret."
         },
         "speculoos": {
           "name": "Spéculoos",
           "short": "Lisse et biscuité",
-          "description": "Lisse et biscuité. Un classique réconfortant pour tous ceux qui aiment le goût speculoos.",
+          "tagline": "Le biscuit qui gardait son secret",
+          "description": "Entre deux couches de crème court un sentier doré de crumble épicé. Suivez-le jusqu'en haut, où un biscuit entier attend sous un voile de cacao. Brisez-le doucement. C'est là que l'histoire commence.",
           "quote": "Certaines saveurs vous rappellent la maison. Le speculoos en fait partie, donc je ne me dépêche jamais."
         },
         "tiramisuClassique": {
           "name": "Tiramisu Classique",
           "short": "Le tiramisu intemporel",
-          "description": "Le tiramisu intemporel, préparé à l’ancienne et servi dans un pot à emporter partout.",
+          "tagline": "Là où tout a commencé",
+          "description": "Il était une fois de la crème, du café et du cacao, rien de plus. Un nuage de mascarpone, un biscuit qui a bu son café, et une douce neige de cacao par-dessus. La première histoire que nous ayons racontée, et celle que nous ne nous lassons jamais de raconter.",
           "quote": "Café, mascarpone, patience. Je n'ai rien changé, et je ne changerai jamais."
         },
         "oreo": {
           "name": "Oreo",
           "short": "Crémeux et croustillant",
-          "description": "Crémeux et croustillant. Un pot ludique pour les amateurs de biscuits.",
+          "tagline": "Minuit et crème",
+          "description": "La nuit tombe doucement dans ce pot. Des miettes de biscuit sombre flottent dans la crème comme des étoiles, et un ciel profond et croquant se pose par-dessus. Pour ceux qui aiment leurs rêves avec un peu de croquant.",
           "quote": "Je voulais voir ce qui se passe quand la crème rencontre un biscuit. Maintenant, personne ne veut que ça finisse."
         },
         "snickers": {
           "name": "Snickers",
           "short": "Caramel, chocolat, cacahuètes",
-          "description": "Caramel, chocolat et cacahuètes ensemble dans un pot généreux.",
+          "tagline": "Le trésor au sommet",
+          "description": "Toute aventure a besoin d'un trésor. Ici, il repose bien en vue : chocolat, caramel et cacahuète, sur un tourbillon des deux. En dessous, un nuage de crème et un cœur cacahuète-caramel qui vaut la peine d'être déterré.",
           "quote": "Caramel, chocolat, cacahuètes. Pourquoi en choisir un seul quand la cuillère peut tous les trouver ?"
         },
         "pistache": {
           "name": "Pistache",
           "short": "Onctueux, au goût de fruit sec",
-          "description": "Onctueux, avec la saveur délicate de la pistache.",
+          "tagline": "Le jardin secret",
+          "description": "Au fond de ce pot s'étend une prairie vert tendre de crème de pistache. Au-dessus, un biscuit moelleux, un nuage de mascarpone et des pistaches concassées, semées comme les premières feuilles du printemps. Un petit jardin, rien que pour vous.",
           "quote": "La pistache a besoin d'une main douce. Trop et elle crie ; juste assez et elle chuchote."
         },
         "bueno": {
           "name": "Bueno",
           "short": "Crémeux et chocolaté",
-          "description": "Crémeux et chocolaté. Doux, indulgent et facile à aimer.",
+          "tagline": "La valse de la noisette",
+          "description": "La crème de noisette mène, la gaufrette croustillante suit, et le mascarpone glisse entre les deux. Par-dessus, des copeaux de chocolat au lait tournoient comme si la musique ne s'était jamais arrêtée. Une danse en trois couches, et vous avez la meilleure place.",
           "quote": "Noisette, chocolat et un nuage de crème. J'ai goûté trois fois, juste pour être sûr."
         },
         "citron": {
           "name": "Citron",
           "short": "Frais et piquant",
-          "description": "Frais et piquant. Un pot léger et brillant pour une fin fraîche.",
+          "tagline": "Une goutte de soleil",
+          "description": "Un biscuit doré en bas, une crème onctueuse au milieu, et par-dessus un curd de citron aussi lumineux qu'un matin d'été. Il vous réveille en douceur, comme commencent les belles journées.",
           "quote": "Après un bon repas, un peu de citron. Ça réveille la cuillère et le sourire."
         },
         "mangue": {
           "name": "Mangue",
           "short": "Fruité et ensoleillé",
-          "description": "Fruité et ensoleillé. Un goût de soleil à chaque cuillère.",
+          "tagline": "L'heure dorée",
+          "description": "Il y a un moment, juste avant le coucher du soleil, où tout devient or. Nous l'avons gardé ici : une mangue brillante sur une crème onctueuse et une base de biscuit dorée. Des vacances qui tiennent dans le creux de la main.",
           "quote": "Un jour gris, j'ouvre une Mangue. Vacances instantanées, sans valise nécessaire."
         },
         "framboise": {
           "name": "Framboise",
           "short": "Frais et acidulé",
-          "description": "Frais et acidulé. Brillant, fruité et rafraîchissant.",
+          "tagline": "La couronne de rubis",
+          "description": "Une crème cheesecake, calme et ivoire, coiffée d'une couronne de framboise rouge profond. Douce d'abord, puis juste assez acidulée pour vous faire sourire. Digne d'un tout petit royaume : le vôtre.",
           "quote": "Une framboise doit être un peu acide. C'est ce qui garde la douceur honnête."
         },
         "nutellaCrousti": {
           "name": "Nutella Crousti",
           "short": "Riche et croustillant",
-          "description": "Riche et croustillant. Un pot noisette et chocolat qui croque sous la dent.",
+          "tagline": "Le croquant dans les nuages",
+          "description": "Une crème noisette-chocolat, légère comme une rêverie. Cachée en son cœur, une couche qui craque quand la cuillère la trouve. Par-dessus, une finition brillante et une pluie de croquant doré, comme la dernière page d'une belle histoire.",
           "quote": "Écoutez bien : ce petit croustillant est le plus beau son de toute la cuisine."
         },
         "redVelvet": {
           "name": "Velours Rouge",
           "short": "Doux et velouté",
-          "description": "Doux et velouté. Un dessert fin et élégant, délicatement sucré.",
+          "tagline": "Le rideau de velours",
+          "description": "Le rideau se lève sur un rouge profond. De tendres miettes de red velvet s'ouvrent sur une crème blanche au fromage frais, couche après couche. Chaque cuillerée est un petit soir de première.",
           "quote": "Un red velvet doit être comme une écharpe douce : élégant, délicat, jamais trop."
         },
         "mousseAuChocolat": {
           "name": "Mousse au Chocolat",
           "short": "Soyeuse et chocolatée",
-          "description": "Soyeuse et chocolatée. Une mousse au chocolat légère et lisse.",
+          "tagline": "Légère comme un vœu",
+          "description": "Une couleur, une texture, rien à cacher. Une mousse au chocolat au lait si aérienne qu'elle semble flotter, couronnée de quelques copeaux de chocolat. Fermez les yeux. Faites-la durer.",
           "quote": "Une bonne mousse est surtout de l'air et de la patience. Le chocolat fait le reste."
         },
         "cookies": {
@@ -891,7 +912,7 @@
           "Un peu rêveur et parfois maladroit"
         ],
         "values": "Savoir-faire, qualité, passion et authenticité.",
-        "quote": "[Courte phrase signature de Marcelo, à confirmer]",
+        "quote": "Juste ce qu'il faut. Jamais une goutte de plus.",
         "imageAlt": "Marcelo versant de la crème dans un pot Momento"
       },
       "milo": {
@@ -905,7 +926,7 @@
           "Amusant et adorable"
         ],
         "values": "Innovation, créativité, découverte et indulgence.",
-        "quote": "[Courte phrase signature de Milo, à confirmer]",
+        "quote": "Une cuillère ? Pourquoi pas trois !",
         "imageAlt": "Milo goûtant un dessert avec sa cuillère"
       },
       "duo": {

@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { accent } from "@/components/ui/Accent";
 import FadeIn from "@/components/ui/FadeIn";
 import Section from "@/components/ui/Section";
@@ -13,8 +13,9 @@ const COLUMNS = ["product", "portion", "energy", "fat", "saturates", "carbs", "s
 
 export default function NutritionTable() {
     const t = useTranslations("Sections.allergens.nutrition");
+    const locale = useLocale(); // 28.6 in English, 28,6 in French, Dutch and German
     const names = useTranslations("Sections.creations.products");
-    const g = (value: number) => t("grams", { value: String(value) });
+    const g = (value: number) => t("grams", { value: value.toLocaleString(locale) });
 
     const rows = CREATIONS.map((c) => {
         const n = c.nutrition;

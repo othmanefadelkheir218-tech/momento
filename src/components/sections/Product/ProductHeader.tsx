@@ -9,7 +9,8 @@ import { ROUTES } from "@/Data/routes";
 import type { Creation } from "@/Data/creations";
 
 // The top of a product page: a back link, then the pot, big, on the left; on the right its
-// categories, name, one-line description, "Handmade · Ready to take away" and its description.
+// categories, name, one-line description, "Handmade · Ready to take away", then its story: a title
+// (tagline) and the description.
 
 export default function ProductHeader({ creation }: { creation: Creation }) {
     const t = useTranslations("Sections.creations");
@@ -46,9 +47,10 @@ export default function ProductHeader({ creation }: { creation: Creation }) {
                             <span aria-hidden className="h-px w-6 bg-caramel" />
                             <span>{t("product.badges.takeaway")}</span>
                         </p>
-                        <p className="mt-8 max-w-[46ch] border-t border-burgundy/15 pt-8 font-body text-[clamp(17px,1.15vw,21px)] leading-[1.7] text-chocolate">
-                            {p("description")}
-                        </p>
+                        <div className="mt-8 max-w-[46ch] border-t border-burgundy/15 pt-8">
+                            <p className="font-display font-medium text-burgundy text-[clamp(24px,2vw,34px)] leading-snug">“{p("tagline")}”</p>
+                            <p className="mt-4 font-body text-[clamp(17px,1.15vw,21px)] leading-[1.7] text-chocolate">{p("description")}</p>
+                        </div>
                     </FadeIn>
                 </div>
             </div>

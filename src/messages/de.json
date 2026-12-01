@@ -566,7 +566,7 @@
         "text": "Individuell und großzügig, zum Mitnehmen und zum Genießen mit dem Löffel."
       },
       "layers": {
-        "title": "Schichten zum Ansehen",
+        "title": "Schichten, die Sie sehen",
         "text": "Der Becher ist durchsichtig: Sie sehen schon, was Sie gleich probieren."
       }
     },
@@ -689,14 +689,11 @@
         "format": "Format",
         "formatValue": "Einzelbecher",
         "formatWeight": "Einzelbecher, {weight}",
-        "formatTbc": "Einzelbecher [Größe in g oder ml noch zu bestätigen]",
         "availability": "Verfügbarkeit",
         "availabilityValues": {
           "everyday": "Standardsortiment",
           "seasonal": "Saisonal"
         },
-        "allergens": "Allergene",
-        "allergensValue": "Siehe Allergentabelle",
         "storage": "Aufbewahrung",
         "storageValue": "Gekühlt aufbewahren. [Haltbarkeit noch zu bestätigen]",
         "sayEyebrow": "Marcelo & Milo sagen",
@@ -712,83 +709,107 @@
         "relatedTitle": "Das könnte Ihnen auch <accent>gefallen</accent>",
         "seeAll": "Alle unsere Kreationen ansehen"
       },
+      "inside": {
+        "eyebrow": "Allergene und Nährwerte",
+        "title": "Was <accent>drin</accent> ist",
+        "allergensTitle": "Allergene",
+        "contains": "Enthält",
+        "traces": "Kann Spuren enthalten von",
+        "none": "Keine angegeben",
+        "tbc": "[Noch zu bestätigen]",
+        "nutritionTitle": "Nährwerte pro 100 g",
+        "seeTable": "Alle Kreationen vergleichen"
+      },
       "products": {
         "speculoosSaltedCaramel": {
           "name": "Spekulatius & Salzkaramell",
           "short": "Cremig, Salzkaramell, knuspriger Spekulatius",
-          "description": "Cremiges Salzkaramell mit knusprigem Spekulatius. Ein süß-salziger Becher für alle, die ein wenig Kontrast lieben.",
+          "tagline": "Der Bernsteinfluss",
+          "description": "Irgendwo über der Creme fließt ein Fluss aus gesalzenem Karamell, langsam und golden. Spekulatiusbrösel säumen seine Ufer, knusprig und warm gewürzt. Ein Löffel, und Sie werden davongetragen.",
           "quote": "Eine Prise Salz im Karamell, und der Spekulatius singt ein bisschen lauter. Das ist das ganze Geheimnis."
         },
         "speculoos": {
           "name": "Spekulatius",
           "short": "Zart und keksig",
-          "description": "Zart und keksig. Ein wohltuender Klassiker für alle, die den Geschmack von Spekulatius lieben.",
+          "tagline": "Der Keks, der sein Geheimnis bewahrte",
+          "description": "Zwischen zwei Schichten Creme verläuft ein goldener Pfad aus würzigem Crumble. Folgen Sie ihm nach oben, wo ein ganzer Keks unter einem Schleier aus Kakao wartet. Brechen Sie ihn sanft. Dort beginnt die Geschichte.",
           "quote": "Manche Aromen erinnern an Zuhause. Spekulatius ist eines davon, deshalb lasse ich mir dabei Zeit."
         },
         "tiramisuClassique": {
           "name": "Klassisches Tiramisu",
           "short": "Das zeitlose Tiramisu",
-          "description": "Das zeitlose Tiramisu, traditionell zubereitet und in einem Becher serviert, den Sie überallhin mitnehmen können.",
+          "tagline": "Wo alles begann",
+          "description": "Es war einmal nur Creme, Kaffee und Kakao. Eine Wolke aus Mascarpone, ein Biskuit, der seinen Kaffee getrunken hat, und ein sanfter Schneefall aus Kakao obendrauf. Die erste Geschichte, die wir je erzählt haben, und die, die wir nie müde werden zu erzählen.",
           "quote": "Kaffee, Mascarpone, Geduld. Ich habe nichts verändert und werde es auch nie tun."
         },
         "oreo": {
           "name": "Oreo",
           "short": "Cremig und knusprig",
-          "description": "Cremig und knusprig. Ein verspielter Becher für Keksliebhaber.",
+          "tagline": "Mitternacht und Creme",
+          "description": "In diesem Becher bricht sanft die Nacht herein. Dunkle Keksbrösel treiben wie Sterne durch die Creme, und ein tiefer, krümeliger Himmel legt sich darüber. Für alle, die ihre Träume gern mit ein wenig Knusper mögen.",
           "quote": "Ich wollte sehen, was passiert, wenn Creme auf Keks trifft. Jetzt will niemand, dass es endet."
         },
         "snickers": {
           "name": "Snickers",
           "short": "Karamell, Schokolade, Erdnüsse",
-          "description": "Karamell, Schokolade und Erdnüsse, vereint in einem großzügigen Becher.",
+          "tagline": "Der Schatz obendrauf",
+          "description": "Jedes Abenteuer braucht einen Schatz. Hier liegt er ganz offen: Schokolade, Karamell und Erdnuss, auf einem Wirbel aus beidem. Darunter eine Wolke aus Creme und ein Herz aus Erdnuss und Karamell, nach dem es sich zu graben lohnt.",
           "quote": "Karamell, Schokolade, Erdnüsse. Warum sich entscheiden, wenn der Löffel alle drei findet?"
         },
         "pistache": {
           "name": "Pistazie",
           "short": "Zart und nussig",
-          "description": "Zart und nussig, mit dem feinen Aroma der Pistazie.",
+          "tagline": "Der geheime Garten",
+          "description": "Am Boden dieses Bechers liegt eine zartgrüne Wiese aus Pistaziencreme. Darüber weicher Biskuit, eine Wolke aus Mascarpone und gehackte Pistazien, verstreut wie die ersten Blätter des Frühlings. Ein kleiner Garten, ganz für Sie allein.",
           "quote": "Pistazie braucht eine behutsame Hand. Zu viel, und sie schreit; genau richtig, und sie flüstert."
         },
         "bueno": {
           "name": "Bueno",
           "short": "Cremig und schokoladig",
-          "description": "Cremig und schokoladig. Weich, genussvoll und leicht zu lieben.",
+          "tagline": "Der Haselnusswalzer",
+          "description": "Die Haselnusscreme führt, die knusprige Waffel folgt, und Mascarpone gleitet dazwischen. Obendrauf drehen sich Milchschokoladenlocken, als hätte die Musik nie aufgehört. Ein Tanz in drei Schichten, und Sie haben den besten Platz.",
           "quote": "Haselnuss, Schokolade und eine Wolke aus Creme. Ich habe dreimal probiert, nur um sicherzugehen."
         },
         "citron": {
           "name": "Zitrone",
           "short": "Frisch und spritzig",
-          "description": "Frisch und spritzig. Ein leichter, heller Becher für einen frischen Abschluss.",
+          "tagline": "Ein Tropfen Sonnenschein",
+          "description": "Unten ein goldener Keksboden, in der Mitte zarte Creme und obendrauf ein Lemon Curd, so strahlend wie ein Sommermorgen. Er weckt Sie sanft, so wie gute Tage beginnen.",
           "quote": "Nach einem guten Essen ein wenig Zitrone. Das weckt den Löffel und das Lächeln."
         },
         "mangue": {
           "name": "Mango",
           "short": "Fruchtig und sonnig",
-          "description": "Fruchtig und sonnig. Ein Hauch Sonne in jedem Löffel.",
+          "tagline": "Die goldene Stunde",
+          "description": "Es gibt einen Moment kurz vor Sonnenuntergang, in dem alles golden wird. Den haben wir hier eingefangen: glänzende Mango auf zarter Creme und einem goldenen Keksboden. Ein Urlaub, der in Ihre Handfläche passt.",
           "quote": "An einem grauen Tag öffne ich eine Mango. Sofort Urlaub, ganz ohne Koffer."
         },
         "framboise": {
           "name": "Himbeere",
           "short": "Frisch und säuerlich",
-          "description": "Frisch und säuerlich. Lebhaft, fruchtig und erfrischend.",
+          "tagline": "Die Rubinkrone",
+          "description": "Eine Cheesecake-Creme, ruhig und elfenbeinfarben, mit einer Krone aus tiefroter Himbeere. Erst süß, dann gerade frisch genug, um Sie lächeln zu lassen. Wie geschaffen für ein sehr kleines Königreich: Ihres.",
           "quote": "Eine Himbeere muss ein wenig sauer sein. Das hält die Süße ehrlich."
         },
         "nutellaCrousti": {
           "name": "Nutella Crousti",
           "short": "Intensiv und knusprig",
-          "description": "Intensiv und knusprig. Ein Nuss-Schokoladen-Becher mit knackigem Biss.",
+          "tagline": "Knusper in den Wolken",
+          "description": "Eine Haselnuss-Schokoladen-Creme, leicht wie ein Tagtraum. In ihrer Mitte verborgen: eine Schicht, die knistert, wenn der Löffel sie findet. Obendrauf ein glänzender Abschluss und eine Prise goldener Knusper, wie die letzte Seite einer guten Geschichte.",
           "quote": "Hören Sie genau hin: Dieses kleine Knuspern ist das schönste Geräusch in der ganzen Küche."
         },
         "redVelvet": {
           "name": "Red Velvet",
           "short": "Weich und samtig",
-          "description": "Weich und samtig. Ein zartes, elegantes Dessert mit sanfter Süße.",
+          "tagline": "Der Samtvorhang",
+          "description": "Der Vorhang hebt sich in tiefem Rot. Zarte Red-Velvet-Brösel öffnen sich zu einer weißen Frischkäsecreme, Schicht um Schicht. Jeder Löffel ist eine kleine Premiere.",
           "quote": "Red Velvet soll sich anfühlen wie ein weicher Schal: elegant, sanft, nie zu viel."
         },
         "mousseAuChocolat": {
           "name": "Mousse au Chocolat",
           "short": "Seidig und schokoladig",
-          "description": "Seidig und schokoladig. Eine leichte, zarte Schokoladenmousse.",
+          "tagline": "Leicht wie ein Wunsch",
+          "description": "Eine Farbe, eine Textur, nichts zu verbergen. Eine Milchschokoladenmousse, so luftig, dass sie zu schweben scheint, gekrönt von ein paar Schokoladenspänen. Schließen Sie die Augen. Lassen Sie sie lange währen.",
           "quote": "Eine gute Mousse besteht vor allem aus Luft und Geduld. Den Rest erledigt die Schokolade."
         },
         "cookies": {
@@ -891,7 +912,7 @@
           "Ein wenig verträumt und manchmal ungeschickt"
         ],
         "values": "Handwerk, Qualität, Leidenschaft und Echtheit.",
-        "quote": "[Kurzer typischer Satz von Marcelo, noch zu bestätigen]",
+        "quote": "Gerade genug. Nie ein Tropfen mehr.",
         "imageAlt": "Marcelo spritzt Creme in einen Momento-Becher"
       },
       "milo": {
@@ -905,7 +926,7 @@
           "Lustig und liebenswert"
         ],
         "values": "Innovation, Kreativität, Entdeckung und Genuss.",
-        "quote": "[Kurzer typischer Satz von Milo, noch zu bestätigen]",
+        "quote": "Ein Löffel? Warum nicht drei!",
         "imageAlt": "Milo probiert mit seinem Löffel ein Dessert"
       },
       "duo": {

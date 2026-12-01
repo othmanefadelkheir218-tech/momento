@@ -5,6 +5,7 @@ import PageShell from "@/components/ui/PageShell";
 import ProductHeader from "@/components/sections/Product/ProductHeader";
 import ProductViews from "@/components/sections/Product/ProductViews";
 import ProductFacts from "@/components/sections/Product/ProductFacts";
+import ProductInside from "@/components/sections/Product/ProductInside";
 import ProductQuote from "@/components/sections/Product/ProductQuote";
 import RelatedCreations from "@/components/sections/Product/RelatedCreations";
 import { CREATIONS, findCreation } from "@/Data/creations";
@@ -32,6 +33,7 @@ export default async function CreationPage({ params }: Params) {
             <ProductHeader creation={creation} />
             <ProductViews creation={creation} />
             <ProductFacts creation={creation} />
+            <ProductInside creation={creation} />
             <ProductQuote creation={creation} />
             <RelatedCreations creation={creation} />
         </PageShell>

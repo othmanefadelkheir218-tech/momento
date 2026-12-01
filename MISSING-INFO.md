@@ -4,7 +4,9 @@ Everything on the site that still says **\[To be confirmed\]**, **\[TBC\]** or s
 
 **How to edit a text:** open `src/messages/en.json` and search for the key (for example `Sections.partner.order`). The key path follows the nesting in the file: `Sections` → `partner` → `order` → `rows`. Numbers like `items[1]` mean "the 2nd item of the list" (counting starts at 0). **Make the same change in** `fr.json`**,** `nl.json` **and** `de.json`**.**
 
-*Last reviewed: 30 November 2026.*
+*Last reviewed: 1 December 2026.*
+
+<span style="color:#2E7D32">**Text in green = new information received on 1 December 2026, already put on the site.**</span> ☑ = done.
 
 ---
 
@@ -35,24 +37,26 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 | --- | --- | --- | --- |
 | ☐ | **Storage: frozen or refrigerated?** task.md says "Keep refrigerated", but the supplier spec sheets say *stored frozen (−18 °C), keep max. 7 days at 2–4 °C after thawing, do not refreeze*. Choose the right wording | Every product page, Become a Partner (order details), Questions | `Sections.creations.product.storageValue`, `Sections.partner.order.rows[2].value`, `Sections.questions.groups.creations.items[1].a[0]` |
 | ☐ | Shelf life (the spec sheets give 282 to 365 days frozen, depending on the product) | Every product page | `Sections.creations.product.storageValue` |
-| ☐ | Size of the pot for Tiramisu Classique and Nutella Crousti (the others show the weight from their spec sheet: 100 g, 110 g, 115 g or 120 g; check those too) | Their product pages, nutrition table | `weight` in `src/Data/MomentoProducts.ts` (empty = "\[to be confirmed\]") |
-| ☐ | **Cookies is not a pot.** Its photos show a 480 g bag of 6 frozen cookie-dough balls "to bake at home". Decide: is it part of the creations? If yes, it needs its own one-line description, description, format ("Bag of 6, 480 g"?) and quote | Our Creations, Cookies page | `Sections.creations.products.cookies` (short, description, quote) |
-| ☐ | Which creations are **seasonal**? Today all 14 are "Everyday range", so the "Seasonal specials" filter shows "No creations found" | Our Creations (filter + seasonal section), product pages | `type` of each line in `src/Data/creations.ts` (`"everyday"` or `"seasonal"`) |
-| ☐ | Which creations are the **newest**? "Newest first" uses the order of the list in `creations.ts` (the last line = newest) | Our Creations (sort) | order of the lines in `src/Data/creations.ts` |
+| ☑ | Size of the pot for Tiramisu Classique and Nutella Crousti (the others show the weight from their spec sheet: 100 g, 110 g, 115 g or 120 g; check those too)<br><span style="color:#2E7D32">**✔ Answer: show exactly what is in each product's .txt file, nothing more. Weights checked (100 / 110 / 115 / 120 g). Classique and Nutella Crousti have no weight in their .txt, so their page now says "Individual pot" only (no "[to be confirmed]").**</span> | Their product pages, nutrition table | `weight` in `src/Data/MomentoProducts.ts` (empty = "\[to be confirmed\]") |
+| ☑ | **Cookies is not a pot.** Its photos show a 480 g bag of 6 frozen cookie-dough balls "to bake at home". Decide: is it part of the creations? If yes, it needs its own one-line description, description, format ("Bag of 6, 480 g"?) and quote<br><span style="color:#2E7D32">**✔ Decision: Cookies is hidden from the site for now (no card, no page, not in the allergen and nutrition tables). To show it again: remove `hidden: true` on its line in `src/Data/creations.ts`.**</span> | Our Creations, Cookies page | `Sections.creations.products.cookies` (short, description, quote) |
+| ☑ | Which creations are **seasonal**? Today all 14 are "Everyday range", so the "Seasonal specials" filter shows "No creations found" | Our Creations (filter + seasonal section), product pages | `type` of each line in `src/Data/creations.ts` (`"everyday"` or `"seasonal"`)<br><span style="color:#2E7D32">**✔ Answer: none. All creations are always available, so all stay "Everyday range".**</span> |
+| ☑ | Which creations are the **newest**? "Newest first" uses the order of the list in `creations.ts` (the last line = newest) | Our Creations (sort) | order of the lines in `src/Data/creations.ts`<br><span style="color:#2E7D32">**✔ Answer: no newest creations. The list order stays as it is.**</span> |
 
 ### Allergens: must be checked before the site goes live
+
+<span style="color:#2E7D32">**New (1 December 2026): each product page now shows its own allergens and nutrition values ("What is inside"), from the same data as the Allergens & Nutrition page. Correcting a value once updates both places.**</span>
 
 | ☐ | What is missing | Where to edit |
 | --- | --- | --- |
 | ☐ | **The whole allergen table is a draft**, copied from the supplier spec sheets ("Contient…" / "Peut contenir des traces de…"). Every value must be checked against the official recipes. Note: most tiramisus list **fish** (gelatine) | `ALLERGEN_TABLE` in `src/Data/allergens.ts` |
-| ☐ | Allergens of Tiramisu Classique, Nutella Crousti, Cookies (no spec sheet yet: all "\[TBC\]") | same file |
+| ☐ | Allergens of Tiramisu Classique, Nutella Crousti, Cookies (no spec sheet yet: all "\[TBC\]")<br><span style="color:#2E7D32">**✔ Cookies is hidden: only Classique and Nutella Crousti are still needed.**</span> | same file |
 | ☐ | When everything is verified: remove the red-flag sentence above the table (beloong to zakariya this part) | `Sections.allergens.table.draft` |
 
 ### Nutrition (per 100 g)
 
 | ☐ | What is missing | Where to edit |
 | --- | --- | --- |
-| ☐ | Nutrition values of Tiramisu Classique, Bueno, Nutella Crousti, Cookies | `nutrition` in `src/Data/MomentoProducts.ts` (Cookies has no line yet: add one, or ask me) |
+| ☐ | Nutrition values of Tiramisu Classique, Bueno, Nutella Crousti, Cookies | `nutrition` in `src/Data/MomentoProducts.ts` (Cookies has no line yet: add one, or ask me)<br><span style="color:#2E7D32">**✔ Cookies is hidden: no longer needed.**</span> |
 | ☐ | Check the other values (copied from spec sheets; some sheets were incomplete) and remove "\[All values to be completed…\]" | `Sections.allergens.nutrition.note` |
 
 ## 4. For businesses (B2B) (ask: sales)
@@ -88,8 +92,9 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 
 | ☐ | What is missing | Where it shows | Where to edit |
 | --- | --- | --- | --- |
-| ☐ | Marcelo's signature line (a short sentence he always says) | Meet Marcelo & Milo | `Sections.characters.marcelo.quote` |
-| ☐ | Milo's signature line | Meet Marcelo & Milo | `Sections.characters.milo.quote` |
+| ☑ | Marcelo's signature line (a short sentence he always says) | Meet Marcelo & Milo | `Sections.characters.marcelo.quote`<br><span style="color:#2E7D32">**✔ « Just enough. Never a drop more. » (set in the 4 languages)**</span> |
+| ☑ | Milo's signature line | Meet Marcelo & Milo | `Sections.characters.milo.quote`<br><span style="color:#2E7D32">**✔ « One spoon? Why not three! » (set in the 4 languages)**</span> |
+| ☑ | <span style="color:#2E7D32">**✔ New: the story title and description of the 13 creations (e.g. Classique, "Where It All Began"). Set in English and translated into French, Dutch and German. The title shows above the description on each product page.**</span> | Each product page | `Sections.creations.products.<product>.tagline` and `.description` |
 | ☐ | The product quotes were written by me (one per creation, Marcelo or Milo): read them and change any you don't like | Each product page | `Sections.creations.products.<product>.quote` (who speaks: `voice` in `src/Data/creations.ts`) |
 | ☐ | Links to the Reels / playlists of each mini-series (until then, "Watch the episodes" opens the Instagram page) | The Momento World | `reel` of each line in `src/Data/miniSeries.ts` |
 

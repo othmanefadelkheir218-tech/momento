@@ -689,14 +689,11 @@
         "format": "Format",
         "formatValue": "Individual pot",
         "formatWeight": "Individual pot, {weight}",
-        "formatTbc": "Individual pot [size in g or ml to be confirmed]",
         "availability": "Availability",
         "availabilityValues": {
           "everyday": "Everyday range",
           "seasonal": "Seasonal"
         },
-        "allergens": "Allergens",
-        "allergensValue": "See the allergen table",
         "storage": "Storage",
         "storageValue": "Keep refrigerated. [Shelf life to be confirmed]",
         "sayEyebrow": "Marcelo & Milo say",
@@ -712,83 +709,107 @@
         "relatedTitle": "You may also <accent>like</accent>",
         "seeAll": "See all our creations"
       },
+      "inside": {
+        "eyebrow": "Allergens & nutrition",
+        "title": "What is <accent>inside</accent>",
+        "allergensTitle": "Allergens",
+        "contains": "Contains",
+        "traces": "May contain traces of",
+        "none": "None listed",
+        "tbc": "[To be confirmed]",
+        "nutritionTitle": "Nutrition per 100 g",
+        "seeTable": "Compare all our creations"
+      },
       "products": {
         "speculoosSaltedCaramel": {
           "name": "Spéculoos Salted Caramel",
           "short": "Creamy, salted caramel, speculoos crunch",
-          "description": "Creamy, salted caramel with a speculoos crunch. A sweet and salty pot for those who love a little contrast.",
+          "tagline": "The Amber River",
+          "description": "Somewhere above the cream, a river of salted caramel flows slow and golden. Speculoos crumbs line its banks, crisp and warmly spiced. One spoonful, and you are carried away.",
           "quote": "A pinch of salt in the caramel, and the speculoos sings a little louder. That is the whole secret."
         },
         "speculoos": {
           "name": "Spéculoos",
           "short": "Smooth and biscuity",
-          "description": "Smooth and biscuity. A comforting classic for anyone who loves the speculoos flavour.",
+          "tagline": "The Biscuit That Kept Its Secret",
+          "description": "Between two layers of cream runs a golden path of spiced crumble. Follow it to the top, where one whole biscuit waits under a veil of cocoa. Break it gently. That is where the story begins.",
           "quote": "Some flavours remind you of home. Speculoos is one of them, so I never rush it."
         },
         "tiramisuClassique": {
           "name": "Tiramisu Classique",
           "short": "The timeless tiramisu",
-          "description": "The timeless tiramisu, made the traditional way and served in a pot you can take anywhere.",
+          "tagline": "Where It All Began",
+          "description": "Once upon a time, there was only cream, coffee and cocoa. A cloud of mascarpone, biscuit that has drunk its coffee, and a soft snowfall of cocoa on top. The first story we ever told, and the one we never tire of telling.",
           "quote": "Coffee, mascarpone, patience. I did not change a thing, and I never will."
         },
         "oreo": {
           "name": "Oreo",
           "short": "Creamy and crunchy",
-          "description": "Creamy and crunchy. A playful pot for biscuit lovers.",
+          "tagline": "Midnight and Cream",
+          "description": "Night falls softly in this pot. Dark cookie crumbs drift through the cream like stars, and a deep, crumbly sky settles on top. For those who like their dreams with a little crunch.",
           "quote": "I wanted to see what happens when cream meets a biscuit. Now nobody wants it to end."
         },
         "snickers": {
           "name": "Snickers",
           "short": "Caramel, chocolate, peanuts",
-          "description": "Caramel, chocolate and peanuts together in one generous pot.",
+          "tagline": "The Treasure on Top",
+          "description": "Every adventure needs a treasure. Here, it rests in plain sight: chocolate, caramel and peanut, on a swirl of both. Beneath it, a cloud of cream and a peanut-caramel heart worth digging for.",
           "quote": "Caramel, chocolate, peanuts. Why choose one when the spoon can find all three?"
         },
         "pistache": {
           "name": "Pistache",
           "short": "Smooth and nutty",
-          "description": "Smooth and nutty, with the delicate flavour of pistachio.",
+          "tagline": "The Secret Garden",
+          "description": "At the bottom of this pot lies a pale green meadow of pistachio cream. Above it, soft biscuit, a cloud of mascarpone, and chopped pistachios scattered like the first leaves of spring. A small garden, all to yourself.",
           "quote": "Pistachio needs a gentle hand. Too much and it shouts; just enough and it whispers."
         },
         "bueno": {
           "name": "Bueno",
           "short": "Creamy and chocolatey",
-          "description": "Creamy and chocolatey. Soft, indulgent and easy to love.",
+          "tagline": "The Hazelnut Waltz",
+          "description": "Hazelnut cream leads, crisp wafer follows, and mascarpone glides in between. On top, milk-chocolate curls turn as if the music had never stopped. A dance in three layers, and you have the best seat.",
           "quote": "Hazelnut, chocolate and a cloud of cream. I tasted it three times, just to be sure."
         },
         "citron": {
           "name": "Citron",
           "short": "Fresh and zesty",
-          "description": "Fresh and zesty. A light, bright pot for a fresh finish.",
+          "tagline": "A Drop of Sunshine",
+          "description": "Golden biscuit below, smooth cream in the middle, and on top a lemon curd as bright as a summer morning. It wakes you up softly, the way good days begin.",
           "quote": "After a good meal, a little lemon. It wakes up the spoon and the smile."
         },
         "mangue": {
           "name": "Mangue",
           "short": "Fruity and sunny",
-          "description": "Fruity and sunny. A taste of the sun in every spoonful.",
+          "tagline": "The Golden Hour",
+          "description": "There is a moment, just before sunset, when everything turns to gold. We kept it here: glossy mango over smooth cream and a golden biscuit base. A holiday that fits in the palm of your hand.",
           "quote": "On a grey day, I open a Mangue. Instant holiday, no suitcase needed."
         },
         "framboise": {
           "name": "Framboise",
           "short": "Fresh and tangy",
-          "description": "Fresh and tangy. Bright, fruity and refreshing.",
+          "tagline": "The Ruby Crown",
+          "description": "A cheesecake cream, calm and ivory, wearing a crown of deep red raspberry. Sweet at first, then just sharp enough to make you smile. Fit for a very small kingdom: yours.",
           "quote": "A raspberry has to be a little tart. That is what keeps the sweetness honest."
         },
         "nutellaCrousti": {
           "name": "Nutella Crousti",
           "short": "Rich and crunchy",
-          "description": "Rich and crunchy. A hazelnut-chocolate pot with a crisp bite.",
+          "tagline": "The Crunch in the Clouds",
+          "description": "A hazelnut-chocolate cream, light as a daydream. Hidden in its middle, a layer that crackles when the spoon finds it. On top, a glossy finish and a sprinkle of golden crunch, like the last page of a good story.",
           "quote": "Listen closely: that little crunch is the best sound in the whole kitchen."
         },
         "redVelvet": {
           "name": "Red Velvet",
           "short": "Soft and velvety",
-          "description": "Soft and velvety. A smooth, elegant dessert with a gentle sweetness.",
+          "tagline": "The Velvet Curtain",
+          "description": "The curtain rises in deep red. Soft crumbs of red velvet open onto a white cream-cheese cream, layer after layer. Every spoonful is a small opening night.",
           "quote": "Red velvet should feel like a soft scarf: elegant, gentle, never too much."
         },
         "mousseAuChocolat": {
           "name": "Mousse au Chocolat",
           "short": "Silky and chocolatey",
-          "description": "Silky and chocolatey. A light, smooth chocolate mousse.",
+          "tagline": "Light as a Wish",
+          "description": "One colour, one texture, nothing to hide. A milk-chocolate mousse so airy it seems to float, crowned with a few chocolate shavings. Close your eyes. Make it last.",
           "quote": "A good mousse is mostly air and patience. The chocolate does the rest."
         },
         "cookies": {
@@ -891,7 +912,7 @@
           "A little dreamy and sometimes clumsy"
         ],
         "values": "Craft, quality, passion and authenticity.",
-        "quote": "[Short signature line from Marcelo, to be confirmed]",
+        "quote": "Just enough. Never a drop more.",
         "imageAlt": "Marcelo piping cream into a Momento pot"
       },
       "milo": {
@@ -905,7 +926,7 @@
           "Funny and lovable"
         ],
         "values": "Innovation, creativity, discovery and indulgence.",
-        "quote": "[Short signature line from Milo, to be confirmed]",
+        "quote": "One spoon? Why not three!",
         "imageAlt": "Milo tasting a dessert with his spoon"
       },
       "duo": {

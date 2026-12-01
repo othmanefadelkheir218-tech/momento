@@ -78,8 +78,8 @@
     "menuTitle": "Menu"
   },
   "Footer": {
-    "joingMomento": "MELD JE AAN VOOR DE MOMENTO ERVARING",
-    "textMomento": "Het dessert dat uw momenten opnieuw uitvindt. Sluit je bij ons aan en blijf op de hoogte van onze ambachtelijke creaties en bevroren innovaties.",
+    "joingMomento": "MELD U AAN VOOR DE MOMENTO-ERVARING",
+    "textMomento": "Het dessert dat uw momenten opnieuw uitvindt. Sluit u bij ons aan en blijf op de hoogte van onze ambachtelijke creaties en bevroren innovaties.",
     "placeholder": "Uw e-mailadres",
     "subscribe": "Abonneren",
     "sending": "Verzenden...",
@@ -92,7 +92,7 @@
     "contact": {
       "heading": "HEBT U EEN VRAAG? WIJ HEBBEN HET ANTWOORD!",
       "doneTitle": "VOLTOOID: UW VERZOEK WORDT VERWERKT",
-      "doneMessage": "We hebben het formulier naar uw e-mailadres verzonden voor invulling. Wees gerust, uw antwoorden zullen binnenkort worden beoordeeld. Dank je dat je deel uitmaakt van deze spannende reis!",
+      "doneMessage": "We hebben het formulier naar uw e-mailadres verzonden voor invulling. Wees gerust, uw antwoorden zullen binnenkort worden beoordeeld. Dank u dat u deel uitmaakt van deze spannende reis!",
       "labels": {
         "cooperation": "Type samenwerking",
         "city": "Stad",
@@ -132,7 +132,7 @@
     "MainHeading2": "de room",
     "MainDescription": "Verfijnde desserts, verwennerijen verrines en ambachtelijke ijscrèmes, gemaakt om een unieke ervaring in elk moment te bieden. Het geheim zit in de crème.",
     "HeroMarquee": {
-      "row1Part1": "MAAK JE MOMENT * ",
+      "row1Part1": "MAAK UW MOMENT * ",
       "row1Part2": "Kleine momenten, grote herinneringen *",
       "row2Part1": "Het geheim zit in de room *",
       "row2Part2": "Ambachtelijke recepten *",
@@ -162,8 +162,8 @@
     "PartnershipSection": {
       "titleLine1": "We houden van",
       "titleLine2": "partnerschappen",
-      "descriptionPart1": "Stel je je vestiging voor - café, restaurant of winkelruimte - die veel meer biedt dan alleen een dessert.",
-      "descriptionPart2": "Met MOMENTO bied je ambachtelijke creaties die de ervaring van uw klanten verbeteren en uw aanbod eenvoudig en effectief verbeteren."
+      "descriptionPart1": "Stelt u zich uw vestiging voor - café, restaurant of winkelruimte - die veel meer biedt dan alleen een dessert.",
+      "descriptionPart2": "Met MOMENTO biedt u ambachtelijke creaties die de ervaring van uw klanten verbeteren en uw aanbod eenvoudig en effectief verbeteren."
     },
     "Features": {
       "section1": {
@@ -172,7 +172,7 @@
       },
       "section2": {
         "title": "Smaken die inspireren",
-        "description": "Geïnspireerd door traditie en gedreven door creativiteit, biedt ons receptenboek een rijke en gebalanceerde smakenvariatie. Elke proefmoment is een uitnodiging om nieuwe sensaties te ontdekken terwijl je trouw blijft aan authenticiteit."
+        "description": "Geïnspireerd door traditie en gedreven door creativiteit, biedt ons receptenboek een rijke en gebalanceerde smakenvariatie. Elke proefmoment is een uitnodiging om nieuwe sensaties te ontdekken terwijl u trouw blijft aan authenticiteit."
       },
       "section3": {
         "title": "Momenten om te delen",
@@ -185,7 +185,7 @@
     "description": "We zijn een team van gepassioneerde makers.",
     "InANutshell": {
       "titles": [
-        "ERVAAR JE",
+        "ERVAAR UW",
         "MOMENT",
         "ELKE HAPI",
         "VERTELT",
@@ -446,12 +446,12 @@
   },
   "NotFound": {
     "title": "Oeps! Gesmolten.",
-    "description": "Het lijkt erop dat de pagina die u zoekt is gesmolten of nooit heeft bestaan. Maak je geen zorgen, onze traktaties wachten op je elders.",
+    "description": "Het lijkt erop dat de pagina die u zoekt is gesmolten of nooit heeft bestaan. Maakt u zich geen zorgen, onze traktaties wachten elders op u.",
     "button": "Terug naar zoetigheden"
   },
   "BecomeClientPage": {
     "heading": "WORD EEN PARTNER",
-    "subheading": "Sluit je aan bij de MOMENTO-familie en bied premium ambachtelijke desserts aan uw klanten",
+    "subheading": "Sluit u aan bij de MOMENTO-familie en bied uw klanten premium ambachtelijke desserts aan",
     "formTitle": "VOED UW GEGEVENS IN",
     "labels": {
       "businessName": "Bedrijfsnaam",
@@ -542,7 +542,7 @@
     "universCta": "Ontdek ons verhaal",
     "ctaTitle": "Word klant",
     "ctaText": "Wat als u het volgende hoofdstuk van het Momento-verhaal samen met ons schrijft?",
-    "ctaButton": "Sluit je aan",
+    "ctaButton": "Sluit u aan",
     "heroAlt": "De Momento-chefs in hun keuken",
     "universAlt": "Het Momento-atelier"
   },
@@ -566,7 +566,7 @@
         "text": "Individueel en royaal, om overal mee te nemen en met een lepel van te genieten."
       },
       "layers": {
-        "title": "Laagjes om te zien",
+        "title": "Laagjes die u ziet",
         "text": "Het potje is doorzichtig: u ziet al wat u zo gaat proeven."
       }
     },
@@ -689,14 +689,11 @@
         "format": "Formaat",
         "formatValue": "Individueel potje",
         "formatWeight": "Individueel potje, {weight}",
-        "formatTbc": "Individueel potje [inhoud in g of ml nog te bevestigen]",
         "availability": "Beschikbaarheid",
         "availabilityValues": {
           "everyday": "Vast assortiment",
           "seasonal": "Seizoensgebonden"
         },
-        "allergens": "Allergenen",
-        "allergensValue": "Zie de allergenentabel",
         "storage": "Bewaren",
         "storageValue": "Gekoeld bewaren. [Houdbaarheid nog te bevestigen]",
         "sayEyebrow": "Marcelo & Milo zeggen",
@@ -712,83 +709,107 @@
         "relatedTitle": "Misschien vindt u dit ook <accent>lekker</accent>",
         "seeAll": "Bekijk al onze creaties"
       },
+      "inside": {
+        "eyebrow": "Allergenen en voeding",
+        "title": "Wat zit er <accent>in</accent>",
+        "allergensTitle": "Allergenen",
+        "contains": "Bevat",
+        "traces": "Kan sporen bevatten van",
+        "none": "Geen vermeld",
+        "tbc": "[Nog te bevestigen]",
+        "nutritionTitle": "Voedingswaarden per 100 g",
+        "seeTable": "Vergelijk al onze creaties"
+      },
       "products": {
         "speculoosSaltedCaramel": {
           "name": "Speculoos & gezouten karamel",
           "short": "Romig, gezouten karamel, knapperige speculoos",
-          "description": "Romige gezouten karamel met knapperige speculoos. Een zoet-zout potje voor wie van een beetje contrast houdt.",
+          "tagline": "De amberen rivier",
+          "description": "Ergens boven de room stroomt een rivier van gezouten karamel, traag en goudkleurig. Speculooskruimels liggen langs haar oevers, krokant en warm gekruid. Eén lepel, en u wordt meegevoerd.",
           "quote": "Een snufje zout in de karamel, en de speculoos zingt net wat luider. Dat is het hele geheim."
         },
         "speculoos": {
           "name": "Speculoos",
           "short": "Zacht en koekjesachtig",
-          "description": "Zacht en koekjesachtig. Een vertrouwde klassieker voor wie van de smaak van speculoos houdt.",
+          "tagline": "Het koekje dat zijn geheim bewaarde",
+          "description": "Tussen twee lagen room loopt een gouden pad van gekruide crumble. Volg het naar boven, waar een heel koekje wacht onder een sluier van cacao. Breek het zachtjes. Daar begint het verhaal.",
           "quote": "Sommige smaken doen u aan thuis denken. Speculoos is er zo een, dus neem ik er mijn tijd voor."
         },
         "tiramisuClassique": {
           "name": "Klassieke tiramisu",
           "short": "De tijdloze tiramisu",
-          "description": "De tijdloze tiramisu, op traditionele wijze bereid en geserveerd in een potje dat u overal mee naartoe neemt.",
+          "tagline": "Waar het allemaal begon",
+          "description": "Er was eens alleen room, koffie en cacao. Een wolk van mascarpone, een koekje dat zijn koffie heeft opgedronken, en een zacht sneeuwtje cacao erbovenop. Het eerste verhaal dat we ooit vertelden, en het verhaal dat we nooit moe worden te vertellen.",
           "quote": "Koffie, mascarpone, geduld. Ik heb niets veranderd, en dat zal ik ook nooit doen."
         },
         "oreo": {
           "name": "Oreo",
           "short": "Romig en knapperig",
-          "description": "Romig en knapperig. Een speels potje voor koekjesliefhebbers.",
+          "tagline": "Middernacht en room",
+          "description": "In dit potje valt zachtjes de nacht. Donkere koekkruimels drijven als sterren door de room, en een diepe, kruimelige hemel legt zich erbovenop. Voor wie zijn dromen graag met een beetje crunch heeft.",
           "quote": "Ik wilde zien wat er gebeurt als room een koekje ontmoet. Nu wil niemand dat het ophoudt."
         },
         "snickers": {
           "name": "Snickers",
           "short": "Karamel, chocolade, pinda’s",
-          "description": "Karamel, chocolade en pinda’s samen in één royaal potje.",
+          "tagline": "De schat bovenop",
+          "description": "Elk avontuur heeft een schat nodig. Hier ligt hij gewoon in het zicht: chocolade, karamel en pinda, op een werveling van beide. Daaronder een wolk van room en een hart van pinda en karamel dat het graven waard is.",
           "quote": "Karamel, chocolade, pinda’s. Waarom kiezen als de lepel ze alle drie kan vinden?"
         },
         "pistache": {
           "name": "Pistache",
           "short": "Zacht en nootachtig",
-          "description": "Zacht en nootachtig, met de fijne smaak van pistache.",
+          "tagline": "De geheime tuin",
+          "description": "Op de bodem van dit potje ligt een lichtgroene weide van pistacheroom. Daarboven een zacht koekje, een wolk van mascarpone en gehakte pistachenoten, verspreid als de eerste blaadjes van de lente. Een kleine tuin, helemaal voor u alleen.",
           "quote": "Pistache vraagt om een zachte hand. Te veel en ze roept; precies genoeg en ze fluistert."
         },
         "bueno": {
           "name": "Bueno",
           "short": "Romig en chocoladeachtig",
-          "description": "Romig en chocoladeachtig. Zacht, verwennend en makkelijk om van te houden.",
+          "tagline": "De hazelnootwals",
+          "description": "Hazelnootroom leidt, krokante wafel volgt, en mascarpone glijdt ertussen. Bovenop draaien krullen melkchocolade alsof de muziek nooit is gestopt. Een dans in drie lagen, en u hebt de beste plaats.",
           "quote": "Hazelnoot, chocolade en een wolk van room. Ik heb drie keer geproefd, voor alle zekerheid."
         },
         "citron": {
           "name": "Citroen",
           "short": "Fris en pittig",
-          "description": "Fris en pittig. Een licht, helder potje voor een frisse afsluiter.",
+          "tagline": "Een druppel zonneschijn",
+          "description": "Onderaan een goudkleurig koekje, in het midden een zachte room, en bovenop een lemon curd zo stralend als een zomerochtend. Hij maakt u zachtjes wakker, zoals mooie dagen beginnen.",
           "quote": "Na een lekkere maaltijd een beetje citroen. Dat maakt de lepel en de glimlach wakker."
         },
         "mangue": {
           "name": "Mango",
           "short": "Fruitig en zonnig",
-          "description": "Fruitig en zonnig. Een vleugje zon in elke lepel.",
+          "tagline": "Het gouden uur",
+          "description": "Er is een moment, net voor zonsondergang, waarop alles goud kleurt. Dat hebben we hier bewaard: glanzende mango op een zachte room en een goudkleurige koekjesbodem. Een vakantie die in de palm van uw hand past.",
           "quote": "Op een grijze dag open ik een Mango. Meteen vakantie, zonder koffer."
         },
         "framboise": {
           "name": "Framboos",
           "short": "Fris en friszuur",
-          "description": "Fris en friszuur. Levendig, fruitig en verfrissend.",
+          "tagline": "De robijnen kroon",
+          "description": "Een cheesecakeroom, rustig en ivoorkleurig, met een kroon van dieprode framboos. Eerst zoet, dan net fris genoeg om u te laten glimlachen. Een heel klein koninkrijk waardig: het uwe.",
           "quote": "Een framboos moet een beetje zuur zijn. Zo blijft de zoetheid eerlijk."
         },
         "nutellaCrousti": {
           "name": "Nutella Crousti",
           "short": "Vol en knapperig",
-          "description": "Vol en knapperig. Een potje met hazelnoot en chocolade en een knapperige bite.",
+          "tagline": "De crunch in de wolken",
+          "description": "Een hazelnoot-chocoladeroom, licht als een dagdroom. Verstopt in het midden: een laag die knispert wanneer de lepel haar vindt. Bovenop een glanzende afwerking en een strooisel gouden crunch, als de laatste bladzijde van een goed verhaal.",
           "quote": "Luister goed: dat kleine knappertje is het mooiste geluid van de hele keuken."
         },
         "redVelvet": {
           "name": "Red Velvet",
           "short": "Zacht en fluweelachtig",
-          "description": "Zacht en fluweelachtig. Een fijn, elegant dessert met een zachte zoetheid.",
+          "tagline": "Het fluwelen doek",
+          "description": "Het doek gaat op in diep rood. Zachte kruimels red velvet openen op een witte roomkaascrème, laag na laag. Elke lepel is een kleine première.",
           "quote": "Red velvet moet aanvoelen als een zachte sjaal: elegant, teder, nooit te veel."
         },
         "mousseAuChocolat": {
           "name": "Chocolademousse",
           "short": "Zijdezacht en chocoladeachtig",
-          "description": "Zijdezacht en chocoladeachtig. Een lichte, gladde chocolademousse.",
+          "tagline": "Licht als een wens",
+          "description": "Eén kleur, één textuur, niets te verbergen. Een mousse van melkchocolade zo luchtig dat ze lijkt te zweven, bekroond met een paar chocoladeschilfers. Sluit uw ogen. Laat het duren.",
           "quote": "Een goede mousse is vooral lucht en geduld. De chocolade doet de rest."
         },
         "cookies": {
@@ -891,7 +912,7 @@
           "Een tikje dromerig en soms onhandig"
         ],
         "values": "Vakmanschap, kwaliteit, passie en echtheid.",
-        "quote": "[Korte typische uitspraak van Marcelo, nog te bevestigen]",
+        "quote": "Net genoeg. Nooit een druppel meer.",
         "imageAlt": "Marcelo spuit crème in een Momento-potje"
       },
       "milo": {
@@ -905,7 +926,7 @@
           "Grappig en innemend"
         ],
         "values": "Vernieuwing, creativiteit, ontdekking en genot.",
-        "quote": "[Korte typische uitspraak van Milo, nog te bevestigen]",
+        "quote": "Eén lepel? Waarom geen drie!",
         "imageAlt": "Milo proeft een dessert met zijn lepel"
       },
       "duo": {

@@ -1,37 +1,26 @@
 import { useTranslations } from "next-intl";
-import TransitionLink from "@/components/TransitionLink";
 import { accent } from "@/components/ui/Accent";
 import FadeIn from "@/components/ui/FadeIn";
 import { HAIRLINE, LABEL } from "@/components/ui/Hairline";
 import Section from "@/components/ui/Section";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { ROUTES } from "@/Data/routes";
 import type { Creation } from "@/Data/creations";
 
-// "Key information": format, availability, allergens (link to the allergen table) and storage,
+// "Key information": format, availability and storage (allergens have their own section below),
 // as a quiet table with hairlines.
 
 export default function ProductFacts({ creation }: { creation: Creation }) {
     const t = useTranslations("Sections.creations.product");
 
+    // The weight comes from the product's spec sheet (.txt). No weight on the sheet → "Individual pot".
     const format = creation.weight
         ? t("formatWeight", { weight: creation.weight.replace(/(\d)\s*g$/, "$1 g") })
-        : t("formatTbc");
+        : t("formatValue");
 
     const rows = [
         { label: t("format"), value: format },
         { label: t("availability"), value: t(`availabilityValues.${creation.type}`) },
-        {
-            label: t("allergens"),
-            value: (
-                <TransitionLink
-                    href={ROUTES.allergens}
-                    className="border-b border-burgundy/30 pb-0.5 text-left text-burgundy transition-colors hover:border-burgundy"
-                >
-                    {t("allergensValue")}
-                </TransitionLink>
-            ),
-        },
+        // allergens: shown in full in the next section (ProductInside)
         { label: t("storage"), value: t("storageValue") },
     ];
 

@@ -18,8 +18,10 @@ type Entry = {
     key: string;
     slug: string;
     categories: CreationCategory[];
-    /** [To be confirmed] which creations are seasonal: all are "everyday" for now */
+    /** all creations are always available ("everyday"); none is seasonal for now */
     type: CreationType;
+    /** true = not shown anywhere on the site (no card, no page, not in the tables) */
+    hidden?: boolean;
     /** product folder key in MomentoProducts.ts, or null when there is no folder yet */
     source: string | null;
     /** who says the quote on the product page */
@@ -40,7 +42,9 @@ const ENTRIES: Entry[] = [
     { key: "nutellaCrousti", slug: "nutella-crousti", categories: ["chocolatey", "crunchy"], type: "everyday", source: "nutellaCrousti", voice: "milo" },
     { key: "redVelvet", slug: "red-velvet", categories: ["creamy"], type: "everyday", source: "redVelvet", voice: "marcelo" },
     { key: "mousseAuChocolat", slug: "mousse-au-chocolat", categories: ["chocolatey"], type: "everyday", source: "chocolateMousse", voice: "marcelo" },
-    { key: "cookies", slug: "cookies", categories: ["crunchy"], type: "everyday", source: null, voice: "milo" },
+    // Hidden for now: Cookies is a bag of 6 cookie-dough balls to bake at home, not a pot like the
+    // others. To show it again, remove `hidden: true` (it still needs its texts in the messages files).
+    { key: "cookies", slug: "cookies", categories: ["crunchy"], type: "everyday", source: null, voice: "milo", hidden: true },
 ];
 
 // Cookies has no product folder yet: only photos with their background.
@@ -62,7 +66,7 @@ export type Creation = Entry & {
     nutrition: MomentoNutrition | null;
 };
 
-export const CREATIONS: Creation[] = ENTRIES.map((entry, order) => {
+export const CREATIONS: Creation[] = ENTRIES.filter((entry) => !entry.hidden).map((entry, order) => {
     const src = MOMENTO_PRODUCT_SOURCES.find((s) => s.key === entry.source);
     const pics = src ? images(src) : null;
     return {
