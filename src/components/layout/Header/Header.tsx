@@ -25,6 +25,10 @@ import Nav from "./Nav";
 const BG_AT_TOP = "bg-cream backdrop-blur-none shadow-none";
 const BG_SCROLLED = "bg-cream/45 backdrop-blur-2xl backdrop-saturate-150 shadow-[0_8px_30px_-12px_rgb(74_44_33/0.25)]";
 
+// Layer: z-24 keeps the header above every section of the pages (they go up to z-20, e.g. the
+// home "Two chefs" block) so they slide under its blur, and below the side menu (Nav: z-25 and up).
+// It used to be z-20: sections with the same z-index came later in the page and were drawn over it.
+
 // Keyboard focus ring (design spec: 2px caramel outline, 3px offset)
 const FOCUS_RING = "focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-caramel";
 
@@ -114,7 +118,7 @@ export default function Header() {
         <>
             <header
                 ref={headerRef}
-                className={`fixed top-0 w-full z-20 py-1 transition-[background-color,box-shadow,backdrop-filter] duration-300 ease-out ${atTop ? BG_AT_TOP : BG_SCROLLED}`}
+                className={`fixed top-0 w-full z-24 py-1 transition-[background-color,box-shadow,backdrop-filter] duration-300 ease-out ${atTop ? BG_AT_TOP : BG_SCROLLED}`}
             >
                 {/* Logo on the left; links + Contact on the right (desktop only) */}
                 <div className="container mx-auto px-4 h-16 md:h-[clamp(52px,3.1vw,60px)] flex items-center justify-between md:justify-start">

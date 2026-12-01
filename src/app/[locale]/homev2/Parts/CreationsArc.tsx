@@ -40,7 +40,8 @@ function measure(w: number, h: number): Geometry {
     const desktop = w >= 768;
     // Phones: one big product in the centre (~0.76 of the screen with ACTIVE_SCALE), its two
     // neighbours peeking in at the screen edges to show it can be swiped.
-    const cardW = desktop ? Math.min(Math.max(w * 0.15, 150), 260) : Math.min(w * 0.62, 340);
+    // Desktop: ~0.18 of the screen (was 0.15, max 260 — made a little bigger). Still fits the spacing below.
+    const cardW = desktop ? Math.min(Math.max(w * 0.18, 170), 310) : Math.min(w * 0.62, 340);
     return {
         cardW,
         // radius of the circle the arc belongs to: bigger = flatter arc. The angle between two products
@@ -378,7 +379,7 @@ export default function CreationsArc() {
                                 alt=""
                                 fill
                                 draggable={false}
-                                sizes="(max-width: 767px) 76vw, 260px"
+                                sizes="(max-width: 767px) 76vw, 380px"
                                 className="object-contain drop-shadow-[0_18px_20px_rgb(74_44_33/0.18)] pointer-events-none"
                             />
                         </button>

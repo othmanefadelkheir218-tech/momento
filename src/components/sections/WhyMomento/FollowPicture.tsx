@@ -20,7 +20,7 @@ export default function FollowPicture({ cardRef, images, active }: Props) {
         <div
             ref={cardRef}
             aria-hidden
-            className="pointer-events-none invisible fixed left-0 top-0 z-30 aspect-4/5 w-[clamp(220px,18vw,320px)] overflow-hidden rounded-[22px] bg-cream-dark opacity-0 shadow-[0_30px_60px_-24px_rgba(43,26,20,0.45)]"
+            className="pointer-events-none invisible fixed left-0 top-0 z-22 aspect-4/5 w-[clamp(220px,18vw,320px)] overflow-hidden rounded-[22px] bg-cream-dark opacity-0 shadow-[0_30px_60px_-24px_rgba(43,26,20,0.45)]"
         >
             {/* the column: one card high, the pictures below each other; moved by one card per reason */}
             <div className={`absolute inset-0 ${SLIDE}`} style={{ transform: `translateY(${-active * 100}%)` }}>
