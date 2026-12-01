@@ -11,7 +11,7 @@ import FormShell from "./FormShell";
 
 const NS = "Sections.contact.form";
 const SUBJECTS = ["general", "order", "franchise", "press", "other"] as const;
-const REQUIRED = ["name", "email", "message"];
+const REQUIRED = ["name", "email", "phone", "city", "message"];
 
 export default function ContactForm() {
     const t = useTranslations(NS);
@@ -20,12 +20,20 @@ export default function ContactForm() {
     const [errors, setErrors] = useState<Record<string, string>>({});
 
     const submit = (form: HTMLFormElement) => {
-        const { data, errors } = readForm(form, REQUIRED, { required: t("required"), email: t("invalidEmail") });
+        const messages = { required: t("required"), email: t("invalidEmail"), phone: t("invalidPhone") };
+        const { data, errors } = readForm(form, REQUIRED, messages);
         if (!subject) errors.subject = t("required");
         if (!data.consent) errors.consent = t("consentRequired");
         setErrors(errors);
         if (Object.keys(errors).length) return;
-        send({ cooperation: t(`subjects.${subject}`), name: data.name, email: data.email, phone: data.phone, message: data.message });
+        send({
+            cooperation: t(`subjects.${subject}`),
+            name: data.name,
+            email: data.email,
+            phone: data.phone,
+            city: data.city,
+            message: data.message,
+        });
     };
 
     return (
@@ -33,7 +41,8 @@ export default function ContactForm() {
             <div className="grid gap-9 sm:grid-cols-2 sm:gap-x-8">
                 <Field name="name" label={t("fields.name")} required error={errors.name} autoComplete="name" className="sm:col-span-2" />
                 <Field name="email" type="email" label={t("fields.email")} required error={errors.email} autoComplete="email" />
-                <Field name="phone" type="tel" label={t("fields.phone")} autoComplete="tel" />
+                <Field name="phone" type="tel" label={t("fields.phone")} required error={errors.phone} autoComplete="tel" />
+                <Field name="city" label={t("fields.city")} required error={errors.city} autoComplete="address-level2" className="sm:col-span-2" />
             </div>
             <Choices
                 name="subject"

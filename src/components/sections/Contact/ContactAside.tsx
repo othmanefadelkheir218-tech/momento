@@ -4,8 +4,8 @@ import SoftImage from "@/components/ui/SoftImage";
 import { COMPANY_INSTAGRAM, COMPANY_TIKTOK } from "@/Data/socialmedia";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
-// Beside the contact form: a picture of Marcelo at work, the email and phone, the press note and
-// the social links. Social links that don't exist yet ("#") are not shown.
+// Beside the contact form: a picture of Marcelo at work, the email and phone, and the social
+// links. Social links that don't exist yet ("#") are not shown.
 
 const LINK = "font-display font-medium text-[24px] text-burgundy border-b border-burgundy/25 pb-0.5 transition-colors hover:border-burgundy";
 
@@ -30,11 +30,6 @@ export default function ContactAside() {
                         </div>
                     ))}
                 </dl>
-            </div>
-
-            <div>
-                <p className={LABEL}>{t("press.title")}</p>
-                <p className="mt-3 font-body text-[16px] leading-[1.65] text-chocolate">{t("press.text")}</p>
             </div>
 
             {social.length > 0 && (

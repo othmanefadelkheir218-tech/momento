@@ -1,14 +1,15 @@
 import { useTranslations } from "next-intl";
 import { HAIRLINE, LABEL } from "@/components/ui/Hairline";
 
-// The cookie table (name, purpose, duration, type). Empty until the tools are chosen.
-// To fill it: add rows to COOKIES below (texts are not translated: cookie names are technical).
+// The cookie table (name, purpose, duration, type).
+// To add a cookie: add a row to Sections.legal.cookies.table.rows in the 4 message files.
 
-const COOKIES: { name: string; purpose: string; duration: string; type: string }[] = [];
+type Cookie = { name: string; purpose: string; duration: string; type: string };
 
 export default function CookieTable() {
     const t = useTranslations("Sections.legal.cookies.table");
     const columns = t.raw("columns") as string[];
+    const rows = t.raw("rows") as Cookie[];
 
     return (
         <div className="mt-14">
@@ -25,22 +26,14 @@ export default function CookieTable() {
                         </tr>
                     </thead>
                     <tbody className="font-body text-[15px] text-ink">
-                        {COOKIES.length === 0 ? (
-                            <tr className={`border-b ${HAIRLINE}`}>
-                                <td colSpan={4} className="py-5 text-chocolate/75">
-                                    {t("empty")}
-                                </td>
+                        {rows.map((c) => (
+                            <tr key={c.name} className={`border-b ${HAIRLINE}`}>
+                                <td className="py-4 pr-4">{c.name}</td>
+                                <td className="py-4 pr-4">{c.purpose}</td>
+                                <td className="py-4 pr-4">{c.duration}</td>
+                                <td className="py-4 pr-4">{c.type}</td>
                             </tr>
-                        ) : (
-                            COOKIES.map((c) => (
-                                <tr key={c.name} className={`border-b ${HAIRLINE}`}>
-                                    <td className="py-4 pr-4">{c.name}</td>
-                                    <td className="py-4 pr-4">{c.purpose}</td>
-                                    <td className="py-4 pr-4">{c.duration}</td>
-                                    <td className="py-4 pr-4">{c.type}</td>
-                                </tr>
-                            ))
-                        )}
+                        ))}
                     </tbody>
                 </table>
             </div>

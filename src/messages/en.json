@@ -584,7 +584,6 @@
       "cta": "Find a shop",
       "countriesLabel": "Choose a country",
       "belgium": "Belgium",
-      "morocco": "Morocco",
       "shopName": "Momento shop",
       "shopPlaceholder": "[To be completed: address, opening hours, phone]",
       "pitch": "Café, restaurant, hotel or delicatessen: give your guests a moment worth savouring. Tell us about your business.",
@@ -1326,7 +1325,8 @@
         "fields": {
           "name": "Full name",
           "email": "Email",
-          "phone": "Phone (optional)",
+          "phone": "Phone",
+          "city": "City",
           "subject": "Subject",
           "message": "Message"
         },
@@ -1346,7 +1346,8 @@
         "consentRequired": "Please accept so we can answer you.",
         "sending": "Sending…",
         "error": "Something went wrong and your message was not sent. Please try again in a moment.",
-        "again": "Send another message"
+        "again": "Send another message",
+        "invalidPhone": "Please enter a valid phone number."
       },
       "details": {
         "eyebrow": "Contact details",
@@ -1354,10 +1355,6 @@
         "emailValue": "[Email to be confirmed]",
         "phone": "Phone",
         "phoneValue": "[Phone to be confirmed]"
-      },
-      "press": {
-        "title": "Press & partnerships",
-        "text": "For press and partnership requests, please choose “Press & partnerships” in the form or write to [email to be confirmed]."
       },
       "social": {
         "title": "Follow us",
@@ -1369,7 +1366,7 @@
     "legal": {
       "eyebrow": "Legal",
       "updated": "Last updated: {date}",
-      "date": "[date to be confirmed]",
+      "date": "30 November 2026",
       "privacy": {
         "title": "Privacy <accent>Policy</accent>",
         "articles": [
@@ -1385,7 +1382,7 @@
               "When you use this website, we may collect:"
             ],
             "items": [
-              "Contact form details (name, email, phone, message)",
+              "Contact form details (name, email, phone, city, message)",
               "Franchise enquiry details",
               "Newsletter sign-up details (if applicable)",
               "Technical data (IP address, browser, device, pages visited)"
@@ -1430,13 +1427,14 @@
           {
             "title": "How to exercise your rights",
             "body": [
-              "Email [privacy contact to be confirmed]."
+              "To exercise any of these rights, email privacy@momento-artisanal.com and tell us what you would like us to do. We may ask you to confirm your identity.",
+              "We reply within one month. If a request is complex, this period can be extended by up to two months, and we will let you know."
             ]
           },
           {
             "title": "Complaints",
             "body": [
-              "You may contact your national data protection authority (Belgium and Morocco)."
+              "You may lodge a complaint with the Belgian Data Protection Authority, Rue de la Presse 35, 1000 Brussels (www.dataprotectionauthority.be)."
             ]
           },
           {
@@ -1459,18 +1457,15 @@
           {
             "title": "Cookies we use",
             "body": [
-              "We use the following kinds of cookies:"
-            ],
-            "items": [
-              "Essential: needed for the website to work.",
-              "Analytics: help us understand how the site is used.",
-              "Marketing: used to measure and improve our advertising. [If used]"
+              "We do not use cookies to collect information about you, to follow you from one website to another or for advertising.",
+              "The only cookie this website may place is an essential one, which remembers the language you are browsing in. Any audience statistics are measured without cookies."
             ]
           },
           {
             "title": "Your choices",
             "body": [
-              "You can accept, refuse or customise cookies through the cookie banner, and change your choice at any time. You can also manage cookies in your browser settings."
+              "You can block or delete cookies at any time in your browser settings.",
+              "If we ever add other cookies, we will update this page and ask for your consent first."
             ]
           }
         ],
@@ -1482,7 +1477,14 @@
             "Duration",
             "Type"
           ],
-          "empty": "[To be completed once tools are chosen]"
+          "rows": [
+            {
+              "name": "NEXT_LOCALE",
+              "purpose": "Remembers the language you are browsing in",
+              "duration": "Until you close your browser",
+              "type": "Essential"
+            }
+          ]
         }
       },
       "terms": {
@@ -1521,7 +1523,8 @@
           {
             "title": "Orders and prices",
             "body": [
-              "[If online ordering is added, to be completed]"
+              "This website does not offer online ordering or online payment.",
+              "Momento sells its creations to professionals, such as cafés, cafeterias, restaurants, hotels and shops, who offer them to their own customers. Orders, prices, delivery and payment are agreed directly between Momento and each professional client. Sending a request through this website does not place an order."
             ]
           },
           {
@@ -1539,7 +1542,7 @@
           {
             "title": "Governing law",
             "body": [
-              "[Belgian and/or Moroccan law, to be confirmed]"
+              "These terms are governed by Belgian law. Any dispute about them falls under the jurisdiction of the Belgian courts."
             ]
           },
           {

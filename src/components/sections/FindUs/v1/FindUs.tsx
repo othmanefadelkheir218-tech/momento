@@ -1,7 +1,7 @@
 "use client";
 
 // ── FindUs v1 (NOT USED — kept for reference) ──
-// Countries (Belgique / Maroc) and their shops list next to the pots. Replaced by ../FindUs.tsx
+// Countries and their shops list next to the pots. Replaced by ../FindUs.tsx
 // (call to become a partner, with a short form). To bring it back: import this file in the page.
 
 import { useState } from "react";

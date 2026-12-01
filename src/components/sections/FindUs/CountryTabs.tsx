@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import type { Country } from "@/Data/shops";
 
-// Belgique / Maroc switch of the "Où nous trouver" section: country names in the display font,
+// Country switch of the "Où nous trouver" section: country names in the display font,
 // the chosen one in burgundy with a thin line under it.
 
 type Props = {

@@ -584,7 +584,6 @@
       "cta": "Vind een winkel",
       "countriesLabel": "Kies een land",
       "belgium": "België",
-      "morocco": "Marokko",
       "shopName": "Momento-winkel",
       "shopPlaceholder": "[Aan te vullen: adres, openingsuren, telefoon]",
       "pitch": "Café, restaurant, hotel of delicatessenzaak: schenk uw gasten een moment om van te genieten. Vertel ons over uw zaak.",
@@ -1326,7 +1325,8 @@
         "fields": {
           "name": "Volledige naam",
           "email": "E-mail",
-          "phone": "Telefoon (optioneel)",
+          "phone": "Telefoon",
+          "city": "Stad",
           "subject": "Onderwerp",
           "message": "Bericht"
         },
@@ -1346,7 +1346,8 @@
         "consentRequired": "Ga akkoord zodat we u kunnen antwoorden.",
         "sending": "Bezig met verzenden…",
         "error": "Er ging iets mis en uw bericht is niet verzonden. Probeer het zo meteen opnieuw.",
-        "again": "Nog een bericht versturen"
+        "again": "Nog een bericht versturen",
+        "invalidPhone": "Voer een geldig telefoonnummer in."
       },
       "details": {
         "eyebrow": "Contactgegevens",
@@ -1354,10 +1355,6 @@
         "emailValue": "[E-mailadres nog te bevestigen]",
         "phone": "Telefoon",
         "phoneValue": "[Telefoonnummer nog te bevestigen]"
-      },
-      "press": {
-        "title": "Pers & partnerschappen",
-        "text": "Voor vragen van de pers en partnerschappen kiest u in het formulier „Pers & partnerschappen” of schrijft u naar [e-mailadres nog te bevestigen]."
       },
       "social": {
         "title": "Volg ons",
@@ -1369,7 +1366,7 @@
     "legal": {
       "eyebrow": "Juridisch",
       "updated": "Laatst bijgewerkt: {date}",
-      "date": "[datum nog te bevestigen]",
+      "date": "30 november 2026",
       "privacy": {
         "title": "Privacy<accent>beleid</accent>",
         "articles": [
@@ -1385,7 +1382,7 @@
               "Wanneer u deze website gebruikt, kunnen we het volgende verzamelen:"
             ],
             "items": [
-              "Gegevens uit het contactformulier (naam, e-mail, telefoon, bericht)",
+              "Gegevens uit het contactformulier (naam, e-mail, telefoon, stad, bericht)",
               "Gegevens uit franchiseaanvragen",
               "Gegevens van uw inschrijving op de nieuwsbrief (indien van toepassing)",
               "Technische gegevens (IP-adres, browser, toestel, bezochte pagina’s)"
@@ -1430,13 +1427,14 @@
           {
             "title": "Hoe u uw rechten uitoefent",
             "body": [
-              "Stuur een e-mail naar [privacycontact nog te bevestigen]."
+              "Om een van deze rechten uit te oefenen, stuurt u een e-mail naar privacy@momento-artisanal.com met uw verzoek. We kunnen u vragen uw identiteit te bevestigen.",
+              "We antwoorden binnen een maand. Bij een complex verzoek kan deze termijn met maximaal twee maanden worden verlengd; we brengen u daarvan op de hoogte."
             ]
           },
           {
             "title": "Klachten",
             "body": [
-              "U kunt contact opnemen met uw nationale gegevensbeschermingsautoriteit (België en Marokko)."
+              "U kunt een klacht indienen bij de Gegevensbeschermingsautoriteit, Drukpersstraat 35, 1000 Brussel (www.gegevensbeschermingsautoriteit.be)."
             ]
           },
           {
@@ -1459,18 +1457,15 @@
           {
             "title": "Cookies die we gebruiken",
             "body": [
-              "We gebruiken de volgende soorten cookies:"
-            ],
-            "items": [
-              "Essentieel: nodig om de website te laten werken.",
-              "Analytisch: helpen ons begrijpen hoe de site wordt gebruikt.",
-              "Marketing: dienen om onze reclame te meten en te verbeteren. [Indien gebruikt]"
+              "We gebruiken geen cookies om informatie over u te verzamelen, u van website tot website te volgen of voor reclame.",
+              "De enige cookie die deze website kan plaatsen, is een essentiële cookie die onthoudt in welke taal u surft. Eventuele bezoekersstatistieken worden zonder cookies gemeten."
             ]
           },
           {
             "title": "Uw keuzes",
             "body": [
-              "U kunt cookies via de cookiebanner aanvaarden, weigeren of aanpassen, en uw keuze op elk moment wijzigen. U kunt cookies ook beheren via de instellingen van uw browser."
+              "U kunt cookies op elk moment blokkeren of verwijderen via de instellingen van uw browser.",
+              "Als we ooit andere cookies toevoegen, passen we deze pagina aan en vragen we eerst uw toestemming."
             ]
           }
         ],
@@ -1482,7 +1477,14 @@
             "Duur",
             "Type"
           ],
-          "empty": "[Aan te vullen zodra de diensten gekozen zijn]"
+          "rows": [
+            {
+              "name": "NEXT_LOCALE",
+              "purpose": "Onthoudt in welke taal u surft",
+              "duration": "Tot u uw browser sluit",
+              "type": "Essentieel"
+            }
+          ]
         }
       },
       "terms": {
@@ -1521,7 +1523,8 @@
           {
             "title": "Bestellingen en prijzen",
             "body": [
-              "[Aan te vullen als online bestellen wordt toegevoegd]"
+              "Deze website biedt geen online bestellen of online betalen aan.",
+              "Momento verkoopt zijn creaties aan professionals, zoals cafés, cafetaria’s, restaurants, hotels en winkels, die ze aan hun eigen klanten aanbieden. Bestellingen, prijzen, levering en betaling worden rechtstreeks tussen Momento en elke professionele klant overeengekomen. Een aanvraag via deze website is geen bestelling."
             ]
           },
           {
@@ -1539,7 +1542,7 @@
           {
             "title": "Toepasselijk recht",
             "body": [
-              "[Belgisch en/of Marokkaans recht, nog te bevestigen]"
+              "Op deze voorwaarden is het Belgische recht van toepassing. Elk geschil hierover valt onder de bevoegdheid van de Belgische rechtbanken."
             ]
           },
           {

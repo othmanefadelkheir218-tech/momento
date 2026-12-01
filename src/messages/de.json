@@ -584,7 +584,6 @@
       "cta": "Boutique finden",
       "countriesLabel": "Land wählen",
       "belgium": "Belgien",
-      "morocco": "Marokko",
       "shopName": "Momento-Boutique",
       "shopPlaceholder": "[Zu ergänzen: Adresse, Öffnungszeiten, Telefon]",
       "pitch": "Café, Restaurant, Hotel oder Feinkostladen: Schenken Sie Ihren Gästen einen Genussmoment. Erzählen Sie uns von Ihrem Betrieb.",
@@ -1326,7 +1325,8 @@
         "fields": {
           "name": "Vor- und Nachname",
           "email": "E-Mail",
-          "phone": "Telefon (optional)",
+          "phone": "Telefon",
+          "city": "Stadt",
           "subject": "Betreff",
           "message": "Nachricht"
         },
@@ -1346,7 +1346,8 @@
         "consentRequired": "Bitte stimmen Sie zu, damit wir Ihnen antworten können.",
         "sending": "Wird gesendet…",
         "error": "Etwas ist schiefgelaufen, Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es gleich noch einmal.",
-        "again": "Weitere Nachricht senden"
+        "again": "Weitere Nachricht senden",
+        "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein."
       },
       "details": {
         "eyebrow": "Kontaktdaten",
@@ -1354,10 +1355,6 @@
         "emailValue": "[E-Mail noch zu bestätigen]",
         "phone": "Telefon",
         "phoneValue": "[Telefonnummer noch zu bestätigen]"
-      },
-      "press": {
-        "title": "Presse & Partnerschaften",
-        "text": "Für Presse- und Partnerschaftsanfragen wählen Sie bitte im Formular „Presse & Partnerschaften“ oder schreiben Sie an [E-Mail noch zu bestätigen]."
       },
       "social": {
         "title": "Folgen Sie uns",
@@ -1369,7 +1366,7 @@
     "legal": {
       "eyebrow": "Rechtliches",
       "updated": "Zuletzt aktualisiert: {date}",
-      "date": "[Datum noch zu bestätigen]",
+      "date": "30. November 2026",
       "privacy": {
         "title": "Datenschutz<accent>erklärung</accent>",
         "articles": [
@@ -1385,7 +1382,7 @@
               "Wenn Sie diese Website nutzen, können wir Folgendes erheben:"
             ],
             "items": [
-              "Angaben aus dem Kontaktformular (Name, E-Mail, Telefon, Nachricht)",
+              "Angaben aus dem Kontaktformular (Name, E-Mail, Telefon, Stadt, Nachricht)",
               "Angaben aus Franchise-Anfragen",
               "Angaben zur Newsletter-Anmeldung (falls zutreffend)",
               "Technische Daten (IP-Adresse, Browser, Gerät, besuchte Seiten)"
@@ -1430,13 +1427,14 @@
           {
             "title": "So üben Sie Ihre Rechte aus",
             "body": [
-              "Schreiben Sie an [Datenschutzkontakt noch zu bestätigen]."
+              "Um eines dieser Rechte auszuüben, schreiben Sie an privacy@momento-artisanal.com und teilen Sie uns Ihr Anliegen mit. Wir können Sie bitten, Ihre Identität zu bestätigen.",
+              "Wir antworten innerhalb eines Monats. Bei komplexen Anfragen kann diese Frist um bis zu zwei Monate verlängert werden; darüber informieren wir Sie."
             ]
           },
           {
             "title": "Beschwerden",
             "body": [
-              "Sie können sich an Ihre nationale Datenschutzbehörde wenden (Belgien und Marokko)."
+              "Sie können eine Beschwerde bei der belgischen Datenschutzbehörde einreichen, Rue de la Presse 35, 1000 Brüssel (www.dataprotectionauthority.be)."
             ]
           },
           {
@@ -1459,18 +1457,15 @@
           {
             "title": "Cookies, die wir verwenden",
             "body": [
-              "Wir verwenden folgende Arten von Cookies:"
-            ],
-            "items": [
-              "Notwendig: erforderlich, damit die Website funktioniert.",
-              "Analyse: helfen uns zu verstehen, wie die Website genutzt wird.",
-              "Marketing: dienen dazu, unsere Werbung zu messen und zu verbessern. [Falls verwendet]"
+              "Wir verwenden keine Cookies, um Informationen über Sie zu sammeln, Sie von Website zu Website zu verfolgen oder zu werben.",
+              "Das einzige Cookie, das diese Website setzen kann, ist ein notwendiges Cookie, das sich die Sprache merkt, in der Sie surfen. Etwaige Besucherstatistiken werden ohne Cookies erfasst."
             ]
           },
           {
             "title": "Ihre Wahl",
             "body": [
-              "Sie können Cookies über das Cookie-Banner akzeptieren, ablehnen oder anpassen und Ihre Wahl jederzeit ändern. Außerdem können Sie Cookies in den Einstellungen Ihres Browsers verwalten."
+              "Sie können Cookies jederzeit in den Einstellungen Ihres Browsers blockieren oder löschen.",
+              "Sollten wir jemals weitere Cookies hinzufügen, aktualisieren wir diese Seite und bitten zuerst um Ihre Einwilligung."
             ]
           }
         ],
@@ -1482,7 +1477,14 @@
             "Dauer",
             "Art"
           ],
-          "empty": "[Wird ergänzt, sobald die Dienste ausgewählt sind]"
+          "rows": [
+            {
+              "name": "NEXT_LOCALE",
+              "purpose": "Merkt sich die Sprache, in der Sie surfen",
+              "duration": "Bis Sie den Browser schließen",
+              "type": "Notwendig"
+            }
+          ]
         }
       },
       "terms": {
@@ -1521,7 +1523,8 @@
           {
             "title": "Bestellungen und Preise",
             "body": [
-              "[Zu ergänzen, falls Online-Bestellungen eingeführt werden]"
+              "Diese Website bietet weder Online-Bestellungen noch Online-Zahlungen an.",
+              "Momento verkauft seine Kreationen an Geschäftskunden wie Cafés, Cafeterias, Restaurants, Hotels und Läden, die sie ihren eigenen Gästen anbieten. Bestellungen, Preise, Lieferung und Zahlung werden direkt zwischen Momento und dem jeweiligen Geschäftskunden vereinbart. Eine Anfrage über diese Website stellt keine Bestellung dar."
             ]
           },
           {
@@ -1539,7 +1542,7 @@
           {
             "title": "Anwendbares Recht",
             "body": [
-              "[Belgisches und/oder marokkanisches Recht, noch zu bestätigen]"
+              "Für diese Bedingungen gilt belgisches Recht. Für alle Streitigkeiten daraus sind die belgischen Gerichte zuständig."
             ]
           },
           {

@@ -584,7 +584,6 @@
       "cta": "Trouver une boutique",
       "countriesLabel": "Choisir un pays",
       "belgium": "Belgique",
-      "morocco": "Maroc",
       "shopName": "Boutique Momento",
       "shopPlaceholder": "[À compléter : adresse, horaires, téléphone]",
       "pitch": "Café, restaurant, hôtel ou épicerie fine : offrez à vos clients un moment à savourer. Parlez-nous de votre commerce.",
@@ -1326,7 +1325,8 @@
         "fields": {
           "name": "Nom complet",
           "email": "E-mail",
-          "phone": "Téléphone (optionnel)",
+          "phone": "Téléphone",
+          "city": "Ville",
           "subject": "Sujet",
           "message": "Message"
         },
@@ -1346,7 +1346,8 @@
         "consentRequired": "Veuillez accepter pour que nous puissions vous répondre.",
         "sending": "Envoi…",
         "error": "Quelque chose s'est mal passé et votre message n'a pas été envoyé. Veuillez réessayer dans un moment.",
-        "again": "Envoyer un autre message"
+        "again": "Envoyer un autre message",
+        "invalidPhone": "Veuillez entrer un numéro de téléphone valide."
       },
       "details": {
         "eyebrow": "Coordonnées",
@@ -1354,10 +1355,6 @@
         "emailValue": "[E-mail à confirmer]",
         "phone": "Téléphone",
         "phoneValue": "[Téléphone à confirmer]"
-      },
-      "press": {
-        "title": "Presse & Partenariats",
-        "text": "Pour les demandes de presse et de partenariat, veuillez choisir « Presse & Partenariats » dans le formulaire ou écrivez à [e-mail à confirmer]."
       },
       "social": {
         "title": "Suivez-nous",
@@ -1369,7 +1366,7 @@
     "legal": {
       "eyebrow": "Légal",
       "updated": "Dernière mise à jour : {date}",
-      "date": "[Date à confirmer]",
+      "date": "30 novembre 2026",
       "privacy": {
         "title": "Politique de <accent>Confidentialité</accent>",
         "articles": [
@@ -1385,7 +1382,7 @@
               "Lorsque vous utilisez ce site, nous pouvons collecter :"
             ],
             "items": [
-              "Détails du formulaire de contact (nom, e-mail, téléphone, message)",
+              "Détails du formulaire de contact (nom, e-mail, téléphone, ville, message)",
               "Détails de la demande de franchise",
               "Détails d'inscription à la lettre d'information (le cas échéant)",
               "Données techniques (adresse IP, navigateur, appareil, pages visitées)"
@@ -1430,13 +1427,14 @@
           {
             "title": "Comment exercer vos droits",
             "body": [
-              "E-mail [contact confidentialité à confirmer]."
+              "Pour exercer l'un de ces droits, écrivez à privacy@momento-artisanal.com en précisant votre demande. Nous pouvons vous demander de confirmer votre identité.",
+              "Nous répondons dans un délai d'un mois. Pour une demande complexe, ce délai peut être prolongé de deux mois au maximum ; nous vous en informerons."
             ]
           },
           {
             "title": "Plaintes",
             "body": [
-              "Vous pouvez contacter l'autorité nationale de protection des données (Belgique et Maroc)."
+              "Vous pouvez introduire une réclamation auprès de l'Autorité de protection des données, rue de la Presse 35, 1000 Bruxelles (www.autoriteprotectiondonnees.be)."
             ]
           },
           {
@@ -1459,18 +1457,15 @@
           {
             "title": "Cookies Que Nous Utilisons",
             "body": [
-              "Nous utilisons les types de cookies suivants :"
-            ],
-            "items": [
-              "Essentiels : nécessaires pour le fonctionnement du site.",
-              "Analytiques : nous aident à comprendre comment le site est utilisé.",
-              "Marketing : utilisés pour mesurer et améliorer notre publicité. [Si utilisé]"
+              "Nous n'utilisons pas de cookies pour collecter des informations sur vous, vous suivre d'un site à l'autre ou faire de la publicité.",
+              "Le seul cookie que ce site peut déposer est un cookie essentiel, qui retient la langue dans laquelle vous naviguez. Les éventuelles statistiques d'audience sont mesurées sans cookies."
             ]
           },
           {
             "title": "Vos Choix",
             "body": [
-              "Vous pouvez accepter, refuser ou personnaliser les cookies via le bandeau de cookies, et modifier votre choix à tout moment. Vous pouvez également gérer les cookies dans les paramètres de votre navigateur."
+              "Vous pouvez bloquer ou supprimer les cookies à tout moment dans les paramètres de votre navigateur.",
+              "Si nous ajoutons un jour d'autres cookies, nous mettrons cette page à jour et demanderons d'abord votre consentement."
             ]
           }
         ],
@@ -1482,7 +1477,14 @@
             "Durée",
             "Type"
           ],
-          "empty": "[À compléter une fois les outils choisis]"
+          "rows": [
+            {
+              "name": "NEXT_LOCALE",
+              "purpose": "Retient la langue dans laquelle vous naviguez",
+              "duration": "Jusqu'à la fermeture du navigateur",
+              "type": "Essentiel"
+            }
+          ]
         }
       },
       "terms": {
@@ -1521,7 +1523,8 @@
           {
             "title": "Commandes et Prix",
             "body": [
-              "[Si la commande en ligne est ajoutée, à compléter]"
+              "Ce site ne propose ni commande ni paiement en ligne.",
+              "Momento vend ses créations à des professionnels, tels que des cafés, cafétérias, restaurants, hôtels et boutiques, qui les proposent à leurs propres clients. Les commandes, les prix, la livraison et le paiement sont convenus directement entre Momento et chaque client professionnel. L'envoi d'une demande via ce site ne constitue pas une commande."
             ]
           },
           {
@@ -1539,7 +1542,7 @@
           {
             "title": "Loi Applicable",
             "body": [
-              "[Droit Belge et/ou Marocain, à confirmer]"
+              "Les présentes conditions sont régies par le droit belge. Tout litige les concernant relève de la compétence des tribunaux belges."
             ]
           },
           {

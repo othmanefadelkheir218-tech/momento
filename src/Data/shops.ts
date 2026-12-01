@@ -10,11 +10,10 @@ export type Shop = {
     phone?: string;
 };
 
-export type Country = "belgium" | "morocco";
+export type Country = "belgium";
 
-export const COUNTRIES: Country[] = ["belgium", "morocco"];
+export const COUNTRIES: Country[] = ["belgium"];
 
 export const SHOPS: Record<Country, Shop[]> = {
     belgium: [{ id: "be-1" }, { id: "be-2" }],
-    morocco: [{ id: "ma-1" }, { id: "ma-2" }],
 };
