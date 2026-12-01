@@ -11,7 +11,7 @@ import HomeHero from "./hero/HomeHero";
 import { sans, serif } from "./fonts";
 
 // The home page: its sections, in order. Each section is its own file.
-// Old sections that were replaced are kept in ./v1/ (not shown).
+// ./v1/HeroPromoCopy.tsx is still used by the hero (hero/HomeHero.tsx).
 
 export default function HomeV2Content() {
     return (
@@ -29,7 +29,7 @@ export default function HomeV2Content() {
             <WhyMomento fade="top" />
             <StoryQuote tone="warm" fade="bottom" />
             <Episodes />
-            {/* "Become a franchisee": its own warm area, fading in and out */}
+            {/* "Become a partner": its own warm area, fading in and out */}
             <FindUs fade="both" />
         </div>
     );

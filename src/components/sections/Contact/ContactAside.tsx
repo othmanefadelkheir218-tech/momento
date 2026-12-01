@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { HAIRLINE, LABEL } from "@/components/ui/Hairline";
 import SoftImage from "@/components/ui/SoftImage";
-import { COMPANY_INSTAGRAM, COMPANY_TIKTOK } from "@/Data/socialmedia";
+import { SOCIAL_LINKS } from "@/Data/socialmedia";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
 // Beside the contact form: a picture of Marcelo at work, the email and phone, and the social
@@ -11,10 +11,7 @@ const LINK = "font-display font-medium text-[24px] text-burgundy border-b border
 
 export default function ContactAside() {
     const t = useTranslations("Sections.contact");
-    const social = [
-        { href: COMPANY_INSTAGRAM, label: t("social.instagram") },
-        { href: COMPANY_TIKTOK, label: t("social.tiktok") },
-    ].filter((s) => s.href !== "#");
+    const social = SOCIAL_LINKS.map((s) => ({ href: s.href, label: t(`social.${s.key}`) }));
 
     return (
         <aside className="space-y-10">

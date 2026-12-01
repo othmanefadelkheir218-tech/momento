@@ -1,44 +1,52 @@
-// components/TransitionLink.tsx
 "use client";
 
-import { forwardRef } from 'react';
+import { forwardRef, MouseEvent, ReactNode } from "react";
 import { useTransition } from "@/Context/TransitionContext";
-import { usePathname } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
+
+// A link to a page of the site. It is a real <a href> (with the language in the address), so the
+// browser offers "Open link in new tab", Cmd/Ctrl + click and middle click work, and search engines
+// follow it. A plain click plays the page transition (cover → new page) instead of a hard jump.
+// `onClick` runs first; calling e.preventDefault() in it cancels the navigation (e.g. after a drag).
 
 interface TransitionLinkProps {
-  href: string;
-  label?: string;
-  className?: string;
-  children?: React.ReactNode;
-  onClick?: () => void;
-  onMouseEnter?: () => void;
-  onMouseLeave?: () => void;
+    href: string;
+    label?: string;
+    className?: string;
+    children?: ReactNode;
+    onClick?: (e: MouseEvent<HTMLAnchorElement>) => void;
+    onMouseEnter?: () => void;
+    onMouseLeave?: () => void;
+    tabIndex?: number;
+    "aria-label"?: string;
+    title?: string;
+    onDragStart?: (e: React.DragEvent<HTMLAnchorElement>) => void;
+    style?: React.CSSProperties;
 }
 
-const TransitionLink = forwardRef<HTMLButtonElement, TransitionLinkProps>(({ href, className, children, onClick, onMouseEnter, onMouseLeave }, ref) => {
-  const { animatePageOut } = useTransition();
-  const pathname = usePathname();
+/** true when the browser should handle the click itself (new tab, new window, download…) */
+const opensElsewhere = (e: MouseEvent) => e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
 
-  const handleClick = () => {
-    onClick?.();
-    // If we are already on this page, do nothing
-    if (pathname === href) return;
-    // Trigger the exit animation -> Then Route
-    animatePageOut(href);
-  };
+const TransitionLink = forwardRef<HTMLAnchorElement, TransitionLinkProps>(({ href, className = "", children, onClick, label, ...rest }, ref) => {
+    const { animatePageOut } = useTransition();
+    const pathname = usePathname();
 
-  return (
-    <button
-      ref={ref}
-      onMouseEnter={onMouseEnter}
-      onMouseLeave={onMouseLeave}
-      className={`cursor-pointer ${className}`} onClick={handleClick}>
-      {children}
-    </button>
-  );
+    const handleClick = (e: MouseEvent<HTMLAnchorElement>) => {
+        onClick?.(e);
+        if (e.defaultPrevented || opensElsewhere(e)) return;
+        e.preventDefault();
+        // Already on this page: do nothing
+        if (pathname === href) return;
+        animatePageOut(href);
+    };
+
+    return (
+        <Link ref={ref} href={href} aria-label={label} className={`cursor-pointer ${className}`} onClick={handleClick} {...rest}>
+            {children}
+        </Link>
+    );
 });
 
-// FIX: Explicitly set the display name here
 TransitionLink.displayName = "TransitionLink";
 
 export default TransitionLink;

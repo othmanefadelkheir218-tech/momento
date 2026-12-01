@@ -5,8 +5,7 @@ import { requireEmail, requirePhone, requireString } from "@/lib/central-admin/v
 
 /**
  * Contact form — used by the contact page form (components/sections/Forms/ContactForm.tsx),
- * the franchise enquiry form (components/sections/Forms/FranchiseForm.tsx) and the old
- * footer contact form (components/layout/Footer/v1/FooterSection2.tsx).
+ * and the old footer contact form (removed). (The franchise form, now in Forms/v1/, is not used.)
  *
  * Field names already match the central admin's contact schema one for one,
  * so no mapping is needed here — only presence/format checks before

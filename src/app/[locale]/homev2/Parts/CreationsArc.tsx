@@ -7,8 +7,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { MOMENTO_PRODUCT_SOURCES, images } from "@/Data/MomentoProducts";
-import { useTransitionRouter } from "@/hooks/useTransitionRouter";
-import { slugify } from "@/lib/utils";
+import TransitionLink from "@/components/TransitionLink";
+import { ROUTES, creationRoute } from "@/Data/routes";
+import { CREATIONS } from "@/Data/creations";
 
 if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
@@ -58,7 +59,6 @@ const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 export default function CreationsArc() {
     const t = useTranslations("Desserts");
     const tHome = useTranslations("HomeV2");
-    const router = useTransitionRouter();
 
     // Only the products that already have a page; the Spéculoos tiramisu goes first.
     const items = useMemo(() => {
@@ -67,7 +67,10 @@ export default function CreationsArc() {
         const ordered = first ? [first, ...list.filter((s) => s !== first)] : list;
         return ordered.map((s) => {
             const name = t(`Products.${s.legacyKey}.name`);
-            return { key: s.key, name, image: images(s).card_image, href: `/menu/${slugify(name)}` };
+            // straight to the product's own page (no product page: the creations list)
+            const creation = CREATIONS.find((c) => c.source === s.key);
+            const href = creation ? creationRoute(creation.slug) : ROUTES.creations;
+            return { key: s.key, name, image: images(s).card_image, href };
         });
     }, [t]);
     const N = items.length;
@@ -76,7 +79,7 @@ export default function CreationsArc() {
     const areaRef = useRef<HTMLDivElement>(null);
     const pivotRef = useRef<HTMLDivElement>(null);
     const copyRef = useRef<HTMLDivElement>(null);
-    const cardRefs = useRef<(HTMLButtonElement | null)[]>([]);
+    const cardRefs = useRef<(HTMLAnchorElement | null)[]>([]);
     const dragged = useRef(false);
     // scroll: products moved by the page scroll · drag: moved by the user
     // spread: 0 = stacked behind the centre product, 1 = on the arc
@@ -359,16 +362,15 @@ export default function CreationsArc() {
                 {/* All products hang from this point (centre of the top product) */}
                 <div ref={pivotRef} className="absolute left-1/2 top-0 h-0 w-0">
                     {items.map((item, i) => (
-                        <button
+                        <TransitionLink
                             key={item.key}
                             ref={(el) => {
                                 cardRefs.current[i] = el;
                             }}
-                            type="button"
-                            aria-label={item.name}
-                            onClick={() => {
-                                if (dragged.current) return; // it was a drag, not a click
-                                router.push(item.href);
+                            href={item.href}
+                            label={item.name}
+                            onClick={(e) => {
+                                if (dragged.current) e.preventDefault(); // it was a drag, not a click
                             }}
                             onDragStart={(e) => e.preventDefault()}
                             className="absolute left-0 top-0 block opacity-0 will-change-transform rounded-[20px] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-caramel"
@@ -382,7 +384,7 @@ export default function CreationsArc() {
                                 sizes="(max-width: 767px) 76vw, 380px"
                                 className="object-contain drop-shadow-[0_18px_20px_rgb(74_44_33/0.18)] pointer-events-none"
                             />
-                        </button>
+                        </TransitionLink>
                     ))}
                 </div>
 
@@ -397,14 +399,13 @@ export default function CreationsArc() {
                     >
                         {current?.name}
                     </h3>
-                    <button
-                        type="button"
-                        onClick={() => router.push("/menu")}
+                    <TransitionLink
+                        href={ROUTES.creations}
                         className="group pointer-events-auto mt-5 inline-flex items-center gap-2 font-body font-semibold text-sm tracking-[.04em] text-burgundy underline-offset-8 hover:underline rounded-sm focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-caramel"
                     >
                         {tHome("seeAll")}
                         <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                    </button>
+                    </TransitionLink>
                 </div>
                 <style>{`@keyframes hv2-name-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
             </div>

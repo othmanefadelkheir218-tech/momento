@@ -5,7 +5,6 @@ import StoryStacked from "./StoryStacked";
 //   desktop → StoryScene: full-width picture with parallax, the sentence on it (StoryScene.tsx)
 //   phones  → StoryStacked: the picture, then the sentence under it (StoryStacked.tsx)
 // The picture is set in storyImage.ts. `tone` / `fade` (phones): see Section.
-// Older versions: ./v1/
 
 type Props = { tone?: "cream" | "warm"; fade?: "both" | "top" | "bottom" | "none" };
 

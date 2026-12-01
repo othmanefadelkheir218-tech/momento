@@ -7,7 +7,7 @@ import SeasonalCallout from "@/components/sections/Creations/SeasonalCallout";
 import TextSplit from "@/components/sections/TextSplit/TextSplit";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
-// Our Creations (/creations). The previous menu page is kept in ../_v1/menu/.
+// Our Creations (/creations).
 // The top used to be the big <PageHero ns="Sections.creations.hero" />; CreationsIntro is a compact
 // version so the desserts show in the first screen (put PageHero back to switch).
 

@@ -44,7 +44,7 @@
     },
     "partner": {
       "title": "Become a Partner",
-      "description": "Serve Momento desserts to your customers, or open your own Momento."
+      "description": "Serve Momento desserts to your customers: become a Momento partner."
     },
     "questions": {
       "title": "Questions",
@@ -302,7 +302,6 @@
     "becomeClient": "Become a Client",
     "creations": "Our Creations",
     "universe": "Our world",
-    "franchise": "Become a franchisee",
     "findShop": "Find a shop",
     "world": "The Momento World",
     "characters": "Meet Marcelo & Milo",
@@ -328,7 +327,8 @@
     "facebook": "Facebook",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "twitter": "Twitter"
+    "twitter": "Twitter",
+    "tiktok": "TikTok"
   },
   "Desserts": {
     "Categories": {
@@ -577,7 +577,7 @@
       "imageAlt": "Marcelo and Milo writing “Momento” on the chalkboard of their shop"
     },
     "findUs": {
-      "eyebrow": "Become a franchisee",
+      "eyebrow": "Become a partner",
       "title": "Become a Momento <accent>partner</accent>",
       "text": "Join a brand with a story to tell: homemade desserts, a clear range and a world ready to come to life in your space.",
       "listPlaceholder": "[To be completed: list of shops and opening hours]",
@@ -601,13 +601,6 @@
         "email": "Email",
         "cta": "Become a partner"
       }
-    },
-    "franchise": {
-      "eyebrow": "Become a franchisee",
-      "title": "Fancy opening your own Momento <accent>kitchen</accent>?",
-      "text": "Join a brand that tells a story, with a clear range and a world ready to come to life in your shop.",
-      "cta": "Become a franchisee",
-      "imageAlt": "Marcelo piping chocolate cream into a Momento pot"
     },
     "episodes": {
       "eyebrow": "Follow the episodes",
@@ -887,9 +880,10 @@
       "follow": {
         "eyebrow": "Follow the story",
         "title": "Never miss an <accent>episode</accent>",
-        "text": "Follow the story on Instagram and TikTok.",
+        "text": "Follow the story on Instagram, TikTok and Facebook.",
         "instagram": "Follow on Instagram",
-        "tiktok": "Follow on TikTok"
+        "tiktok": "Follow on TikTok",
+        "facebook": "Follow on Facebook"
       }
     },
     "characters": {
@@ -1005,9 +999,8 @@
       "hero": {
         "eyebrow": "Become a partner",
         "title": "Bring Momento to your <accent>customers</accent>",
-        "text": "Serve Momento desserts in your café, restaurant, hotel or shop. Or go further, and open your own Momento.",
+        "text": "Serve Momento desserts in your café, restaurant, hotel or shop.",
         "ctaClient": "Become a client",
-        "ctaFranchise": "Open a Momento",
         "imageAlt": "Marcelo and Milo shaking hands with a shop owner over a row of Momento pots"
       },
       "why": {
@@ -1118,95 +1111,10 @@
         "error": "Something went wrong and your message was not sent. Please try again in a moment.",
         "again": "Send another message"
       },
-      "franchiseIntro": {
-        "eyebrow": "Franchise",
-        "title": "Open a <accent>Momento</accent>",
-        "text": "Join a dessert brand with a story people love."
-      },
-      "franchiseWhy": {
-        "eyebrow": "Why Momento",
-        "title": "A brand with a <accent>universe</accent>",
-        "text": "Momento is more than a dessert shop. It has its own characters, its own story and a world people connect with. That makes it memorable and easy to follow.",
-        "points": [
-          "A distinctive brand with its own characters",
-          "A simple, practical product: handmade desserts in individual pots",
-          "A wide range of flavours that changes with the seasons",
-          "Ready-made content and campaigns for each season"
-        ]
-      },
-      "concept": {
-        "eyebrow": "The concept",
-        "title": "The Momento <accent>concept</accent>",
-        "text": "A shop built around a warm, artisan kitchen. Customers choose from a range of handmade desserts in pots, take them away and enjoy them wherever they are.",
-        "imageAlt": "Guests enjoying Momento desserts in a warm shop"
-      },
-      "franchiseOffer": {
-        "eyebrow": "What we offer",
-        "title": "By your side from day <accent>one</accent>",
-        "items": [
-          "Brand identity and visual universe",
-          "Product range and recipes [to be confirmed]",
-          "Training [to be confirmed]",
-          "Marketing and seasonal campaigns",
-          "Shop design and in-store materials",
-          "Ongoing support [to be confirmed]"
-        ]
-      },
-      "profile": {
-        "eyebrow": "Who we are looking for",
-        "title": "People who love a good <accent>welcome</accent>",
-        "items": [
-          "Passionate about food and hospitality",
-          "Committed to quality and service",
-          "Motivated to build a local business",
-          "[Other criteria to be confirmed]"
-        ]
-      },
-      "franchiseSteps": {
-        "eyebrow": "How it works",
-        "title": "From first hello to opening <accent>day</accent>",
-        "items": [
-          "Get in touch",
-          "First conversation",
-          "Discover the concept and the numbers",
-          "Choose your location",
-          "Training and set-up",
-          "Opening day"
-        ]
-      },
-      "franchiseForm": {
-        "eyebrow": "Franchise enquiry",
-        "title": "Tell us about your <accent>project</accent>",
-        "text": "Share a few words about yourself and the place you have in mind. We read every enquiry.",
-        "fields": {
-          "name": "Full name",
-          "email": "Email",
-          "phone": "Phone",
-          "country": "Country",
-          "city": "City of interest",
-          "project": "Tell us about yourself and your project",
-          "contactMethod": "Preferred contact method"
-        },
-        "methods": {
-          "email": "Email",
-          "phone": "Phone"
-        },
-        "submit": "Send my enquiry",
-        "doneTitle": "Thank you",
-        "done": "Thank you. We have received your enquiry and will get back to you soon.",
-        "consent": "I agree that Momento may use my details to answer my request. See our <link>Privacy Policy</link>.",
-        "required": "Please fill in this field.",
-        "invalidEmail": "Please enter a valid email address.",
-        "consentRequired": "Please accept so we can answer you.",
-        "sending": "Sending…",
-        "error": "Something went wrong and your message was not sent. Please try again in a moment.",
-        "again": "Send another message"
-      },
       "faq": {
         "eyebrow": "Questions",
         "title": "Good to <accent>know</accent>",
         "business": "For businesses",
-        "franchise": "Franchise",
         "more": "All questions"
       }
     },
@@ -1304,29 +1212,6 @@
               ]
             }
           ]
-        },
-        "franchise": {
-          "title": "Franchise",
-          "items": [
-            {
-              "q": "Do I need experience in pastry?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
-            {
-              "q": "How long does it take to open?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
-            {
-              "q": "Is training included?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            }
-          ]
         }
       },
       "cta": {
@@ -1354,7 +1239,6 @@
         "subjects": {
           "general": "General question",
           "order": "Order",
-          "franchise": "Franchise",
           "press": "Press & partnerships",
           "other": "Other"
         },
@@ -1380,7 +1264,8 @@
       "social": {
         "title": "Follow us",
         "instagram": "Instagram",
-        "tiktok": "TikTok"
+        "tiktok": "TikTok",
+        "facebook": "Facebook"
       },
       "imageAlt": "Marcelo adding the finishing touch to a Momento pot"
     },
@@ -1404,7 +1289,7 @@
             ],
             "items": [
               "Contact form details (name, email, phone, city, message)",
-              "Franchise enquiry details",
+              "Partner (business) enquiry details",
               "Newsletter sign-up details (if applicable)",
               "Technical data (IP address, browser, device, pages visited)"
             ]
@@ -1416,7 +1301,7 @@
             ],
             "items": [
               "To answer your requests",
-              "To process franchise enquiries",
+              "To process partner (business) enquiries",
               "To send updates if you subscribe",
               "To improve the website"
             ]

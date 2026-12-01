@@ -2,7 +2,6 @@ import TransitionLink from "@/components/TransitionLink";
 
 // A footer text link: quiet text that simply turns burgundy on hover / keyboard focus.
 // Site pages go through TransitionLink; tel:, mailto: and https: are plain links.
-// (The previous version, with letters rolling over on hover, is kept in ./v1/RollLink.tsx.)
 
 type Props = {
     href: string;

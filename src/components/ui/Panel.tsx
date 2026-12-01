@@ -2,7 +2,7 @@ import { ReactNode } from "react";
 
 // A rounded block inside the page (design rule: dark blocks are panels, not full-width bands, so
 // the page stays one continuous surface).
-//   burgundy → cream text, for the strong moments (story, franchise)
+//   burgundy → cream text, for the strong moments (story, partner)
 //   cream    → cream-dark background, for side boxes (shop list…)
 
 type Props = {

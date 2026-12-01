@@ -44,7 +44,7 @@
     },
     "partner": {
       "title": "Devenir Partenaire",
-      "description": "Servez les desserts Momento à vos clients, ou ouvrez votre propre Momento."
+      "description": "Servez les desserts Momento à vos clients : devenez partenaire Momento."
     },
     "questions": {
       "title": "Questions",
@@ -302,7 +302,6 @@
     "becomeClient": "Devenir Client",
     "creations": "Nos créations",
     "universe": "Notre univers",
-    "franchise": "Devenir franchisé",
     "findShop": "Trouver une boutique",
     "world": "Le Monde Momento",
     "characters": "Rencontrez Marcelo & Milo",
@@ -328,7 +327,8 @@
     "facebook": "Facebook",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "twitter": "Twitter"
+    "twitter": "Twitter",
+    "tiktok": "TikTok"
   },
   "Desserts": {
     "Categories": {
@@ -577,7 +577,7 @@
       "imageAlt": "Marcelo et Milo écrivent « Momento » sur l’ardoise de leur boutique"
     },
     "findUs": {
-      "eyebrow": "Devenir franchisé",
+      "eyebrow": "Devenir partenaire",
       "title": "Devenir <accent>partenaire</accent> Momento",
       "text": "Rejoignez une marque qui raconte une histoire : des desserts faits maison, une gamme claire et un univers prêt à prendre vie chez vous.",
       "listPlaceholder": "[À compléter : liste des boutiques et horaires]",
@@ -601,13 +601,6 @@
         "email": "E-mail",
         "cta": "Devenir partenaire"
       }
-    },
-    "franchise": {
-      "eyebrow": "Devenir franchisé",
-      "title": "Envie d’ouvrir votre propre <accent>cuisine</accent> Momento ?",
-      "text": "Rejoignez une marque qui raconte une histoire, avec une gamme claire et un univers prêt à vivre en boutique.",
-      "cta": "Devenir franchisé",
-      "imageAlt": "Marcelo garnit un pot Momento de crème au chocolat"
     },
     "episodes": {
       "eyebrow": "Suivez les épisodes",
@@ -887,9 +880,10 @@
       "follow": {
         "eyebrow": "Suivez l'histoire",
         "title": "Ne manquez jamais un <accent>épisode</accent>",
-        "text": "Suivez l'histoire sur Instagram et TikTok.",
+        "text": "Suivez l'histoire sur Instagram, TikTok et Facebook.",
         "instagram": "Suivre sur Instagram",
-        "tiktok": "Suivre sur TikTok"
+        "tiktok": "Suivre sur TikTok",
+        "facebook": "Suivre sur Facebook"
       }
     },
     "characters": {
@@ -1005,9 +999,8 @@
       "hero": {
         "eyebrow": "Devenir Partenaire",
         "title": "Apportez Momento à vos <accent>clients</accent>",
-        "text": "Servez les desserts Momento dans votre café, restaurant, hôtel ou boutique. Ou allez plus loin, et ouvrez votre propre Momento.",
+        "text": "Servez les desserts Momento dans votre café, restaurant, hôtel ou boutique.",
         "ctaClient": "Devenir Client",
-        "ctaFranchise": "Ouvrir un Momento",
         "imageAlt": "Marcelo et Milo serrant la main d'un propriétaire de boutique sur une rangée de pots Momento"
       },
       "why": {
@@ -1118,95 +1111,10 @@
         "error": "Quelque chose s'est mal passé et votre message n'a pas été envoyé. Veuillez réessayer dans un moment.",
         "again": "Envoyer un autre message"
       },
-      "franchiseIntro": {
-        "eyebrow": "Franchise",
-        "title": "Ouvrez un <accent>Momento</accent>",
-        "text": "Rejoignez une marque de desserts que les gens aiment."
-      },
-      "franchiseWhy": {
-        "eyebrow": "Pourquoi Momento",
-        "title": "Une Marque avec un <accent>Univers</accent>",
-        "text": "Momento est plus qu'une boutique de desserts. Elle a ses propres personnages, sa propre histoire et un univers auquel les gens se connectent. Cela la rend mémorable et facile à suivre.",
-        "points": [
-          "Une marque distinctive avec ses propres personnages",
-          "Un produit simple et pratique : des desserts faits maison en pots individuels",
-          "Une large gamme de saveurs qui change avec les saisons",
-          "Contenu et campagnes prêts-à-l'emploi pour chaque saison"
-        ]
-      },
-      "concept": {
-        "eyebrow": "Le Concept",
-        "title": "Le <accent>Concept</accent> Momento",
-        "text": "Une boutique construite autour d'une cuisine chaleureuse et artisanale. Les clients choisissent parmi une gamme de desserts faits maison en pots, les emportent et les dégustent où qu'ils aillent.",
-        "imageAlt": "Des clients savourant les desserts Momento dans une boutique chaleureuse"
-      },
-      "franchiseOffer": {
-        "eyebrow": "Ce Que Nous Offrons",
-        "title": "À vos côtés dès le premier <accent>jour</accent>",
-        "items": [
-          "Identité de marque et univers visuel",
-          "Gamme de produits et recettes [à confirmer]",
-          "Formation [à confirmer]",
-          "Marketing et campagnes saisonnières",
-          "Design de boutique et matériel en magasin",
-          "Support continu [à confirmer]"
-        ]
-      },
-      "profile": {
-        "eyebrow": "Qui Nous Cherchons",
-        "title": "Des Gens qui Aiment un Bon <accent>Accueil</accent>",
-        "items": [
-          "Passionnés par la nourriture et l'hospitalité",
-          "Engagés dans la qualité et le service",
-          "Motivés à construire une entreprise locale",
-          "[Autres critères à confirmer]"
-        ]
-      },
-      "franchiseSteps": {
-        "eyebrow": "Comment Ça Marche",
-        "title": "Du premier bonjour au jour de l’<accent>ouverture</accent>",
-        "items": [
-          "Prenez contact",
-          "Première conversation",
-          "Découvrez le concept et les chiffres",
-          "Choisissez votre emplacement",
-          "Formation et mise en place",
-          "Jour d'ouverture"
-        ]
-      },
-      "franchiseForm": {
-        "eyebrow": "Demande de Franchise",
-        "title": "Parlez-nous de Votre <accent>Projet</accent>",
-        "text": "Partagez quelques mots sur vous et sur le lieu que vous avez en tête. Nous lisons chaque demande.",
-        "fields": {
-          "name": "Nom complet",
-          "email": "E-mail",
-          "phone": "Téléphone",
-          "country": "Pays",
-          "city": "Ville d'intérêt",
-          "project": "Parlez-nous de vous et de votre projet",
-          "contactMethod": "Méthode de contact préférée"
-        },
-        "methods": {
-          "email": "E-mail",
-          "phone": "Téléphone"
-        },
-        "submit": "Envoyer ma demande",
-        "doneTitle": "Merci",
-        "done": "Merci. Nous avons reçu votre demande et vous recontacterons bientôt.",
-        "consent": "J'accepte que Momento utilise mes informations pour répondre à ma demande. Voir notre <link>Politique de Confidentialité</link>.",
-        "required": "Veuillez remplir ce champ.",
-        "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
-        "consentRequired": "Veuillez accepter pour que nous puissions vous répondre.",
-        "sending": "Envoi…",
-        "error": "Quelque chose s'est mal passé et votre message n'a pas été envoyé. Veuillez réessayer dans un moment.",
-        "again": "Envoyer un autre message"
-      },
       "faq": {
         "eyebrow": "Questions",
         "title": "Bon à <accent>Savoir</accent>",
         "business": "Pour les Entreprises",
-        "franchise": "Franchise",
         "more": "Toutes les Questions"
       }
     },
@@ -1304,29 +1212,6 @@
               ]
             }
           ]
-        },
-        "franchise": {
-          "title": "Franchise",
-          "items": [
-            {
-              "q": "Dois-je avoir une expérience en pâtisserie ?",
-              "a": [
-                "[À confirmer]"
-              ]
-            },
-            {
-              "q": "Combien de temps faut-il pour ouvrir ?",
-              "a": [
-                "[À confirmer]"
-              ]
-            },
-            {
-              "q": "La formation est-elle incluse ?",
-              "a": [
-                "[À confirmer]"
-              ]
-            }
-          ]
         }
       },
       "cta": {
@@ -1354,7 +1239,6 @@
         "subjects": {
           "general": "Question générale",
           "order": "Commande",
-          "franchise": "Franchise",
           "press": "Presse & Partenariats",
           "other": "Autre"
         },
@@ -1380,7 +1264,8 @@
       "social": {
         "title": "Suivez-nous",
         "instagram": "Instagram",
-        "tiktok": "TikTok"
+        "tiktok": "TikTok",
+        "facebook": "Facebook"
       },
       "imageAlt": "Marcelo mettant la touche finale à un pot Momento"
     },
@@ -1404,7 +1289,7 @@
             ],
             "items": [
               "Détails du formulaire de contact (nom, e-mail, téléphone, ville, message)",
-              "Détails de la demande de franchise",
+              "Détails des demandes de partenariat (professionnels)",
               "Détails d'inscription à la lettre d'information (le cas échéant)",
               "Données techniques (adresse IP, navigateur, appareil, pages visitées)"
             ]
@@ -1416,7 +1301,7 @@
             ],
             "items": [
               "Pour répondre à vos demandes",
-              "Pour traiter les demandes de franchise",
+              "Pour traiter les demandes de partenariat (professionnels)",
               "Pour vous envoyer des mises à jour si vous êtes abonné",
               "Pour améliorer le site"
             ]

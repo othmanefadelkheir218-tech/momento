@@ -2,7 +2,7 @@
 import React, { useRef, useTransition } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { Facebook, Instagram, Twitter, Linkedin, Globe } from "lucide-react";
+import { Globe } from "lucide-react";
 
 import Curve from "./Curve";
 
@@ -13,12 +13,8 @@ import { useLenis } from "lenis/react";
 import { ROUTES } from "@/Data/routes";
 import Magnetic from "@/components/Magnetic";
 import CostumButton from "@/components/CostumButton";
-import {
-  COMPANY_FACEBOOK,
-  COMPANY_INSTAGRAM,
-  COMPANY_LINKEDIN,
-  COMPANY_TWITTER,
-} from "@/Data/socialmedia";
+import { SOCIAL_LINKS } from "@/Data/socialmedia";
+import { SOCIAL_ICONS } from "@/components/ui/SocialIcons";
 
 interface NavProps {
   isActive: boolean;
@@ -245,32 +241,17 @@ export default function Nav({ isActive, setIsActive }: NavProps) {
                 {t2("followUs")}
               </p>
               <div className="flex items-center gap-6">
-                {[
-                  {
-                    Icon: Facebook,
-                    href: COMPANY_FACEBOOK,
-                    label: t4("facebook"),
-                  },
-                  {
-                    Icon: Instagram,
-                    href: COMPANY_INSTAGRAM,
-                    label: t4("instagram"),
-                  },
-                //   {
-                //     Icon: Linkedin,
-                //     href: COMPANY_LINKEDIN,
-                //     label: t4("linkedin"),
-                //   },
-                ].map(({ Icon, href, label }, index) => (
-                  <Magnetic key={index}>
+                {/* Instagram, TikTok, Facebook (src/Data/socialmedia.ts) */}
+                {SOCIAL_LINKS.map(({ key, href }) => ({ Icon: SOCIAL_ICONS[key], href, label: t4(key) })).map(({ Icon, href, label }) => (
+                  <Magnetic key={href}>
                     <a
                       href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       aria-label={label}
                       className="group relative p-3 rounded-full border border-white/20 hover:border-white/50 hover:bg-white/10 transition-all duration-300"
                     >
                       <Icon
-                        size={20}
-                        strokeWidth={1.5}
                         className="opacity-70 group-hover:opacity-100 transition-opacity duration-300"
                       />
                     </a>

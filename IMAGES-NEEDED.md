@@ -14,7 +14,7 @@ picture), so nothing is broken in the meantime.
 
 Momento is a Belgian brand of **handmade desserts in individual clear pots**: tiramisus, cheesecakes,
 mousse, each with visible layers and "Momento" written on the pot in a burgundy script. It sells
-mainly **to cafés, restaurants, hotels and shops**, and later through **franchise shops**.
+mainly **to cafés, restaurants, hotels and shops** (business partners).
 The brand is told through two **imaginary characters**, in an animated-film style:
 
 - **Marcelo**: the experienced pastry chef. Generous, warm, a perfectionist, loyal to tradition, a
@@ -259,7 +259,9 @@ burgundy and chocolate brown. Subjects centred, light calm edges. No other text,
 
 ## Become a Partner (`/become-a-partner`)
 
-### 20. "The Momento concept" (franchise part)
+### 20. ~~"The Momento concept" (franchise part)~~ (no longer needed)
+**Not needed any more (1 December 2026): the franchise part was removed from the site. Skip this image.**
+
 - **Section text:** *A shop built around a warm, artisan kitchen. Customers choose from a range of
   handmade desserts in pots, take them away and enjoy them wherever they are.*
 - **Save as:** `public/pages/partner/franchise-shop.jpg` · **Shape:** 4:5 portrait

@@ -7,7 +7,7 @@ import FaqGroups from "@/components/sections/Faq/FaqGroups";
 import ClosingPanel from "@/components/sections/ClosingPanel/ClosingPanel";
 import { ROUTES } from "@/Data/routes";
 
-// Questions (/questions). The previous FAQ page is kept in ../_v1/faq/.
+// Questions (/questions).
 
 type Params = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: Params) => pageMetadata(params, "questions");
@@ -18,7 +18,7 @@ export default async function QuestionsPage({ params }: Params) {
     return (
         <PageShell>
             <PageHero ns="Sections.questions.hero" />
-            <FaqGroups groups={["momento", "creations", "business", "franchise"]} />
+            <FaqGroups groups={["momento", "creations", "business"]} />
             <ClosingPanel ns="Sections.questions.cta">
                 <MomentoButton href={ROUTES.contact} variant="light">
                     {t("cta.button")}

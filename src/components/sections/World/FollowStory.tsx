@@ -2,19 +2,16 @@
 
 import { useTranslations } from "next-intl";
 import MomentoButton from "@/components/ui/MomentoButton";
-import { InstagramIcon, TikTokIcon } from "@/components/ui/SocialIcons";
-import { COMPANY_INSTAGRAM, COMPANY_TIKTOK } from "@/Data/socialmedia";
+import { SOCIAL_ICONS } from "@/components/ui/SocialIcons";
+import { SOCIAL_LINKS } from "@/Data/socialmedia";
 import ClosingPanel from "../ClosingPanel/ClosingPanel";
 
-// The end of The Momento World: follow the story on Instagram and TikTok (a link that doesn't
-// exist yet, "#", is not shown).
+// The end of The Momento World: follow the story on Instagram, TikTok and Facebook (a link that
+// doesn't exist yet, "#", is not shown).
 
 export default function FollowStory() {
     const t = useTranslations("Sections.world.follow");
-    const links = [
-        { href: COMPANY_INSTAGRAM, label: t("instagram"), Icon: InstagramIcon },
-        { href: COMPANY_TIKTOK, label: t("tiktok"), Icon: TikTokIcon },
-    ].filter((l) => l.href !== "#");
+    const links = SOCIAL_LINKS.map((s) => ({ href: s.href, label: t(s.key), Icon: SOCIAL_ICONS[s.key] }));
 
     return (
         <ClosingPanel ns="Sections.world.follow">

@@ -1,3 +1,2 @@
-// Anchors of the two parts of Become a Partner (the hero buttons scroll to them).
+// Anchor of the first section of Become a Partner (the hero button scrolls to it).
 export const CLIENT_ID = "client";
-export const FRANCHISE_ID = "franchise";

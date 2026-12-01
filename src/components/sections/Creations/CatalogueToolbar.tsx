@@ -11,7 +11,7 @@ import { setFilters, type Filters } from "./useCatalogueFilters";
 //   1. search, with sort + grid/list on the same line
 //   2. category and type filters (side by side on wide screens)
 //   3. the number of results and "Clear all filters", over a hairline
-// All changes go through setFilters (the page address). The previous, roomier toolbar is in ./v1/.
+// All changes go through setFilters (the page address).
 
 type Props = { filters: Filters; count: number; isFiltered: boolean; onReset: () => void };
 

@@ -131,7 +131,7 @@ export default async function LocaleLayout({
                                 <main className="min-h-screen">
                                     {children}
                                 </main>
-                                {/* The new footer (the old one is kept in components/layout/Footer/v1/) */}
+                                {/* Footer */}
                                 <Footer />
                             </TransitionWrapper>
                             {/* Floating "back to top" (bottom-right), outside the page transition so it stays fixed */}

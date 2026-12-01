@@ -10,7 +10,7 @@ import FormShell from "./FormShell";
 // The contact page form. Sent to /api/central/contact (the subject goes in "cooperation").
 
 const NS = "Sections.contact.form";
-const SUBJECTS = ["general", "order", "franchise", "press", "other"] as const;
+const SUBJECTS = ["general", "order", "press", "other"] as const;
 const REQUIRED = ["name", "email", "phone", "city", "message"];
 
 export default function ContactForm() {

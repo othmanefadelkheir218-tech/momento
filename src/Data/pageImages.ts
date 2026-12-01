@@ -29,7 +29,6 @@ export const PAGE_IMAGES = {
     partnerHero: "/handshake.png",
     partnerWhy: "/partners_display.png",
     partnerDelivery: "/The_delivery.png",
-    franchiseConcept: "/guests_moment.png", // wanted: /pages/partner/franchise-shop.jpg
 
     // Our Creations (/creations)
     whyPot: "/sections/why-momento/layers-pots.jpg",

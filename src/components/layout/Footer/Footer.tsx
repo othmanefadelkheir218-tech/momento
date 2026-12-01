@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ROUTES } from "@/Data/routes";
-import { COMPANY_EMAIL, COMPANY_FACEBOOK, COMPANY_INSTAGRAM, COMPANY_PHONE, COMPANY_TIKTOK } from "@/Data/socialmedia";
+import { COMPANY_EMAIL, COMPANY_PHONE, SOCIAL_LINKS } from "@/Data/socialmedia";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import FooterBounce from "./FooterBounce";
 import FooterLink from "./FooterLink";
@@ -9,7 +9,6 @@ import FooterLink from "./FooterLink";
 // The site footer: four quiet columns of text on cream-dark, and a top edge that bounces into
 // place when the visitor reaches the bottom (FooterBounce). Everything above it moves; the footer
 // stays simple: who we are, how to reach us, where to go, where to follow us.
-// The old footer (newsletter + contact form) is kept in ./v1/.
 
 const NAV = [
     { href: ROUTES.home, key: "home" },
@@ -28,13 +27,6 @@ const LEGAL = [
     { href: ROUTES.cookies, key: "cookies" },
     { href: ROUTES.terms, key: "terms" },
     { href: ROUTES.allergens, key: "allergens" },
-] as const;
-
-// links that are still "#" (not created yet) are not shown
-const SOCIAL = [
-    { href: COMPANY_INSTAGRAM, key: "instagram" },
-    { href: COMPANY_TIKTOK, key: "tiktok" },
-    { href: COMPANY_FACEBOOK, key: "facebook" },
 ] as const;
 
 /** the small caramel heading over each column */
@@ -88,7 +80,7 @@ export default function Footer() {
                     <div>
                         <p className={LABEL}>{t("follow")}</p>
                         <ul className={LIST}>
-                            {SOCIAL.filter((s) => s.href !== "#").map((s) => (
+                            {SOCIAL_LINKS.map((s) => (
                                 <li key={s.key}>
                                     <FooterLink href={s.href} label={t(`social.${s.key}`)} external />
                                 </li>
@@ -98,8 +90,7 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom line, under a hairline: legal pages on the left, languages on the right.
-                    ("Back to top" is the floating button, ui/ScrollToTopFloating.tsx; the earlier text
-                    button that sat here is kept in ui/v1/ScrollToTopButton.tsx.) */}
+                    ("Back to top" is the floating button, ui/ScrollToTopFloating.tsx.) */}
                 <div className="mt-12 flex flex-col gap-6 border-t border-ink/10 pt-6 md:flex-row md:items-center md:justify-between">
                     <nav aria-label={t("legal")} className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-ink/70">
                         {LEGAL.map((item) => (

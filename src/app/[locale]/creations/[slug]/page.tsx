@@ -10,7 +10,7 @@ import ProductQuote from "@/components/sections/Product/ProductQuote";
 import RelatedCreations from "@/components/sections/Product/RelatedCreations";
 import { CREATIONS, findCreation } from "@/Data/creations";
 
-// One creation (/creations/<slug>). The previous product page is kept in ../../_v1/menu/[productName]/.
+// One creation (/creations/<slug>).
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
 

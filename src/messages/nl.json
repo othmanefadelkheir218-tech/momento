@@ -44,7 +44,7 @@
     },
     "partner": {
       "title": "Partner worden",
-      "description": "Serveer Momento-desserts aan uw klanten of open uw eigen Momento."
+      "description": "Serveer Momento-desserts aan uw klanten: word Momento-partner."
     },
     "questions": {
       "title": "Vragen",
@@ -302,7 +302,6 @@
     "becomeClient": "Word een Partner",
     "creations": "Onze creaties",
     "universe": "Ons universum",
-    "franchise": "Franchisenemer worden",
     "findShop": "Vind een winkel",
     "world": "De wereld van Momento",
     "characters": "Maak kennis met Marcelo & Milo",
@@ -328,7 +327,8 @@
     "facebook": "Facebook",
     "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "twitter": "Twitter"
+    "twitter": "Twitter",
+    "tiktok": "TikTok"
   },
   "Desserts": {
     "Categories": {
@@ -577,7 +577,7 @@
       "imageAlt": "Marcelo en Milo schrijven „Momento” op het krijtbord van hun winkel"
     },
     "findUs": {
-      "eyebrow": "Franchisenemer worden",
+      "eyebrow": "Partner worden",
       "title": "Word Momento-<accent>partner</accent>",
       "text": "Sluit u aan bij een merk met een verhaal: huisgemaakte desserts, een helder assortiment en een wereld die bij u tot leven komt.",
       "listPlaceholder": "[Aan te vullen: lijst van winkels en openingsuren]",
@@ -601,13 +601,6 @@
         "email": "E-mail",
         "cta": "Partner worden"
       }
-    },
-    "franchise": {
-      "eyebrow": "Franchisenemer worden",
-      "title": "Zin om uw eigen Momento-<accent>keuken</accent> te openen?",
-      "text": "Sluit u aan bij een merk dat een verhaal vertelt, met een helder assortiment en een wereld die klaar is om tot leven te komen in uw winkel.",
-      "cta": "Word franchisenemer",
-      "imageAlt": "Marcelo spuit chocoladecrème in een Momento-potje"
     },
     "episodes": {
       "eyebrow": "Volg de afleveringen",
@@ -887,9 +880,10 @@
       "follow": {
         "eyebrow": "Volg het verhaal",
         "title": "Mis geen enkele <accent>aflevering</accent>",
-        "text": "Volg het verhaal op Instagram en TikTok.",
+        "text": "Volg het verhaal op Instagram, TikTok en Facebook.",
         "instagram": "Volg op Instagram",
-        "tiktok": "Volg op TikTok"
+        "tiktok": "Volg op TikTok",
+        "facebook": "Volg op Facebook"
       }
     },
     "characters": {
@@ -1005,9 +999,8 @@
       "hero": {
         "eyebrow": "Partner worden",
         "title": "Breng Momento bij uw <accent>klanten</accent>",
-        "text": "Serveer Momento-desserts in uw café, restaurant, hotel of winkel. Of ga een stap verder en open uw eigen Momento.",
+        "text": "Serveer Momento-desserts in uw café, restaurant, hotel of winkel.",
         "ctaClient": "Klant worden",
-        "ctaFranchise": "Een Momento openen",
         "imageAlt": "Marcelo en Milo schudden een winkeleigenaar de hand boven een rij Momento-potjes"
       },
       "why": {
@@ -1118,95 +1111,10 @@
         "error": "Er ging iets mis en uw bericht is niet verzonden. Probeer het zo meteen opnieuw.",
         "again": "Nog een bericht versturen"
       },
-      "franchiseIntro": {
-        "eyebrow": "Franchise",
-        "title": "Open een <accent>Momento</accent>",
-        "text": "Sluit u aan bij een dessertmerk met een verhaal waar mensen van houden."
-      },
-      "franchiseWhy": {
-        "eyebrow": "Waarom Momento",
-        "title": "Een merk met een eigen <accent>wereld</accent>",
-        "text": "Momento is meer dan een dessertwinkel. Het heeft eigen personages, een eigen verhaal en een wereld waarmee mensen zich verbonden voelen. Dat maakt het merk onvergetelijk en makkelijk te volgen.",
-        "points": [
-          "Een onderscheidend merk met eigen personages",
-          "Een eenvoudig, praktisch product: handgemaakte desserts in individuele potjes",
-          "Een ruim aanbod aan smaken dat met de seizoenen verandert",
-          "Kant-en-klare content en campagnes voor elk seizoen"
-        ]
-      },
-      "concept": {
-        "eyebrow": "Het concept",
-        "title": "Het <accent>concept</accent> van Momento",
-        "text": "Een winkel opgebouwd rond een warme, ambachtelijke keuken. Klanten kiezen uit een assortiment handgemaakte desserts in potjes, nemen ze mee en genieten ervan waar ze ook zijn.",
-        "imageAlt": "Gasten genieten van Momento-desserts in een gezellige winkel"
-      },
-      "franchiseOffer": {
-        "eyebrow": "Wat wij bieden",
-        "title": "Aan uw zijde vanaf dag <accent>één</accent>",
-        "items": [
-          "Merkidentiteit en visuele wereld",
-          "Productassortiment en recepten [nog te bevestigen]",
-          "Opleiding [nog te bevestigen]",
-          "Marketing en seizoenscampagnes",
-          "Winkelinrichting en materiaal in de winkel",
-          "Doorlopende ondersteuning [nog te bevestigen]"
-        ]
-      },
-      "profile": {
-        "eyebrow": "Wie we zoeken",
-        "title": "Mensen die houden van een warm <accent>onthaal</accent>",
-        "items": [
-          "Gepassioneerd door eten en gastvrijheid",
-          "Toegewijd aan kwaliteit en service",
-          "Gemotiveerd om een lokale zaak uit te bouwen",
-          "[Andere criteria nog te bevestigen]"
-        ]
-      },
-      "franchiseSteps": {
-        "eyebrow": "Hoe het werkt",
-        "title": "Van de eerste kennismaking tot de <accent>openingsdag</accent>",
-        "items": [
-          "Neem contact op",
-          "Eerste gesprek",
-          "Ontdek het concept en de cijfers",
-          "Kies uw locatie",
-          "Opleiding en inrichting",
-          "Openingsdag"
-        ]
-      },
-      "franchiseForm": {
-        "eyebrow": "Franchiseaanvraag",
-        "title": "Vertel ons over uw <accent>project</accent>",
-        "text": "Vertel ons in enkele woorden over uzelf en de plek die u voor ogen hebt. We lezen elke aanvraag.",
-        "fields": {
-          "name": "Volledige naam",
-          "email": "E-mail",
-          "phone": "Telefoon",
-          "country": "Land",
-          "city": "Gewenste stad",
-          "project": "Vertel ons over uzelf en uw project",
-          "contactMethod": "Voorkeur voor contact"
-        },
-        "methods": {
-          "email": "E-mail",
-          "phone": "Telefoon"
-        },
-        "submit": "Mijn aanvraag versturen",
-        "doneTitle": "Dank u",
-        "done": "Dank u. We hebben uw aanvraag ontvangen en nemen snel contact met u op.",
-        "consent": "Ik ga ermee akkoord dat Momento mijn gegevens gebruikt om mijn aanvraag te beantwoorden. Zie ons <link>privacybeleid</link>.",
-        "required": "Vul dit veld in.",
-        "invalidEmail": "Voer een geldig e-mailadres in.",
-        "consentRequired": "Ga akkoord zodat we u kunnen antwoorden.",
-        "sending": "Bezig met verzenden…",
-        "error": "Er ging iets mis en uw bericht is niet verzonden. Probeer het zo meteen opnieuw.",
-        "again": "Nog een bericht versturen"
-      },
       "faq": {
         "eyebrow": "Vragen",
         "title": "Goed om te <accent>weten</accent>",
         "business": "Voor zaken",
-        "franchise": "Franchise",
         "more": "Alle vragen"
       }
     },
@@ -1304,29 +1212,6 @@
               ]
             }
           ]
-        },
-        "franchise": {
-          "title": "Franchise",
-          "items": [
-            {
-              "q": "Heb ik ervaring in patisserie nodig?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
-            {
-              "q": "Hoe lang duurt het om te openen?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
-            {
-              "q": "Is een opleiding inbegrepen?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            }
-          ]
         }
       },
       "cta": {
@@ -1354,7 +1239,6 @@
         "subjects": {
           "general": "Algemene vraag",
           "order": "Bestelling",
-          "franchise": "Franchise",
           "press": "Pers & partnerschappen",
           "other": "Andere"
         },
@@ -1380,7 +1264,8 @@
       "social": {
         "title": "Volg ons",
         "instagram": "Instagram",
-        "tiktok": "TikTok"
+        "tiktok": "TikTok",
+        "facebook": "Facebook"
       },
       "imageAlt": "Marcelo legt de laatste hand aan een Momento-potje"
     },
@@ -1404,7 +1289,7 @@
             ],
             "items": [
               "Gegevens uit het contactformulier (naam, e-mail, telefoon, stad, bericht)",
-              "Gegevens uit franchiseaanvragen",
+              "Gegevens uit partneraanvragen (bedrijven)",
               "Gegevens van uw inschrijving op de nieuwsbrief (indien van toepassing)",
               "Technische gegevens (IP-adres, browser, toestel, bezochte pagina’s)"
             ]
@@ -1416,7 +1301,7 @@
             ],
             "items": [
               "Om uw vragen te beantwoorden",
-              "Om franchiseaanvragen te behandelen",
+              "Om partneraanvragen (bedrijven) te behandelen",
               "Om u nieuws te sturen als u zich hebt ingeschreven",
               "Om de website te verbeteren"
             ]

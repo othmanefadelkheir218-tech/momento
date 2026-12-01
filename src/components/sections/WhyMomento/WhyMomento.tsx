@@ -22,9 +22,6 @@ import { useLinesReveal } from "./useLinesReveal";
 // mouse leaves. Phones / touch screens: type only.
 // The reasons and their pictures: reasons.ts. Entrance animation: useLinesReveal.ts.
 // On a warm (cream-dark) background that fades in.
-// Older versions (not used): ./v1/ReasonLineOval.tsx (small oval pictures in the titles),
-// ./v1/WhyMomentoSticky.tsx (sticky picture), ./v1/WhyMomentoArches.tsx (three arches),
-// ./v1/WhyMomento.tsx (pots).
 
 type Fade = "both" | "top" | "bottom" | "none";
 

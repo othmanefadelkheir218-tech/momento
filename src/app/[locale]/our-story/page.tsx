@@ -9,7 +9,7 @@ import ClosingPanel from "@/components/sections/ClosingPanel/ClosingPanel";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 import { ROUTES } from "@/Data/routes";
 
-// Our Story (/our-story). The previous about page is kept in ../_v1/about/.
+// Our Story (/our-story).
 
 type Params = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: Params) => pageMetadata(params, "story");

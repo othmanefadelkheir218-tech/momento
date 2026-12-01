@@ -3,13 +3,13 @@
 import { useRef } from "react";
 import { useTranslations } from "next-intl";
 import { EPISODES } from "@/Data/episodes";
-import { COMPANY_FACEBOOK, COMPANY_INSTAGRAM, COMPANY_TIKTOK } from "@/Data/socialmedia";
+import { SOCIAL_LINKS } from "@/Data/socialmedia";
 import { accent } from "@/components/ui/Accent";
 import FadeIn from "@/components/ui/FadeIn";
 import MomentoButton from "@/components/ui/MomentoButton";
 import Section from "@/components/ui/Section";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { FacebookIcon, InstagramIcon, TikTokIcon } from "@/components/ui/SocialIcons";
+import { SOCIAL_ICONS } from "@/components/ui/SocialIcons";
 import { useScrollParallax } from "@/components/ui/useScrollParallax";
 import EpisodeCard from "./EpisodeCard";
 
@@ -28,15 +28,14 @@ export default function Episodes() {
                     <SectionHeading eyebrow={t("eyebrow")} title={t.rich("title", { accent })} text={t("text")} />
                 </FadeIn>
                 <FadeIn delay={0.1} className="flex flex-wrap gap-3 md:col-span-4 md:justify-end">
-                    <MomentoButton href={COMPANY_INSTAGRAM} label={t("instagram")} variant="ghost" external>
-                        <InstagramIcon />
-                    </MomentoButton>
-                    <MomentoButton href={COMPANY_TIKTOK} label={t("tiktok")} variant="ghost" external>
-                        <TikTokIcon />
-                    </MomentoButton>
-                    <MomentoButton href={COMPANY_FACEBOOK} label={t("facebook")} variant="ghost" external>
-                        <FacebookIcon />
-                    </MomentoButton>
+                    {SOCIAL_LINKS.map(({ key, href }) => {
+                        const Icon = SOCIAL_ICONS[key];
+                        return (
+                            <MomentoButton key={key} href={href} label={t(key)} variant="ghost" external>
+                                <Icon />
+                            </MomentoButton>
+                        );
+                    })}
                 </FadeIn>
             </div>
 

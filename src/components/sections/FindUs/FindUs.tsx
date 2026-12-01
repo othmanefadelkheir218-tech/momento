@@ -8,10 +8,9 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import PartnerPicture from "./PartnerPicture";
 import PartnerTeaserForm from "./PartnerTeaserForm";
 
-// "Become a franchisee": a call to businesses to become a Momento partner. On the left: the heading,
+// "Become a partner": a call to businesses to become a Momento partner. On the left: the heading,
 // the pitch and the start of the partner form (any click opens the partner page). On the right:
 // Marcelo at work. (Phones: the picture first.) On a warm background that fades in and out.
-// Previous versions: ./v1/FindUsV2.tsx (pots display), ./v1/FindUs.tsx (countries + shops list)
 
 type Fade = "both" | "top" | "bottom" | "none";
 

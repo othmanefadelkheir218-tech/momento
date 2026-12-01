@@ -29,7 +29,7 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 | ☐ | Public phone number | Contact page | `Sections.contact.details.phoneValue` |
 | ☐ | Email for allergen questions | Allergens page (bottom) | `Sections.allergens.contact.text` |
 | ☐ | **The footer shows a placeholder email and phone** (`contact@momento.com`, `+216 55 55 55 55`, a Tunisian number) | Footer, every page | `COMPANY_EMAIL` and `COMPANY_PHONE` in `src/Data/socialmedia.ts` |
-| ☐ | TikTok page link (the TikTok buttons stay hidden until it exists) | Footer, The Momento World, Contact | `COMPANY_TIKTOK` in `src/Data/socialmedia.ts` |
+| ☐ | TikTok page link (the TikTok buttons stay hidden until it exists)<br><span style="color:#2E7D32">**New (1 December 2026): Instagram, TikTok and Facebook now always show together, everywhere (footer, side menu, home page, The Momento World, Contact), from one list in `src/Data/socialmedia.ts`. TikTok is now shown everywhere with the address `https://www.tiktok.com/@momento_desserts` (same name as Instagram). Check that this is really the Momento TikTok page; if not, change `COMPANY_TIKTOK`.**</span> | Footer, side menu, home page, The Momento World, Contact | `COMPANY_TIKTOK` in `src/Data/socialmedia.ts` |
 
 ## 3. Products (ask: production / supplier spec sheets)
 
@@ -77,16 +77,9 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 | ☐ | Can a client order seasonal creations? | Questions | `Sections.questions.groups.business.items[2].a[0]` |
 | ☐ | Where to find Momento: list of partners / points of sale in Belgium | Questions | `Sections.questions.groups.momento.items[3].a[0]` |
 
-## 5. Franchise (ask: management)
+## 5. Franchise: removed
 
-| ☐ | What is missing | Where it shows | Where to edit |
-| --- | --- | --- | --- |
-| ☐ | Product range and recipes: what is provided? | Become a Partner, "What we offer" | `Sections.partner.franchiseOffer.items[1]` |
-| ☐ | Training | "What we offer" + Questions | `Sections.partner.franchiseOffer.items[2]` and `Sections.questions.groups.franchise.items[2].a[0]` |
-| ☐ | Ongoing support | "What we offer" | `Sections.partner.franchiseOffer.items[5]` |
-| ☐ | Other criteria for franchisees (or delete the line) | "Who we are looking for" | `Sections.partner.profile.items[3]` |
-| ☐ | Do I need experience in pastry? | Questions + Become a Partner | `Sections.questions.groups.franchise.items[0].a[0]` |
-| ☐ | How long does it take to open? | Questions + Become a Partner | `Sections.questions.groups.franchise.items[1].a[0]` |
+<span style="color:#2E7D32">**✔ Decision (1 December 2026): Momento only offers "Become a partner" (businesses that sell or serve Momento). Everything about franchise was removed from the site: the franchise part of Become a Partner, the "Open a Momento" button, the franchise questions, the "Franchise" subject of the contact form, and the franchise lines of the Privacy Policy (now "partner enquiries"). Nothing to ask management any more. The old franchise code is kept, not used, in `v1/` folders (see `src/app/[locale]/become-a-partner/v1/`).**</span>
 
 ## 6. Marcelo & Milo (ask: brand / content team)
 

@@ -30,3 +30,6 @@ export function FacebookIcon({ className = "" }: Props) {
         </svg>
     );
 }
+
+/** the icon of each network (keys of SOCIAL_LINKS in src/Data/socialmedia.ts) */
+export const SOCIAL_ICONS = { instagram: InstagramIcon, tiktok: TikTokIcon, facebook: FacebookIcon };

@@ -8,12 +8,12 @@ export const APP_MODE = process.env.NEXT_PUBLIC_APP_MODE === "dev" ? "dev" : "pr
 export const COMING_SOON = APP_MODE === "prod";
 
 // ── Rebuild mode (only applies when the full site is on, i.e. not "coming soon") ──
-// While we rebuild the site, the old pages and the old footer are hidden (not deleted).
+// The old pages were removed; only the rebuilt pages exist.
 // The new home (built in /homev2) is shown as the official home at "/{locale}".
 // Only the routes listed in REBUILD_PAGES stay reachable ("" = the home); everything else
 // redirects to the home. Add a page here once its new version is ready (e.g. "menu").
 // "creations/*" = every page under /creations (one per product).
-// Set REBUILD to false to bring every old page, the old home and the old footer back.
+// Set REBUILD to false to stop redirecting routes that are not listed here.
 export const REBUILD = true;
 export const REBUILD_HOME = "";
 export const REBUILD_PAGES: string[] = [

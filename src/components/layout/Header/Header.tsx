@@ -12,14 +12,12 @@ import useScrollToTop from "@/hooks/useScrollToTop";
 import useWidth from "@/hooks/Width";
 import { NAV_TEXT } from "@/components/ui/navText";
 import { ROUTES } from "@/Data/routes";
-import { useTransitionRouter } from "@/hooks/useTransitionRouter";
 import CostumButton from "../../CostumButton";
 import Magnetic from "../../Magnetic";
 import TransitionLink from "../../TransitionLink";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import Nav from "./Nav";
 
-// The previous header (bigger sizes) is kept in ./v1/Header.tsx.
 
 // Background: plain cream at the very top of the page, see-through cream + blur once scrolled.
 const BG_AT_TOP = "bg-cream backdrop-blur-none shadow-none";
@@ -39,7 +37,6 @@ export default function Header() {
     const t = useTranslations("Navigation");
     const locale = useLocale();
     const pathname = usePathname();
-    const router = useTransitionRouter();
     const width = useWidth();
     const isScrolled = useScroll(); // true while scrolling down
 
@@ -112,8 +109,6 @@ export default function Header() {
         { href: ROUTES.partner, label: t("partner") },
     ];
 
-    const goToContact = () => router.push(ROUTES.contact);
-
     return (
         <>
             <header
@@ -159,22 +154,16 @@ export default function Header() {
 
                     {/* "Contact" button → contact page */}
                     <div className="hidden md:block md:ml-[clamp(14px,1.4vw,26px)]">
-                        <CostumButton
-                            role="link"
-                            tabIndex={0}
-                            onClick={goToContact}
-                            onKeyDown={(e) => {
-                                if (e.key === "Enter" || e.key === " ") {
-                                    e.preventDefault();
-                                    goToContact();
-                                }
-                            }}
-                            backgroundColor="#751B32"
-                            hoverTextColor="#F7EFE2"
-                            className={`rounded-2xl! border-[1.5px]! border-burgundy bg-cream/60 text-burgundy px-[clamp(14px,1.05vw,20px)] py-[clamp(8px,0.55vw,11px)] ${FOCUS_RING}`}
-                        >
-                            <span className={`block ${NAV_TEXT} leading-none whitespace-nowrap`}>{t("contact")}</span>
-                        </CostumButton>
+                        {/* a real link: "Open link in new tab" works */}
+                        <TransitionLink href={ROUTES.contact} className={`inline-block rounded-2xl ${FOCUS_RING}`}>
+                            <CostumButton
+                                backgroundColor="#751B32"
+                                hoverTextColor="#F7EFE2"
+                                className="rounded-2xl! border-[1.5px]! border-burgundy bg-cream/60 text-burgundy px-[clamp(14px,1.05vw,20px)] py-[clamp(8px,0.55vw,11px)]"
+                            >
+                                <span className={`block ${NAV_TEXT} leading-none whitespace-nowrap`}>{t("contact")}</span>
+                            </CostumButton>
+                        </TransitionLink>
                     </div>
 
                     {/* Languages (desktop): after a thin hairline, so they read apart from the links */}
