@@ -1161,9 +1161,7 @@
       "details": {
         "eyebrow": "Contact details",
         "email": "Email",
-        "emailValue": "",
-        "phone": "Phone",
-        "phoneValue": ""
+        "phone": "Phone"
       },
       "social": {
         "title": "Follow us",

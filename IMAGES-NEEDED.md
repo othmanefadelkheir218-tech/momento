@@ -2,7 +2,7 @@
 
 The pictures the new pages still need, each with a ready-to-paste AI prompt written for the exact section it fills. Until a picture exists, the page shows an existing picture in its place (or no picture), so nothing is broken in the meantime.
 
-**Status (2 December 2026):** every section marked ✔ has its picture. Still missing: only the Cookies photo (23), which must be a real photo. The prompts stay here in case you want to redo a picture. The full-size originals are in `public/new_image/`. `season-winter.png` is not used: the seasons section was removed from the site.
+**Status (2 December 2026):** every section marked ✔ has its picture. Still missing: only the Cookies photo (23), which must be a real photo. The prompts stay here in case you want to redo a picture. The full-size originals (`public/new_image/`) were deleted from the project on 2 December 2026 to save space; they are still in the Git history (commit `0520e25`).
 
 **When a picture is ready:**
 

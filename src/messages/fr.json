@@ -809,13 +809,13 @@
         "eyebrow": "Le Monde Momento",
         "title": "Bienvenue au <accent>Monde</accent> Momento",
         "text": "Une petite cuisine chaleureuse où chaque dessert commence par une histoire.",
-        "imageAlt": "Marcelo et Milo au travail dans leur cuisine chaleureuse, des pots Momento alignés sur le comptoir"
+        "imageAlt": "Marcelo et Milo vous accueillent dans leur cuisine chaleureuse, des pots Momento alignés sur le comptoir"
       },
       "kitchen": {
         "eyebrow": "La cuisine",
         "title": "Entrez dans la <accent>cuisine</accent>",
         "text": "Tout chez Momento commence dans une cuisine artisanale confortable. C'est là que Marcelo et Milo imaginent, goûtent, testent et parfois font un désordre délicieux. C'est chaud, lumineux et ça sent toujours quelque chose de doux.",
-        "imageAlt": "Milo levant un pot vide avec un sourire narquois tandis que Marcelo regarde, les bras croisés"
+        "imageAlt": "Marcelo parsemant un pot Momento de pistaches tandis que Milo lèche une cuillère et renverse un sac de farine"
       },
       "series": {
         "eyebrow": "L'histoire jusqu'ici",
@@ -852,7 +852,7 @@
         ],
         "values": "Savoir-faire, qualité, passion et authenticité.",
         "quote": "Juste ce qu'il faut. Jamais une goutte de plus.",
-        "imageAlt": "Marcelo versant de la crème dans un pot Momento"
+        "imageAlt": "Marcelo déposant une framboise sur un pot Momento à l'aide d'une pince"
       },
       "milo": {
         "eyebrow": "Le jeune chef créatif",
@@ -866,7 +866,7 @@
         ],
         "values": "Innovation, créativité, découverte et indulgence.",
         "quote": "Une cuillère ? Pourquoi pas trois !",
-        "imageAlt": "Milo goûtant un dessert avec sa cuillère"
+        "imageAlt": "Milo versant un coulis de mangue dans un pot Momento"
       },
       "duo": {
         "eyebrow": "Le duo",
@@ -893,19 +893,19 @@
         "eyebrow": "Notre Histoire",
         "title": "Notre <accent>Histoire</accent>",
         "text": "Chaque moment a sa douceur.",
-        "imageAlt": "Le nom Momento écrit à la craie sur un tableau dans une cuisine ensoleillée"
+        "imageAlt": "Marcelo et Milo savourant un dessert ensemble, face au coucher de soleil sur les toits"
       },
       "began": {
         "eyebrow": "Comment tout a commencé",
         "title": "Une idée en <accent>cuisine</accent>",
         "text": "Momento a commencé avec deux chefs et une question : comment pouvons-nous rendre les desserts plus faciles à savourer, sans perdre le soin de la pâtisserie maison ? Marcelo connaissait les traditions. Milo avait les idées. Ensemble, ils ont trouvé la réponse : des pots individuels, généreux et faciles à emporter partout.",
-        "imageAlt": "Milo levant un pot vide, plein d'idées, tandis que Marcelo observe"
+        "imageAlt": "Milo levant un pot vide, plein d'idées, tandis que Marcelo sert un tiramisu traditionnel"
       },
       "idea": {
         "eyebrow": "L'idée Momento",
         "title": "Des desserts faits pour votre <accent>moment</accent>",
         "text": "Un dessert est plus que quelque chose de sucré. C'est une pause, une gourmandise, un moment à partager. Momento, c'est rendre ces moments faciles à savourer, où que vous soyez.",
-        "imageAlt": "Milo savourant une cuillerée de dessert"
+        "imageAlt": "Deux amis savourant des desserts Momento sur un canapé, au coin du feu"
       },
       "values": {
         "eyebrow": "Nos Valeurs",
@@ -1161,9 +1161,7 @@
       "details": {
         "eyebrow": "Coordonnées",
         "email": "E-mail",
-        "emailValue": "",
-        "phone": "Téléphone",
-        "phoneValue": ""
+        "phone": "Téléphone"
       },
       "social": {
         "title": "Suivez-nous",
@@ -1171,12 +1169,12 @@
         "tiktok": "TikTok",
         "facebook": "Facebook"
       },
-      "imageAlt": "Marcelo mettant la touche finale à un pot Momento"
+      "imageAlt": "Marcelo lisant une lettre avec le sourire tandis que Milo regarde par-dessus son épaule"
     },
     "legal": {
       "eyebrow": "Légal",
       "updated": "Dernière mise à jour : {date}",
-      "date": "30 novembre 2026",
+      "date": "2 décembre 2026",
       "privacy": {
         "title": "Politique de <accent>Confidentialité</accent>",
         "articles": [
@@ -1231,7 +1229,7 @@
           {
             "title": "Comment exercer vos droits",
             "body": [
-              "Pour exercer l'un de ces droits, écrivez à privacy@momento-artisanal.com en précisant votre demande. Nous pouvons vous demander de confirmer votre identité.",
+              "Pour exercer l'un de ces droits, <contact>contactez-nous ici</contact> en précisant votre demande. Nous pouvons vous demander de confirmer votre identité.",
               "Nous répondons dans un délai d'un mois. Pour une demande complexe, ce délai peut être prolongé de deux mois au maximum ; nous vous en informerons."
             ]
           },
@@ -1417,7 +1415,7 @@
       "home": "Retour à l'Accueil",
       "creations": "Voir Nos Créations",
       "line": "Chaque moment a sa douceur, même celui-ci.",
-      "imageAlt": "Marcelo et Milo l'air confus en cuisine"
+      "imageAlt": "Marcelo fouillant un placard avec une lampe de poche tandis que Milo cache un pot vide derrière son dos"
     }
   },
   "SiteFooter": {

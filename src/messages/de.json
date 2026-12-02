@@ -809,13 +809,13 @@
         "eyebrow": "Die Momento-Welt",
         "title": "Willkommen in der Momento-<accent>Welt</accent>",
         "text": "Eine warme kleine Küche, in der jedes Dessert mit einer Geschichte beginnt.",
-        "imageAlt": "Marcelo und Milo bei der Arbeit in ihrer warmen Küche, Momento-Becher auf der Arbeitsfläche aufgereiht"
+        "imageAlt": "Marcelo und Milo heißen Sie in ihrer warmen Küche willkommen, Momento-Becher auf der Arbeitsfläche aufgereiht"
       },
       "kitchen": {
         "eyebrow": "Die Küche",
         "title": "Treten Sie ein in die <accent>Küche</accent>",
         "text": "Bei Momento beginnt alles in einer gemütlichen Handwerksküche. Hier erfinden, probieren und testen Marcelo und Milo, und manchmal richten sie ein köstliches Durcheinander an. Sie ist warm, hell und duftet immer nach etwas Süßem.",
-        "imageAlt": "Milo hält grinsend einen leeren Becher hoch, während Marcelo mit verschränkten Armen zusieht"
+        "imageAlt": "Marcelo streut Pistazien über einen Momento-Becher, während Milo einen Löffel ableckt und einen Mehlsack umstößt"
       },
       "series": {
         "eyebrow": "Die Geschichte bisher",
@@ -852,7 +852,7 @@
         ],
         "values": "Handwerk, Qualität, Leidenschaft und Echtheit.",
         "quote": "Gerade genug. Nie ein Tropfen mehr.",
-        "imageAlt": "Marcelo spritzt Creme in einen Momento-Becher"
+        "imageAlt": "Marcelo legt mit einer Pinzette eine Himbeere auf einen Momento-Becher"
       },
       "milo": {
         "eyebrow": "Der junge kreative Koch",
@@ -866,7 +866,7 @@
         ],
         "values": "Innovation, Kreativität, Entdeckung und Genuss.",
         "quote": "Ein Löffel? Warum nicht drei!",
-        "imageAlt": "Milo probiert mit seinem Löffel ein Dessert"
+        "imageAlt": "Milo gießt Mangocoulis in einen Momento-Becher"
       },
       "duo": {
         "eyebrow": "Das Duo",
@@ -893,19 +893,19 @@
         "eyebrow": "Unsere Geschichte",
         "title": "Unsere <accent>Geschichte</accent>",
         "text": "Jeder Moment hat seine Süße.",
-        "imageAlt": "Der Name Momento, mit Kreide auf eine Tafel in einer sonnigen Küche geschrieben"
+        "imageAlt": "Marcelo und Milo genießen gemeinsam ein Dessert und blicken auf den Sonnenuntergang über den Dächern"
       },
       "began": {
         "eyebrow": "Wie alles begann",
         "title": "Eine Idee in der <accent>Küche</accent>",
         "text": "Momento begann mit zwei Köchen und einer Frage: Wie lassen sich Desserts einfacher genießen, ohne die Sorgfalt der hausgemachten Konditorei zu verlieren? Marcelo kannte die Traditionen. Milo hatte die Ideen. Gemeinsam fanden sie die Antwort: Einzelbecher, großzügig und leicht überallhin mitzunehmen.",
-        "imageAlt": "Milo hält voller Ideen einen leeren Becher hoch, während Marcelo zusieht"
+        "imageAlt": "Milo hält voller Ideen einen leeren Becher hoch, während Marcelo ein traditionelles Tiramisu serviert"
       },
       "idea": {
         "eyebrow": "Die Momento-Idee",
         "title": "Desserts für Ihren <accent>Moment</accent>",
         "text": "Ein Dessert ist mehr als etwas Süßes. Es ist eine Pause, ein Genuss, ein Moment zum Teilen. Momento macht es leicht, solche Momente zu genießen, wo immer Sie sind.",
-        "imageAlt": "Milo genießt einen Löffel Dessert"
+        "imageAlt": "Zwei Freunde genießen Momento-Desserts auf einem Sofa am Kamin"
       },
       "values": {
         "eyebrow": "Unsere Werte",
@@ -1161,9 +1161,7 @@
       "details": {
         "eyebrow": "Kontaktdaten",
         "email": "E-Mail",
-        "emailValue": "",
-        "phone": "Telefon",
-        "phoneValue": ""
+        "phone": "Telefon"
       },
       "social": {
         "title": "Folgen Sie uns",
@@ -1171,12 +1169,12 @@
         "tiktok": "TikTok",
         "facebook": "Facebook"
       },
-      "imageAlt": "Marcelo gibt einem Momento-Becher den letzten Schliff"
+      "imageAlt": "Marcelo liest lächelnd einen Brief, während Milo ihm über die Schulter schaut"
     },
     "legal": {
       "eyebrow": "Rechtliches",
       "updated": "Zuletzt aktualisiert: {date}",
-      "date": "30. November 2026",
+      "date": "2. Dezember 2026",
       "privacy": {
         "title": "Datenschutz<accent>erklärung</accent>",
         "articles": [
@@ -1231,7 +1229,7 @@
           {
             "title": "So üben Sie Ihre Rechte aus",
             "body": [
-              "Um eines dieser Rechte auszuüben, schreiben Sie an privacy@momento-artisanal.com und teilen Sie uns Ihr Anliegen mit. Wir können Sie bitten, Ihre Identität zu bestätigen.",
+              "Um eines dieser Rechte auszuüben, <contact>kontaktieren Sie uns hier</contact> und teilen Sie uns Ihr Anliegen mit. Wir können Sie bitten, Ihre Identität zu bestätigen.",
               "Wir antworten innerhalb eines Monats. Bei komplexen Anfragen kann diese Frist um bis zu zwei Monate verlängert werden; darüber informieren wir Sie."
             ]
           },
@@ -1417,7 +1415,7 @@
       "home": "Zur Startseite",
       "creations": "Unsere Kreationen ansehen",
       "line": "Jeder Moment hat seine Süße, sogar dieser.",
-      "imageAlt": "Marcelo und Milo schauen ratlos in ihrer Küche"
+      "imageAlt": "Marcelo durchsucht einen Schrank mit einer Taschenlampe, während Milo einen leeren Becher hinter seinem Rücken versteckt"
     }
   },
   "SiteFooter": {

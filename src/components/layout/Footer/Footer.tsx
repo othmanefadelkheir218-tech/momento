@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ROUTES } from "@/Data/routes";
-import { COMPANY_EMAIL, COMPANY_PHONE, SOCIAL_LINKS } from "@/Data/socialmedia";
+import { CONTACT_DETAILS, SOCIAL_LINKS } from "@/Data/socialmedia";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import FooterBounce from "./FooterBounce";
 import FooterLink from "./FooterLink";
@@ -58,11 +58,13 @@ export default function Footer() {
                         </p>
                     </div>
 
+                    {/* phone and email: src/Data/socialmedia.ts */}
                     <div>
                         <p className={LABEL}>{t("contact")}</p>
                         <div className={LIST}>
-                            <FooterLink href={`tel:${COMPANY_PHONE.replace(/\s/g, "")}`} label={COMPANY_PHONE} />
-                            <FooterLink href={`mailto:${COMPANY_EMAIL}`} label={COMPANY_EMAIL} className="decoration-white/40" />
+                            {CONTACT_DETAILS.map((d) => (
+                                <FooterLink key={d.key} href={d.href} label={d.value} className={d.key === "email" ? "decoration-white/40" : ""} />
+                            ))}
                         </div>
                     </div>
 

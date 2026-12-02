@@ -809,13 +809,13 @@
         "eyebrow": "De wereld van Momento",
         "title": "Welkom in de <accent>wereld</accent> van Momento",
         "text": "Een warme kleine keuken waar elk dessert met een verhaal begint.",
-        "imageAlt": "Marcelo en Milo aan het werk in hun warme keuken, met Momento-potjes op een rij op het werkblad"
+        "imageAlt": "Marcelo en Milo verwelkomen u in hun warme keuken, met Momento-potjes op een rij op het werkblad"
       },
       "kitchen": {
         "eyebrow": "De keuken",
         "title": "Stap binnen in de <accent>keuken</accent>",
         "text": "Alles bij Momento begint in een gezellige ambachtelijke keuken. Hier verzinnen, proeven en testen Marcelo en Milo, en soms maken ze er een heerlijke rommel van. Ze is warm, licht en ruikt altijd naar iets zoets.",
-        "imageAlt": "Milo houdt grijnzend een leeg potje omhoog terwijl Marcelo met gekruiste armen toekijkt"
+        "imageAlt": "Marcelo strooit pistachenoten over een Momento-potje terwijl Milo een lepel aflikt en een zak bloem omstoot"
       },
       "series": {
         "eyebrow": "Het verhaal tot nu toe",
@@ -852,7 +852,7 @@
         ],
         "values": "Vakmanschap, kwaliteit, passie en echtheid.",
         "quote": "Net genoeg. Nooit een druppel meer.",
-        "imageAlt": "Marcelo spuit crème in een Momento-potje"
+        "imageAlt": "Marcelo legt met een pincet een framboos op een Momento-potje"
       },
       "milo": {
         "eyebrow": "De jonge creatieve chef",
@@ -866,7 +866,7 @@
         ],
         "values": "Vernieuwing, creativiteit, ontdekking en genot.",
         "quote": "Eén lepel? Waarom geen drie!",
-        "imageAlt": "Milo proeft een dessert met zijn lepel"
+        "imageAlt": "Milo giet mangocoulis in een Momento-potje"
       },
       "duo": {
         "eyebrow": "Het duo",
@@ -893,19 +893,19 @@
         "eyebrow": "Ons verhaal",
         "title": "Ons <accent>verhaal</accent>",
         "text": "Elk moment heeft zijn zoetheid.",
-        "imageAlt": "De naam Momento, met krijt op een bord in een zonnige keuken geschreven"
+        "imageAlt": "Marcelo en Milo genieten samen van een dessert, met uitzicht op de zonsondergang boven de daken"
       },
       "began": {
         "eyebrow": "Hoe het begon",
         "title": "Een idee in de <accent>keuken</accent>",
         "text": "Momento begon met twee chefs en één vraag: hoe maken we desserts makkelijker om van te genieten, zonder de zorg van huisgemaakte patisserie te verliezen? Marcelo kende de tradities. Milo had de ideeën. Samen vonden ze het antwoord: individuele potjes, royaal en makkelijk overal mee naartoe te nemen.",
-        "imageAlt": "Milo houdt vol ideeën een leeg potje omhoog terwijl Marcelo toekijkt"
+        "imageAlt": "Milo houdt vol ideeën een leeg potje omhoog terwijl Marcelo een traditionele tiramisu serveert"
       },
       "idea": {
         "eyebrow": "Het idee van Momento",
         "title": "Desserts voor uw <accent>moment</accent>",
         "text": "Een dessert is meer dan iets zoets. Het is een pauze, een traktatie, een moment om te delen. Momento maakt het makkelijk om van die momenten te genieten, waar u ook bent.",
-        "imageAlt": "Milo geniet van een lepel dessert"
+        "imageAlt": "Twee vrienden genieten van Momento-desserts op een bank bij de open haard"
       },
       "values": {
         "eyebrow": "Onze waarden",
@@ -1161,9 +1161,7 @@
       "details": {
         "eyebrow": "Contactgegevens",
         "email": "E-mail",
-        "emailValue": "",
-        "phone": "Telefoon",
-        "phoneValue": ""
+        "phone": "Telefoon"
       },
       "social": {
         "title": "Volg ons",
@@ -1171,12 +1169,12 @@
         "tiktok": "TikTok",
         "facebook": "Facebook"
       },
-      "imageAlt": "Marcelo legt de laatste hand aan een Momento-potje"
+      "imageAlt": "Marcelo leest glimlachend een brief terwijl Milo over zijn schouder meekijkt"
     },
     "legal": {
       "eyebrow": "Juridisch",
       "updated": "Laatst bijgewerkt: {date}",
-      "date": "30 november 2026",
+      "date": "2 december 2026",
       "privacy": {
         "title": "Privacy<accent>beleid</accent>",
         "articles": [
@@ -1231,7 +1229,7 @@
           {
             "title": "Hoe u uw rechten uitoefent",
             "body": [
-              "Om een van deze rechten uit te oefenen, stuurt u een e-mail naar privacy@momento-artisanal.com met uw verzoek. We kunnen u vragen uw identiteit te bevestigen.",
+              "Om een van deze rechten uit te oefenen, kunt u <contact>hier contact met ons opnemen</contact> en uw verzoek toelichten. We kunnen u vragen uw identiteit te bevestigen.",
               "We antwoorden binnen een maand. Bij een complex verzoek kan deze termijn met maximaal twee maanden worden verlengd; we brengen u daarvan op de hoogte."
             ]
           },
@@ -1417,7 +1415,7 @@
       "home": "Terug naar de startpagina",
       "creations": "Bekijk onze creaties",
       "line": "Elk moment heeft zijn zoetheid, zelfs dit.",
-      "imageAlt": "Marcelo en Milo kijken verbaasd in hun keuken"
+      "imageAlt": "Marcelo doorzoekt een kast met een zaklamp terwijl Milo een leeg potje achter zijn rug verstopt"
     }
   },
   "SiteFooter": {
