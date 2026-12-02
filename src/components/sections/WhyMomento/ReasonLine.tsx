@@ -1,8 +1,9 @@
 // One reason of "Pourquoi Momento", set like a line of a magazine's contents page:
 //   thin number · the title, very large · the short text on the right (under the title on phones).
 // A hairline above each line. The data-* parts are animated by useLinesReveal.ts.
-// `dimmed`: another reason is being pointed at (desktop), so this one steps back softly.
-// Its picture is not in the line: it is the card that follows the mouse (FollowPicture.tsx).
+// `dimmed`: another reason is being pointed at (desktop) or read (phones), so this one steps back softly.
+// `reading`: the reason being read on phones (its number turns burgundy).
+// Its picture is not in the line: see FollowPicture.tsx (desktop) and LivingPicture.tsx (phones).
 //
 // Two layers on purpose: the outer element (data-copy) is moved by the entrance animation, the inner
 // <span> does the hover fade (a CSS transition). On the same element, the CSS transition would slow
@@ -13,11 +14,12 @@ type Props = {
     title: string;
     text: string;
     dimmed: boolean;
+    reading: boolean;
     onPoint: () => void;
 };
 
-export default function ReasonLine({ number, title, text, dimmed, onPoint }: Props) {
-    const fade = `transition-[color,opacity] duration-500 ${dimmed ? "opacity-35" : ""}`;
+export default function ReasonLine({ number, title, text, dimmed, reading, onPoint }: Props) {
+    const fade = `transition-[color,opacity] duration-500 ${dimmed ? "opacity-45 md:opacity-35" : ""}`;
 
     return (
         <div data-line onMouseEnter={onPoint} className="group relative py-10 md:grid md:grid-cols-12 md:items-baseline md:gap-x-8 md:py-14">
@@ -27,7 +29,7 @@ export default function ReasonLine({ number, title, text, dimmed, onPoint }: Pro
                 data-copy
                 className="block font-display font-medium leading-none text-[clamp(22px,1.8vw,32px)] md:col-span-1"
             >
-                <span className={`text-caramel/80 group-hover:text-burgundy ${fade}`}>{number}</span>
+                <span className={`${reading ? "text-burgundy" : "text-caramel/80"} md:group-hover:text-burgundy ${fade}`}>{number}</span>
             </span>
 
             <h3

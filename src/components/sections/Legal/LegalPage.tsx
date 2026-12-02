@@ -24,7 +24,7 @@ export default function LegalPage({ page, children }: { page: "privacy" | "cooki
                 </FadeIn>
                 <ol className="mt-14 border-t border-burgundy/15">
                     {articles.map((article, i) => (
-                        <LegalArticle key={article.title} index={i} article={article} />
+                        <LegalArticle key={article.title} index={i} article={article} path={`Sections.legal.${page}.articles.${i}`} />
                     ))}
                 </ol>
                 {children}

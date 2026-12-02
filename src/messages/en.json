@@ -809,13 +809,13 @@
         "eyebrow": "The Momento World",
         "title": "Welcome to The Momento <accent>World</accent>",
         "text": "A warm little kitchen where every dessert begins with a story.",
-        "imageAlt": "Marcelo and Milo at work in their warm kitchen, Momento pots lined up on the counter"
+        "imageAlt": "Marcelo and Milo welcoming you into their warm kitchen, Momento pots lined up on the counter"
       },
       "kitchen": {
         "eyebrow": "The kitchen",
         "title": "Step into the <accent>kitchen</accent>",
         "text": "Everything at Momento starts in a cosy artisan kitchen. This is where Marcelo and Milo imagine, taste, test and sometimes make a delicious mess. It is warm, bright and always smells of something sweet.",
-        "imageAlt": "Milo holding up an empty pot with a grin while Marcelo watches, arms crossed"
+        "imageAlt": "Marcelo sprinkling pistachios over a Momento pot while Milo licks a spoon and knocks over a bag of flour"
       },
       "series": {
         "eyebrow": "The story so far",
@@ -852,7 +852,7 @@
         ],
         "values": "Craft, quality, passion and authenticity.",
         "quote": "Just enough. Never a drop more.",
-        "imageAlt": "Marcelo piping cream into a Momento pot"
+        "imageAlt": "Marcelo placing a raspberry on a Momento pot with tweezers"
       },
       "milo": {
         "eyebrow": "The young creative chef",
@@ -866,7 +866,7 @@
         ],
         "values": "Innovation, creativity, discovery and indulgence.",
         "quote": "One spoon? Why not three!",
-        "imageAlt": "Milo tasting a dessert with his spoon"
+        "imageAlt": "Milo pouring mango coulis into a Momento pot"
       },
       "duo": {
         "eyebrow": "The duo",
@@ -893,19 +893,19 @@
         "eyebrow": "Our story",
         "title": "Our <accent>Story</accent>",
         "text": "Every moment has its sweetness.",
-        "imageAlt": "The Momento name chalked on a board in a sunny kitchen"
+        "imageAlt": "Marcelo and Milo enjoying a dessert together, looking out at the sunset over the rooftops"
       },
       "began": {
         "eyebrow": "How it began",
         "title": "An idea in the <accent>kitchen</accent>",
         "text": "Momento started with two chefs and one question: how can we make desserts easier to enjoy, without losing the care of homemade pastry? Marcelo knew the traditions. Milo had the ideas. Together they found the answer: individual pots, generous and easy to take anywhere.",
-        "imageAlt": "Milo holding up an empty pot, full of ideas, while Marcelo looks on"
+        "imageAlt": "Milo holding up an empty pot, full of ideas, while Marcelo serves a traditional tiramisu"
       },
       "idea": {
         "eyebrow": "The Momento idea",
         "title": "Desserts made for your <accent>moment</accent>",
         "text": "A dessert is more than something sweet. It is a pause, a treat, a moment to share. Momento is about making those moments easy to enjoy, wherever you are.",
-        "imageAlt": "Milo enjoying a spoonful of dessert"
+        "imageAlt": "Two friends enjoying Momento desserts on a sofa by the fire"
       },
       "values": {
         "eyebrow": "Our values",
@@ -1171,12 +1171,12 @@
         "tiktok": "TikTok",
         "facebook": "Facebook"
       },
-      "imageAlt": "Marcelo adding the finishing touch to a Momento pot"
+      "imageAlt": "Marcelo reading a letter with a smile while Milo looks over his shoulder"
     },
     "legal": {
       "eyebrow": "Legal",
       "updated": "Last updated: {date}",
-      "date": "30 November 2026",
+      "date": "2 December 2026",
       "privacy": {
         "title": "Privacy <accent>Policy</accent>",
         "articles": [
@@ -1231,7 +1231,7 @@
           {
             "title": "How to exercise your rights",
             "body": [
-              "To exercise any of these rights, email privacy@momento-artisanal.com and tell us what you would like us to do. We may ask you to confirm your identity.",
+              "To exercise any of these rights, <contact>contact us here</contact> and tell us what you would like us to do. We may ask you to confirm your identity.",
               "We reply within one month. If a request is complex, this period can be extended by up to two months, and we will let you know."
             ]
           },
@@ -1417,7 +1417,7 @@
       "home": "Back to Home",
       "creations": "See Our Creations",
       "line": "Every moment has its sweetness, even this one.",
-      "imageAlt": "Marcelo and Milo looking puzzled in their kitchen"
+      "imageAlt": "Marcelo searching a cupboard with a torch while Milo hides an empty pot behind his back"
     }
   },
   "SiteFooter": {

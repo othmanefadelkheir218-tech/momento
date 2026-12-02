@@ -16,7 +16,7 @@ Everything on the site that still says **\[To be confirmed\]**, **\[TBC\]** or s
 | --- | --- | --- | --- |
 | ☐ | Legal entity name, address, company (registration) number, contact | Privacy Policy §1, Terms §2 | `Sections.legal.privacy.articles[0].body[0]` and `Sections.legal.terms.articles[1].body[0]` |
 | ☐ | How long we keep personal data (retention periods) | Privacy §6 | `Sections.legal.privacy.articles[5].body[0]` |
-| ☐ | **Create the mailbox** `privacy@momento-artisanal.com` (proposed address, already written on the site), or replace it with another one. Someone must read it: requests need an answer within one month | Privacy §8 | `Sections.legal.privacy.articles[7].body[0]` |
+| ☐ | Privacy requests: no `privacy@…` mailbox exists, so the English page now links to the Contact page instead. **Still to change in fr, nl and de**: replace the email with `<contact>…</contact>` around the link words, and update the date. Someone must read the contact messages: requests need an answer within one month | Privacy §7 | `Sections.legal.privacy.articles[6].body[0]` and `Sections.legal.date` |
 | ☐ | Have the new legal wording read by a lawyer or the accountant: privacy requests, complaints, cookies, orders (B2B), Belgian law and courts | Privacy §8–9, Cookies, Terms §6 and §9 | `Sections.legal` |
 
 If a legal text changes later, also change the "Last updated" date: `Sections.legal.date`.

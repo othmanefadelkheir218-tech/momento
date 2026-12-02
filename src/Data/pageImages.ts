@@ -1,23 +1,23 @@
 // Every picture used by the pages (except the home and the products), in one place.
 // When a new picture is ready (see IMAGES-NEEDED.md at the project root): save it in public/ under
-// the name given there, then put that path here. Until then, an existing picture stands in.
+// the name given there, then put that path here. "before": the earlier picture, to switch back.
 
 export const PAGE_IMAGES = {
     // The Momento World (/world)
-    worldHero: "/Cozy_Bakery_Kitchen_with_Dessert_Cups.png", // wanted: /pages/world/hero.jpg
-    worldKitchen: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png", // wanted: /pages/world/kitchen.jpg
+    worldHero: "/pages/world-hero.jpg", // before: /Cozy_Bakery_Kitchen_with_Dessert_Cups.png
+    worldKitchen: "/pages/world-kitchen.jpg", // before: /Milo_and_Marcelo_Whipped_Kitchen_Adventure.png
 
     // Meet Marcelo & Milo (/marcelo-and-milo)
     charactersHero: "/Back-to-Back-chf.png",
-    marcelo: "/ChefCoocking.png", // wanted: /pages/characters/marcelo.jpg
-    milo: "/sections/why-momento/one-moment-milo.jpg", // wanted: /pages/characters/milo.jpg
+    marcelo: "/pages/marcelo.jpg", // before: /ChefCoocking.png
+    milo: "/pages/milo.jpg", // before: /sections/why-momento/one-moment-milo.jpg
     duo: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png",
     beginning: "/new_heroImage.jpeg",
 
     // Our Story (/our-story)
-    storyHero: "/new_heroImage.jpeg", // wanted: /pages/story/hero.jpg
-    storyBegan: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png", // wanted: /pages/story/idea.jpg
-    storyIdea: "/sections/why-momento/one-moment-milo.jpg", // wanted: /pages/story/moment.jpg
+    storyHero: "/pages/story-hero.jpg", // before: /new_heroImage.jpeg
+    storyBegan: "/pages/story-idea.jpg", // before: /Milo_and_Marcelo_Whipped_Kitchen_Adventure.png
+    storyIdea: "/pages/story-moment.jpg", // before: /sections/why-momento/one-moment-milo.jpg
 
     // Become a Partner (/become-a-partner)
     partnerHero: "/handshake.png",
@@ -28,12 +28,12 @@ export const PAGE_IMAGES = {
     whyPot: "/sections/why-momento/layers-pots.jpg",
 
     // Contact (/contact)
-    contact: "/sections/why-momento/homemade-marcelo.jpg", // wanted: /pages/contact/letter.jpg
+    contact: "/pages/contact-letter.jpg", // before: /sections/why-momento/homemade-marcelo.jpg
 
     // 404
-    notFound: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png", // wanted: /pages/404/confused.jpg
+    notFound: "/pages/404-confused.jpg", // before: /Milo_and_Marcelo_Whipped_Kitchen_Adventure.png
 
     // Small round portraits next to the "Marcelo & Milo say" quote on each product page
-    portraitMarcelo: "/sections/why-momento/homemade-marcelo.jpg", // wanted: /pages/characters/marcelo-portrait.jpg
-    portraitMilo: "/sections/why-momento/one-moment-milo.jpg", // wanted: /pages/characters/milo-portrait.jpg
+    portraitMarcelo: "/pages/marcelo-portrait.jpg", // before: /sections/why-momento/homemade-marcelo.jpg
+    portraitMilo: "/pages/milo-portrait.jpg", // before: /sections/why-momento/one-moment-milo.jpg
 };

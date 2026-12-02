@@ -12,8 +12,8 @@ import { usePathname } from "@/i18n/navigation";
 // rings a little more). The footer's content rides the same spring, a beat behind.
 //
 // It draws in the empty space the footer's top margin leaves (same heights: h-24 sm:h-32 lg:h-44),
-// so the wobble never covers the section above. Fill = cream-dark (the footer surface), rim = a thin
-// burgundy line, which is what makes the movement readable on such a soft colour.
+// so the wobble never covers the section above. Fill = burgundy (the footer surface), rim = a thin
+// cream-dark line.
 // With prefers-reduced-motion the edge is simply flat.
 
 // Filled shape + the same top edge as an open line (for the rim). Same commands in the same order,
@@ -61,15 +61,16 @@ export default function FooterBounce() {
         gsap.registerPlugin(ScrollTrigger, MorphSVGPlugin);
 
         // Already past the trigger (refresh at the bottom, back button…): no arrival to play.
-        setShape(band.getBoundingClientRect().top >= window.innerHeight * 0.7);
+        setShape(band.getBoundingClientRect().top + band.offsetHeight / 2 >= window.innerHeight);
 
         let snap: gsap.core.Timeline | null = null;
 
         const ctx = gsap.context(() => {
             ScrollTrigger.create({
                 trigger: band,
-                // late on purpose: the visitor sees the slack bowl first, then sees it let go
-                start: "top 70%",
+                // as soon as half of the band is on screen: the visitor just glimpses the bowl, then it lets
+                // go, with no extra scrolling (keep the same test as setShape above)
+                start: "center bottom",
                 // measured after the page's own pinned sections, which move everything below them
                 refreshPriority: -1,
                 onRefresh: (self) => {
@@ -106,7 +107,7 @@ export default function FooterBounce() {
         <div
             ref={bandRef}
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-full h-24 sm:h-32 lg:h-44 text-cream-dark"
+            className="pointer-events-none absolute inset-x-0 bottom-full h-24 sm:h-32 lg:h-44 text-burgundy"
         >
             {/* "none" stretches the shape to any screen width; the stroke stays 1.5px thanks to non-scaling-stroke */}
             <svg viewBox="0 0 2278 683" preserveAspectRatio="none" className="block h-full w-full overflow-visible">
@@ -117,7 +118,7 @@ export default function FooterBounce() {
                     fill="none"
                     strokeWidth={1.5}
                     vectorEffect="non-scaling-stroke"
-                    className="stroke-burgundy"
+                    className="stroke-cream-dark"
                 />
             </svg>
         </div>

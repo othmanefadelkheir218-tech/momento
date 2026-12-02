@@ -21,7 +21,7 @@ export default async function StoryPage({ params }: Params) {
         <PageShell>
             <PageHero ns="Sections.story.hero" image={PAGE_IMAGES.storyHero} aspect="aspect-[16/10]" focus="60% 50%" />
             <TextSplit ns="Sections.story.began" image={PAGE_IMAGES.storyBegan} aspect="aspect-[16/9]" />
-            <TextSplit ns="Sections.story.idea" image={PAGE_IMAGES.storyIdea} aspect="aspect-[4/5] md:aspect-[5/4]" reverse tone="warm" fade="both" />
+            <TextSplit ns="Sections.story.idea" image={PAGE_IMAGES.storyIdea} aspect="aspect-[16/10]" focus="45% 50%" reverse tone="warm" fade="both" />
             <NumberedGrid ns="Sections.story.values" />
             <ClosingPanel ns="Sections.story.promise">
                 <MomentoButton href={ROUTES.creations} variant="light">

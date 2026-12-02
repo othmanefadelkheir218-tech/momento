@@ -6,7 +6,7 @@ import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import FooterBounce from "./FooterBounce";
 import FooterLink from "./FooterLink";
 
-// The site footer: four quiet columns of text on cream-dark, and a top edge that bounces into
+// The site footer: four quiet columns of white text on burgundy (same look as the side menu), and a top edge that bounces into
 // place when the visitor reaches the bottom (FooterBounce). Everything above it moves; the footer
 // stays simple: who we are, how to reach us, where to go, where to follow us.
 
@@ -29,8 +29,8 @@ const LEGAL = [
     { href: ROUTES.allergens, key: "allergens" },
 ] as const;
 
-/** the small caramel heading over each column */
-const LABEL = "font-body text-xs font-semibold uppercase tracking-[0.2em] text-caramel";
+/** the small heading over each column (same style as the side menu's "Navigation") */
+const LABEL = "trispace-font text-[11px] uppercase tracking-[0.3em] text-white/60";
 const LIST = "mt-4 flex flex-col items-start gap-1.5 text-sm";
 
 export default function Footer() {
@@ -39,7 +39,7 @@ export default function Footer() {
 
     return (
         // The top margin = the bounce band's height (FooterBounce): the edge draws and wobbles in this gap.
-        <footer className="relative mt-24 bg-cream-dark font-body text-ink sm:mt-32 lg:mt-44">
+        <footer className="relative mt-24 bg-burgundy font-body text-white sm:mt-32 lg:mt-44">
             <FooterBounce />
 
             {/* data-footer-lift: FooterBounce moves this content with the edge's spring */}
@@ -47,14 +47,14 @@ export default function Footer() {
                 <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
                     {/* Who we are: the logo is this column's heading */}
                     <div>
-                        <Image src="/logo/momento-logo-burgundy.png" alt="Momento" width={140} height={34} className="h-auto w-32" />
+                        <Image src="/logo/momento-logo-burgundy.png" alt="Momento" width={140} height={34} className="h-auto w-32 brightness-0 invert" />
                         <p className={`mt-3 ${LABEL}`}>{t("tagline")}</p>
-                        <p className="mt-6 max-w-[16rem] text-xs leading-relaxed text-ink/60">
+                        <p className="mt-6 max-w-[16rem] text-xs leading-relaxed text-white/60">
                             {t("rights", { year: new Date().getFullYear() })}
                         </p>
-                        <p className="mt-2 flex flex-wrap items-baseline gap-x-1 text-xs text-ink/60">
+                        <p className="mt-2 flex flex-wrap items-baseline gap-x-1 text-xs text-white/60">
                             {t("createdBy")}
-                            <FooterLink href="https://zakariya-devloper-profile.vercel.app/" label="Zakariya Zouazou" external className="text-ink/80" />
+                            <FooterLink href="https://zakariya-devloper-profile.vercel.app/" label="Zakariya Zouazou" external className="text-white/90" />
                         </p>
                     </div>
 
@@ -62,7 +62,7 @@ export default function Footer() {
                         <p className={LABEL}>{t("contact")}</p>
                         <div className={LIST}>
                             <FooterLink href={`tel:${COMPANY_PHONE.replace(/\s/g, "")}`} label={COMPANY_PHONE} />
-                            <FooterLink href={`mailto:${COMPANY_EMAIL}`} label={COMPANY_EMAIL} className="border-b border-ink/30 pb-0.5 hover:border-burgundy" />
+                            <FooterLink href={`mailto:${COMPANY_EMAIL}`} label={COMPANY_EMAIL} className="decoration-white/40" />
                         </div>
                     </div>
 
@@ -91,14 +91,13 @@ export default function Footer() {
 
                 {/* Bottom line, under a hairline: legal pages on the left, languages on the right.
                     ("Back to top" is the floating button, ui/ScrollToTopFloating.tsx.) */}
-                <div className="mt-12 flex flex-col gap-6 border-t border-ink/10 pt-6 md:flex-row md:items-center md:justify-between">
-                    <nav aria-label={t("legal")} className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-ink/70">
+                <div className="mt-12 flex flex-col gap-6 border-t border-white/20 pt-6 md:flex-row md:items-center md:justify-between">
+                    <nav aria-label={t("legal")} className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-white/75">
                         {LEGAL.map((item) => (
                             <FooterLink key={item.href} href={item.href} label={nav(item.key)} />
                         ))}
                     </nav>
-                    <LanguageSwitcher />
-
+                    <LanguageSwitcher light />
                 </div>
             </div>
         </footer>

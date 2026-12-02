@@ -15,7 +15,7 @@ export default function WorldPage() {
     return (
         <PageShell>
             <PageHero ns="Sections.world.hero" image={PAGE_IMAGES.worldHero} aspect="aspect-[16/10]" focus="45% 50%" />
-            <TextSplit ns="Sections.world.kitchen" image={PAGE_IMAGES.worldKitchen} aspect="aspect-[16/9]" reverse />
+            <TextSplit ns="Sections.world.kitchen" image={PAGE_IMAGES.worldKitchen} aspect="aspect-[11/12] md:aspect-square" focus="50% 45%" reverse />
             <StoryEpisodes />
             <FollowStory />
         </PageShell>

@@ -6,6 +6,8 @@ import { ReactNode } from "react";
 //   tone "warm"  → cream-dark (#EDE1CF). `fade` says where it melts into the cream:
 //                  "both" (alone), "top" (first of a warm group), "bottom" (last), "none" (middle).
 //                  Consecutive warm sections then form ONE warm area, with no cream stripes between.
+// A page can tighten the vertical space of all its sections with the CSS variables --section-y and
+// --section-y-warm (warm sections, on the side that fades); the home page does it on phones.
 // `className` is for page-specific placement (e.g. pulling a section up under the one before).
 
 type Fade = "both" | "top" | "bottom" | "none";
@@ -31,8 +33,8 @@ function warmBackground(fade: Fade) {
 
 export default function Section({ children, id, tone = "cream", fade = "both", className = "", ...rest }: Props) {
     const warm = tone === "warm";
-    const padTop = warm && (fade === "both" || fade === "top") ? "pt-[clamp(80px,7vw,120px)]" : "pt-[clamp(40px,4.5vw,72px)]";
-    const padBottom = warm && (fade === "both" || fade === "bottom") ? "pb-[clamp(80px,7vw,120px)]" : "pb-[clamp(40px,4.5vw,72px)]";
+    const padTop = warm && (fade === "both" || fade === "top") ? "pt-[var(--section-y-warm,clamp(80px,7vw,120px))]" : "pt-[var(--section-y,clamp(40px,4.5vw,72px))]";
+    const padBottom = warm && (fade === "both" || fade === "bottom") ? "pb-[var(--section-y-warm,clamp(80px,7vw,120px))]" : "pb-[var(--section-y,clamp(40px,4.5vw,72px))]";
     return (
         <section
             id={id}

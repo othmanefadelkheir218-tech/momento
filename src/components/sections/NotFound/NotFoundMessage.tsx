@@ -6,7 +6,7 @@ import SoftImage from "@/components/ui/SoftImage";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 import { ROUTES } from "@/Data/routes";
 
-// The 404 page: a very big, very light "404", the message, Marcelo and Milo puzzled in their
+// The 404 page: a very big, very light "404", the message, Marcelo searching and Milo hiding a pot in their
 // kitchen, two ways back, and a small closing line.
 
 export default function NotFoundMessage() {
@@ -29,7 +29,7 @@ export default function NotFoundMessage() {
                     <p className="mt-12 font-display text-[20px] text-chocolate/80">{t("line")}</p>
                 </FadeIn>
                 <FadeIn delay={0.15} className="-mx-5 md:col-span-6 md:mx-0 md:-mr-12">
-                    <SoftImage src={PAGE_IMAGES.notFound} alt={t("imageAlt")} sizes="(max-width: 767px) 100vw, 720px" className="aspect-[4/3]" focus="60% 50%" feather={10} />
+                    <SoftImage src={PAGE_IMAGES.notFound} alt={t("imageAlt")} sizes="(max-width: 767px) 100vw, 720px" className="aspect-[16/10]" focus="80% 50%" feather={10} />
                 </FadeIn>
             </div>
         </section>

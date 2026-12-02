@@ -28,13 +28,15 @@ export default function ProductHeader({ creation }: { creation: Creation }) {
                 </TransitionLink>
 
                 <div className="mt-8 grid items-center gap-8 md:grid-cols-12 md:gap-10">
-                    <FadeIn className="md:col-span-6">
+                    {/* phones: the picture goes past the screen edges (they are empty), so the pot itself is big */}
+                    <FadeIn className="max-md:-mx-12 md:col-span-6">
                         <CreationImage
                             creation={creation}
                             alt={t("card.imageAlt", { name: p("name") })}
-                            sizes="(max-width: 767px) 90vw, 620px"
-                            className="mx-auto aspect-square w-full max-w-[620px]"
+                            sizes="(max-width: 767px) 115vw, 620px"
+                            className="mx-auto aspect-[4/3] w-full max-w-[620px] md:aspect-square"
                             priority
+                            bigOnPhone
                         />
                     </FadeIn>
 

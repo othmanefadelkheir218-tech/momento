@@ -4,7 +4,7 @@ import SoftImage from "@/components/ui/SoftImage";
 import { SOCIAL_LINKS } from "@/Data/socialmedia";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
-// Beside the contact form: a picture of Marcelo at work, the email and phone, and the social
+// Beside the contact form: a picture of Marcelo and Milo reading a letter, the email and phone, and the social
 // links. Social links that don't exist yet ("#") are not shown, nor an email or phone left
 // empty in the messages (Sections.contact.details.emailValue / phoneValue).
 
@@ -17,7 +17,7 @@ export default function ContactAside() {
 
     return (
         <aside className="space-y-10">
-            <SoftImage src={PAGE_IMAGES.contact} alt={t("imageAlt")} sizes="(max-width: 767px) 90vw, 440px" className="aspect-[4/3] max-w-[440px]" focus="50% 25%" feather={10} />
+            <SoftImage src={PAGE_IMAGES.contact} alt={t("imageAlt")} sizes="(max-width: 767px) 90vw, 440px" className="aspect-[16/10] max-w-[440px]" focus="50% 50%" feather={10} />
 
             {details.length > 0 && (
                 <div>

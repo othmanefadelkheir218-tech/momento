@@ -1,6 +1,6 @@
 import TransitionLink from "@/components/TransitionLink";
 
-// A footer text link: quiet text that simply turns burgundy on hover / keyboard focus.
+// A footer text link: white text, underlined on hover / keyboard focus.
 // Site pages go through TransitionLink; tel:, mailto: and https: are plain links.
 
 type Props = {
@@ -12,8 +12,8 @@ type Props = {
 };
 
 const STYLE =
-    "inline-flex w-fit max-w-full text-left rounded-sm transition-colors duration-300 " +
-    "hover:text-burgundy focus-visible:text-burgundy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-caramel";
+    "inline-flex w-fit max-w-full text-left rounded-sm underline decoration-transparent decoration-1 underline-offset-4 transition-colors duration-300 " +
+    "hover:text-white hover:decoration-white/70 focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-caramel";
 
 export default function FooterLink({ href, label, external = false, className = "" }: Props) {
     const isPlainLink = external || /^[a-z]+:/i.test(href);

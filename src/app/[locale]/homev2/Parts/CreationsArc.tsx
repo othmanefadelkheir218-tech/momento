@@ -39,16 +39,17 @@ type Geometry = { cardW: number; radius: number; step: number; visible: number; 
 
 function measure(w: number, h: number): Geometry {
     const desktop = w >= 768;
-    // Phones: one big product in the centre (~0.76 of the screen with ACTIVE_SCALE), its two
+    // Phones: one big product in the centre (its picture is ~1.12 × the screen, its empty
+    // edges go past the sides; the pot itself is ~0.66), its two
     // neighbours peeking in at the screen edges to show it can be swiped.
     // Desktop: ~0.18 of the screen (was 0.15, max 260 — made a little bigger). Still fits the spacing below.
-    const cardW = desktop ? Math.min(Math.max(w * 0.18, 170), 310) : Math.min(w * 0.62, 340);
+    const cardW = desktop ? Math.min(Math.max(w * 0.18, 170), 310) : Math.min(w * 0.92, 500, h * 0.66);
     return {
         cardW,
         // radius of the circle the arc belongs to: bigger = flatter arc. The angle between two products
-        // shrinks with it, so they keep the same spacing (~0.14 × screen width on desktop, ~0.7 on phones).
+        // shrinks with it, so they keep the same spacing (~0.14 × screen width on desktop, ~0.67 on phones).
         radius: desktop ? w * 0.95 : w * 1.9,
-        step: desktop ? 8.6 : 19, // degrees between two products
+        step: desktop ? 8.6 : 20.5, // degrees between two products
         visible: desktop ? 3.2 : 1.3, // how many products are visible on each side
         anchorY: h * 0.17 + (cardW * IMG_RATIO * ACTIVE_SCALE) / 2, // centre of the top product
     };
@@ -381,7 +382,7 @@ export default function CreationsArc() {
                                 alt=""
                                 fill
                                 draggable={false}
-                                sizes="(max-width: 767px) 76vw, 380px"
+                                sizes="(max-width: 767px) 112vw, 380px"
                                 className="object-contain drop-shadow-[0_18px_20px_rgb(74_44_33/0.18)] pointer-events-none"
                             />
                         </TransitionLink>

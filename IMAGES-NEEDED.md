@@ -2,6 +2,8 @@
 
 The pictures the new pages still need, each with a ready-to-paste AI prompt written for the exact section it fills. Until a picture exists, the page shows an existing picture in its place (or no picture), so nothing is broken in the meantime.
 
+**Status (2 December 2026):** every section marked ✔ has its picture. Still missing: only the Cookies photo (23), which must be a real photo. The prompts stay here in case you want to redo a picture. The full-size originals are in `public/new_image/`. `season-winter.png` is not used: the seasons section was removed from the site.
+
 **When a picture is ready:**
 
 1. Save it in **one single folder:** `public/pages/`, under the file name given (all names are different, so nothing clashes).
@@ -42,12 +44,12 @@ Paste these two blocks into every prompt (they are already included in the promp
 
 ## The Momento World (`/world`)
 
-### 1. Hero: "Welcome to The Momento World"
+### ✔ 1. Hero: "Welcome to The Momento World"
 
 - **Section text:** *A warm little kitchen where every dessert begins with a story.*
 - **Save as:** `public/pages/world-hero.jpg` · **Shape:** 16:10 landscape
 - **Plug it in:** `worldHero` in `src/Data/pageImages.ts`
-- **Today:** the Christmas kitchen picture
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 A wide, welcoming establishing shot of a cosy artisan pastry kitchen seen from the doorway, as if the
@@ -62,12 +64,12 @@ family-film look, soft global illumination, warm golden light, copper pans, glas
 walls, palette of cream, caramel, burgundy and chocolate brown. Calm, light edges. No text, no watermark.
 ```
 
-### 2. "Step into the kitchen"
+### ✔ 2. "Step into the kitchen"
 
 - **Section text:** *This is where Marcelo and Milo imagine, taste, test and sometimes make a delicious mess. It is warm, bright and always smells of something sweet.*
 - **Save as:** `public/pages/world-kitchen.jpg` · **Shape:** 16:9 landscape
 - **Plug it in:** `worldKitchen` in `src/Data/pageImages.ts`
-- **Today:** Milo holding up an empty pot (also used on the Marcelo & Milo page)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 A joyful, slightly chaotic moment in a warm artisan pastry kitchen: Milo, licking a spoon with his
@@ -105,12 +107,12 @@ Start every prompt with the **Characters** and **Style** blocks above, then add:
 
 ## Meet Marcelo & Milo (`/marcelo-and-milo`)
 
-### 13. Marcelo's portrait: "The experienced pastry chef"
+### ✔ 13. Marcelo's portrait: "The experienced pastry chef"
 
 - **Section text:** *Marcelo is the heart of Momento… he imagines the recipes, chooses the flavour pairings and makes sure every creation is perfect.* Generous, warm, a perfectionist, loyal to tradition, a little dreamy and clumsy.
 - **Save as:** `public/pages/marcelo.jpg` · **Shape:** 4:5 portrait
 - **Plug it in:** `marcelo` in `src/Data/pageImages.ts`
-- **Today:** Marcelo piping chocolate (a crop of an existing picture)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 Portrait of Marcelo alone in his artisan pastry kitchen, from the waist up, centred: a middle-aged
@@ -123,12 +125,12 @@ glass jars behind. Stylised 3D animated family-film look, soft global illuminati
 caramel, burgundy and chocolate brown. Light, calm edges. No text, no watermark.
 ```
 
-### 14. Milo's portrait: "The young creative chef"
+### ✔ 14. Milo's portrait: "The young creative chef"
 
 - **Section text:** *Curious and full of energy, he is always looking for new ideas, and he is the one who dares to try something different.* Curious, bold, spontaneous, funny.
 - **Save as:** `public/pages/milo.jpg` · **Shape:** 4:5 portrait
 - **Plug it in:** `milo` in `src/Data/pageImages.ts`
-- **Today:** Milo tasting by a winter window (from the home page)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 Portrait of Milo alone in an artisan pastry kitchen, from the waist up, centred: a young pastry chef
@@ -141,12 +143,12 @@ animated family-film look, soft global illumination, palette of cream, caramel, 
 chocolate brown. Light, calm edges. No text, no watermark.
 ```
 
-### 15–16. Small round portraits for the product pages: "Marcelo & Milo say"
+### ✔ 15–16. Small round portraits for the product pages: "Marcelo & Milo say"
 
 - **Where:** next to the chef's quote on every product page (shown as a 56 px circle)
 - **Save as:** `public/pages/marcelo-portrait.jpg` and `public/pages/milo-portrait.jpg` · **Shape:** 1:1 square
 - **Plug it in:** `portraitMarcelo` and `portraitMilo` in `src/Data/pageImages.ts`
-- **Today:** crops of the "Why Momento" pictures (faces too small in the circle)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 Head-and-shoulders portrait of [Marcelo: a middle-aged pastry chef, big and round, warm kind face,
@@ -163,12 +165,12 @@ animated family-film look, soft studio light. No text, no watermark.
 
 ## Our Story (`/our-story`)
 
-### 17. Hero: "Our Story"
+### ✔ 17. Hero: "Our Story"
 
 - **Section text:** *Every moment has its sweetness.*
 - **Save as:** `public/pages/story-hero.jpg` · **Shape:** 16:10 landscape
 - **Plug it in:** `storyHero` in `src/Data/pageImages.ts`
-- **Today:** the chalkboard picture from the home hero (it works; replace only if you want a new one)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 A quiet, emotional moment at the end of a day in a cosy artisan pastry kitchen: Marcelo and Milo sit
@@ -181,12 +183,12 @@ illumination, golden-hour light, palette of cream, caramel, burgundy and chocola
 edges. No text, no watermark.
 ```
 
-### 18. "An idea in the kitchen"
+### ✔ 18. "An idea in the kitchen"
 
 - **Section text:** *How can we make desserts easier to enjoy, without losing the care of homemade pastry? Marcelo knew the traditions. Milo had the ideas. Together they found the answer: individual pots.*
 - **Save as:** `public/pages/story-idea.jpg` · **Shape:** 16:9 landscape
 - **Plug it in:** `storyBegan` in `src/Data/pageImages.ts`
-- **Today:** Milo holding up an empty pot, Marcelo arms crossed (also on the Marcelo & Milo page)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 The birth of an idea in a cosy artisan pastry kitchen. On the left, Marcelo stands proudly behind a
@@ -200,12 +202,12 @@ apron. Stylised 3D animated family-film look, warm golden light, copper pans, cr
 palette of cream, caramel, burgundy and chocolate brown. No text except "Momento" on the pot.
 ```
 
-### 19. "Desserts made for your moment"
+### ✔ 19. "Desserts made for your moment"
 
 - **Section text:** *A dessert is more than something sweet. It is a pause, a treat, a moment to share… wherever you are.*
 - **Save as:** `public/pages/story-moment.jpg` · **Shape:** 5:4 landscape (it is also shown as 4:5 portrait on phones, so keep the people in the centre)
 - **Plug it in:** `storyIdea` in `src/Data/pageImages.ts`
-- **Today:** Milo tasting by a winter window
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 Two friends (ordinary customers, same stylised animated style as the chefs) share a pause on a
@@ -220,12 +222,12 @@ burgundy and chocolate brown. Subjects centred, light calm edges. No other text,
 
 ## Contact (`/contact`)
 
-### 21. Beside the contact form
+### ✔ 21. Beside the contact form
 
 - **Section text:** *A question, a suggestion or a sweet idea? We'd love to hear from you.*
 - **Save as:** `public/pages/contact-letter.jpg` · **Shape:** 4:3 landscape
 - **Plug it in:** `contact` in `src/Data/pageImages.ts`
-- **Today:** a close-up of Marcelo's hands adding crumbs to a pot
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 Marcelo sits at the end of the wooden counter in his cosy pastry kitchen, reading a handwritten
@@ -242,12 +244,12 @@ edges. No readable writing on the letter, no text, no watermark.
 
 ## 404 page
 
-### 22. "Oops, this page has melted"
+### ✔ 22. "Oops, this page has melted"
 
 - **Section text:** *Marcelo is looking for it in the kitchen, and Milo thinks he may have eaten it.*
 - **Save as:** `public/pages/404-confused.jpg` · **Shape:** 4:3 landscape
 - **Plug it in:** `notFound` in `src/Data/pageImages.ts`
-- **Today:** Milo holding up an empty pot (used on several pages)
+- **✔ Done (2 December 2026):** the picture is on the site
 
 ```
 A funny scene in a cosy artisan pastry kitchen: Marcelo, on his knees, searches under the counter
