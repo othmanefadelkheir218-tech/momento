@@ -7,13 +7,13 @@ import SectionHeading from "@/components/ui/SectionHeading";
 
 // Practical details as a quiet table: the label on the left, the value on the right, hairlines
 // between rows (heading on the left on desktop).
-// Texts: <ns>.eyebrow / title / rows [{ label, value }].
+// Texts: <ns>.eyebrow / title / rows [{ label, value }]. A row with an empty value is not shown.
 
 type Fade = "both" | "top" | "bottom" | "none";
 
 export default function DetailRows({ ns, tone, fade }: { ns: string; tone?: "cream" | "warm"; fade?: Fade }) {
     const t = useTranslations(ns);
-    const rows = t.raw("rows") as { label: string; value: string }[];
+    const rows = (t.raw("rows") as { label: string; value: string }[]).filter((row) => row.value.trim());
 
     return (
         <Section aria-label={t("eyebrow")} tone={tone} fade={fade}>

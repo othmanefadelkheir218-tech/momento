@@ -1,25 +1,25 @@
 import { useTranslations } from "next-intl";
 import { HAIRLINE, LABEL } from "@/components/ui/Hairline";
-import { ALLERGENS, ALLERGEN_TABLE } from "@/Data/allergens";
+import { ALLERGENS, ALLERGEN_TABLE, hasAllergens } from "@/Data/allergens";
 import type { Creation } from "@/Data/creations";
 
 // The allergens of one creation, in two lines: "Contains …" and "May contain traces of …".
-// Data: src/Data/allergens.ts (still a draft: the draft sentence shows under the lines).
+// Data: src/Data/allergens.ts. Nothing is shown while a creation's allergens are not confirmed.
 
 export default function ProductAllergens({ creation }: { creation: Creation }) {
     const t = useTranslations("Sections.creations.inside");
     const table = useTranslations("Sections.allergens.table");
+    if (!hasAllergens(creation.key)) return null;
     const row = ALLERGEN_TABLE[creation.key];
 
-    const tbc = !row || ALLERGENS.every((a) => row[a] === "tbc");
     const names = (value: "yes" | "traces") => ALLERGENS.filter((a) => row[a] === value).map((a) => table(`columns.${a}`));
     // "other" allergens (fish, lupin, sulphites) count as "contains"
-    const contains = tbc ? [] : [...names("yes"), ...row.other.map((o) => table(`other.${o}`))];
-    const traces = tbc ? [] : names("traces");
+    const contains = [...names("yes"), ...row.other.map((o) => table(`other.${o}`))];
+    const traces = names("traces");
 
     const lines = [
-        { label: t("contains"), value: tbc ? t("tbc") : contains.join(", ") || t("none"), strong: true },
-        { label: t("traces"), value: tbc ? t("tbc") : traces.join(", ") || t("none"), strong: false },
+        { label: t("contains"), value: contains.join(", ") || t("none"), strong: true },
+        { label: t("traces"), value: traces.join(", ") || t("none"), strong: false },
     ];
 
     return (
@@ -35,7 +35,6 @@ export default function ProductAllergens({ creation }: { creation: Creation }) {
                     </div>
                 ))}
             </dl>
-            <p className="mt-4 font-body text-[13px] text-chocolate/70">{table("draft")}</p>
         </div>
     );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { CATEGORIES, TYPES } from "@/Data/creations";
+import { CATEGORIES } from "@/Data/creations";
 import FilterRow from "./FilterRow";
 import SearchField from "./SearchField";
 import SortAndView from "./SortAndView";
@@ -9,7 +9,7 @@ import { setFilters, type Filters } from "./useCatalogueFilters";
 
 // Above the creations, kept compact so the desserts show in the first screen:
 //   1. search, with sort + grid/list on the same line
-//   2. category and type filters (side by side on wide screens)
+//   2. category filter
 //   3. the number of results and "Clear all filters", over a hairline
 // All changes go through setFilters (the page address).
 
@@ -27,20 +27,12 @@ export default function CatalogueToolbar({ filters, count, isFiltered, onReset }
                 <SortAndView sort={filters.sort} view={filters.view} onSort={(sort) => setFilters({ sort })} onView={(view) => setFilters({ view })} />
             </div>
 
-            <div className="flex flex-col gap-3 xl:flex-row xl:gap-14">
-                <FilterRow
-                    label={t("category")}
-                    value={filters.category}
-                    onChange={(category) => setFilters({ category })}
-                    options={[{ value: "all", label: t("all") }, ...CATEGORIES.map((c) => ({ value: c, label: t(`categories.${c}`) }))]}
-                />
-                <FilterRow
-                    label={t("type")}
-                    value={filters.type}
-                    onChange={(type) => setFilters({ type })}
-                    options={[{ value: "all", label: t("all") }, ...TYPES.map((c) => ({ value: c, label: t(`types.${c}`) }))]}
-                />
-            </div>
+            <FilterRow
+                label={t("category")}
+                value={filters.category}
+                onChange={(category) => setFilters({ category })}
+                options={[{ value: "all", label: t("all") }, ...CATEGORIES.map((c) => ({ value: c, label: t(`categories.${c}`) }))]}
+            />
 
             <div className="flex items-center justify-between gap-4 border-b border-burgundy/15 pb-3">
                 <p aria-live="polite" className="font-body text-[14px] text-chocolate/75">

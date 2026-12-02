@@ -74,7 +74,7 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 | ☐ | Delivery: area, days, cost | "Order details" + Questions | `Sections.partner.order.rows[3].value` and `Sections.questions.groups.business.items[3].a[0]` |
 | ☐ | Payment terms | "Order details" | `Sections.partner.order.rows[4].value` |
 | ☐ | Can a client choose the flavours? | Questions | `Sections.questions.groups.business.items[1].a[0]` |
-| ☐ | Can a client order seasonal creations? | Questions | `Sections.questions.groups.business.items[2].a[0]` |
+| ☑ | Can a client order seasonal creations?<br><span style="color:#2E7D32">**✔ Answer: there are no seasonal creations, everything is available all year.**</span> | Questions | `Sections.questions.groups.business.items[2].a[0]` |
 | ☐ | Where to find Momento: list of partners / points of sale in Belgium | Questions | `Sections.questions.groups.momento.items[3].a[0]` |
 
 ## 5. Franchise: removed
@@ -89,7 +89,7 @@ If a legal text changes later, also change the "Last updated" date: `Sections.le
 | ☑ | Milo's signature line | Meet Marcelo & Milo | `Sections.characters.milo.quote`<br><span style="color:#2E7D32">**✔ « One spoon? Why not three! » (set in the 4 languages)**</span> |
 | ☑ | <span style="color:#2E7D32">**✔ New: the story title and description of the 13 creations (e.g. Classique, "Where It All Began"). Set in English and translated into French, Dutch and German. The title shows above the description on each product page.**</span> | Each product page | `Sections.creations.products.<product>.tagline` and `.description` |
 | ☐ | The product quotes were written by me (one per creation, Marcelo or Milo): read them and change any you don't like | Each product page | `Sections.creations.products.<product>.quote` (who speaks: `voice` in `src/Data/creations.ts`) |
-| ☐ | Links to the Reels / playlists of each mini-series (until then, "Watch the episodes" opens the Instagram page) | The Momento World | `reel` of each line in `src/Data/miniSeries.ts` |
+| ☐ | Links to the videos of the 4 episodes (until then, each shows a blurred picture and "Coming soon") | Home page, The Momento World | `video` of each line in `src/Data/episodes.ts` |
 
 ## 7. Not built (on purpose, for now)
 

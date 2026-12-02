@@ -580,12 +580,10 @@
       "eyebrow": "Partner worden",
       "title": "Word Momento-<accent>partner</accent>",
       "text": "Sluit u aan bij een merk met een verhaal: huisgemaakte desserts, een helder assortiment en een wereld die bij u tot leven komt.",
-      "listPlaceholder": "[Aan te vullen: lijst van winkels en openingsuren]",
       "cta": "Vind een winkel",
       "countriesLabel": "Kies een land",
       "belgium": "België",
       "shopName": "Momento-winkel",
-      "shopPlaceholder": "[Aan te vullen: adres, openingsuren, telefoon]",
       "pitch": "Café, restaurant, hotel of delicatessenzaak: schenk uw gasten een moment om van te genieten. Vertel ons over uw zaak.",
       "imageAlt": "Marcelo spuit chocoladecrème in een Momento-potje",
       "form": {
@@ -605,7 +603,7 @@
     "episodes": {
       "eyebrow": "Volg de afleveringen",
       "title": "Het verhaal gaat verder op Instagram, TikTok en <accent>Facebook</accent>.",
-      "text": "Elk groot moment van het jaar krijgt zijn eigen miniserie. Volg Marcelo en Milo, aflevering na aflevering.",
+      "text": "Volg Marcelo en Milo, aflevering na aflevering. Er zijn nieuwe verhalen op komst.",
       "episode": "Aflevering {number}",
       "ep1": "Een idee in de keuken",
       "ep2": "De geboorte van het concept",
@@ -613,7 +611,15 @@
       "ep4": "Welkom bij Momento",
       "instagram": "Instagram",
       "tiktok": "TikTok",
-      "facebook": "Facebook"
+      "facebook": "Facebook",
+      "soon": "Binnenkort",
+      "watch": "Bekijk de aflevering",
+      "about": {
+        "ep1": "Marcelo en Milo testen recepten, en een nieuw idee ontstaat.",
+        "ep2": "Milo stelt individuele potjes voor, en Marcelo raakt overtuigd.",
+        "ep3": "De eerste desserts krijgen vorm in de keuken.",
+        "ep4": "De eerste potjes staan op de toonbank en het merk wordt onthuld."
+      }
     },
     "creations": {
       "hero": {
@@ -626,7 +632,6 @@
         "search": "Zoeken",
         "searchPlaceholder": "Zoek een dessert…",
         "category": "Categorie",
-        "type": "Type",
         "sort": "Sorteren op",
         "view": "Weergave",
         "all": "Alle",
@@ -635,10 +640,6 @@
           "fruity": "Fruitig",
           "chocolatey": "Chocoladeachtig",
           "crunchy": "Knapperig"
-        },
-        "types": {
-          "everyday": "Vast assortiment",
-          "seasonal": "Seizoensspecials"
         },
         "sorts": {
           "az": "Naam (A tot Z)",
@@ -665,12 +666,6 @@
         "text": "Marcelo en Milo hadden één idee: een dessert dat u overal mee naartoe kunt nemen. Individueel, royaal en makkelijk te dragen: elk potje staat klaar wanneer uw moment daar is.",
         "imageAlt": "Drie Momento-potjes van dichtbij, met de laagjes zichtbaar door het doorzichtige potje"
       },
-      "seasonal": {
-        "eyebrow": "Seizoensgebonden",
-        "title": "Onze <accent>seizoensspecials</accent>",
-        "text": "Sommige smaken komen en gaan met de seizoenen. Volg Momento en ontdek elk nieuw hoofdstuk.",
-        "cta": "Bekijk de seizoensspecials"
-      },
       "product": {
         "back": "Terug naar onze creaties",
         "badges": {
@@ -683,12 +678,9 @@
         "formatValue": "Individueel potje",
         "formatWeight": "Individueel potje, {weight}",
         "availability": "Beschikbaarheid",
-        "availabilityValues": {
-          "everyday": "Vast assortiment",
-          "seasonal": "Seizoensgebonden"
-        },
+        "availabilityValue": "Het hele jaar verkrijgbaar",
         "storage": "Bewaren",
-        "storageValue": "Gekoeld bewaren. [Houdbaarheid nog te bevestigen]",
+        "storageValue": "Gekoeld bewaren.",
         "sayEyebrow": "Marcelo & Milo zeggen",
         "names": {
           "marcelo": "Marcelo",
@@ -709,7 +701,6 @@
         "contains": "Bevat",
         "traces": "Kan sporen bevatten van",
         "none": "Geen vermeld",
-        "tbc": "[Nog te bevestigen]",
         "nutritionTitle": "Voedingswaarden per 100 g",
         "seeTable": "Vergelijk al onze creaties"
       },
@@ -828,54 +819,8 @@
       },
       "series": {
         "eyebrow": "Het verhaal tot nu toe",
-        "title": "Zie het verhaal zich <accent>ontvouwen</accent>",
-        "text": "Elk seizoen brengt een nieuw hoofdstuk. Elke miniserie heeft een begin, een midden en een einde, en elk dessert heeft zijn plaats in het verhaal.",
-        "watch": "Bekijk de afleveringen",
-        "soon": "Binnenkort",
-        "items": {
-          "christmas": {
-            "season": "Kerstmis",
-            "title": "De geboorte van Momento",
-            "text": "Hoe Marcelo en Milo op het idee van Momento kwamen."
-          },
-          "valentine": {
-            "season": "Valentijnsdag",
-            "title": "Marcelo bereidt een verrassing voor",
-            "text": "Delen, en momenten voor twee."
-          },
-          "ramadan": {
-            "season": "Ramadan",
-            "title": "Zoetheid in de avond",
-            "text": "Desserts en samen doorgebrachte avonden."
-          },
-          "easter": {
-            "season": "Pasen",
-            "title": "De jacht op nieuwe smaken",
-            "text": "Een seizoenscreatie."
-          },
-          "summer": {
-            "season": "Lente / zomer",
-            "title": "Milo’s smakelijke avonturen",
-            "text": "Zomerse smaken en creaties."
-          },
-          "backToSchool": {
-            "season": "Nieuw schooljaar",
-            "title": "Terug naar de keuken",
-            "text": "Nieuwe creaties en een frisse start."
-          }
-        }
-      },
-      "seasons": {
-        "eyebrow": "Seizoenen in de keuken",
-        "title": "De keuken verandert met de <accent>seizoenen</accent>",
-        "text": "Kerstlichtjes, lentebloemen, zomerkleuren. De keuken blijft hetzelfde thuis, aangekleed voor het seizoen.",
-        "items": {
-          "winter": "Winter",
-          "spring": "Lente",
-          "summer": "Zomer",
-          "autumn": "Herfst"
-        },
-        "imageAlt": "De keuken van Momento, aangekleed voor dit seizoen: {season}"
+        "title": "De geboorte van <accent>Momento</accent>",
+        "text": "Hoe twee chefs, Marcelo en Milo, Momento creëerden."
       },
       "follow": {
         "eyebrow": "Volg het verhaal",
@@ -939,7 +884,7 @@
       "cta": {
         "eyebrow": "Op het scherm",
         "title": "Zie ze in <accent>actie</accent>.",
-        "text": "Elk seizoen een nieuwe miniserie uit de keuken van Momento.",
+        "text": "De eerste miniserie uit de keuken van Momento komt binnenkort.",
         "button": "Bezoek de wereld van Momento"
       }
     },
@@ -1008,10 +953,10 @@
         "title": "Desserts waar uw klanten van zullen <accent>houden</accent>",
         "text": "De creaties van Momento zijn handgemaakt, royaal en verpakt in individuele potjes: makkelijk te presenteren, makkelijk te serveren en makkelijk te verkopen. Erachter staat een merk met eigen personages en een verhaal dat mensen graag volgen.",
         "points": [
-          "Een ruim aanbod aan smaken dat met de seizoenen verandert",
+          "Een ruim aanbod aan smaken, het hele jaar verkrijgbaar",
           "Individuele potjes, klaar om te verkopen of te serveren",
           "Handgemaakte kwaliteit met een herkenbaar merk",
-          "Seizoenscreaties die uw aanbod fris houden"
+          "Een vertrouwd aanbod waar uw klanten graag voor terugkomen"
         ],
         "imageAlt": "Momento-potjes uitgestald op de toonbank van een partnercafé"
       },
@@ -1023,19 +968,18 @@
           "Restaurants en hotels",
           "Voedings- en delicatessenwinkels",
           "Bedrijfsklanten en kantoren",
-          "Evenementen- en cateringbedrijven",
-          "[Andere soorten zaken nog te bevestigen]"
+          "Evenementen- en cateringbedrijven"
         ]
       },
       "offer": {
         "eyebrow": "Wat u krijgt",
         "title": "Alles wat u nodig hebt om te <accent>starten</accent>",
         "items": [
-          "Toegang tot het volledige Momento-assortiment en de seizoenscreaties",
-          "Groothandelsprijzen [nog te bevestigen]",
-          "Regelmatige of eenmalige bestellingen [nog te bevestigen]",
-          "Merkbeelden en presentatiemateriaal [nog te bevestigen]",
-          "Een vaste contactpersoon voor uw bestellingen [nog te bevestigen]"
+          "Toegang tot het volledige Momento-assortiment, het hele jaar door",
+          "Groothandelsprijzen",
+          "Regelmatige of eenmalige bestellingen",
+          "Merkbeelden en presentatiemateriaal",
+          "Een vaste contactpersoon voor uw bestellingen"
         ]
       },
       "steps": {
@@ -1046,7 +990,7 @@
           "Wij nemen contact op om uw behoeften te leren kennen",
           "U ontvangt onze productlijst en groothandelsvoorwaarden",
           "Plaats uw eerste bestelling",
-          "Levering of afhaling [nog te bevestigen]"
+          "Levering of afhaling"
         ],
         "imageAlt": "Milo levert een krat Momento-potjes"
       },
@@ -1055,24 +999,8 @@
         "title": "De praktische <accent>kant</accent>",
         "rows": [
           {
-            "label": "Minimumbestelling",
-            "value": "[Nog te bevestigen]"
-          },
-          {
-            "label": "Bestelfrequentie",
-            "value": "[Nog te bevestigen]"
-          },
-          {
             "label": "Bewaren en hanteren",
-            "value": "Gekoeld bewaren. [Details nog te bevestigen]"
-          },
-          {
-            "label": "Levering",
-            "value": "[Nog te bevestigen]"
-          },
-          {
-            "label": "Betalingsvoorwaarden",
-            "value": "[Nog te bevestigen]"
+            "value": "Gekoeld bewaren."
           }
         ]
       },
@@ -1137,7 +1065,7 @@
             {
               "q": "Wie zijn Marcelo en Milo?",
               "a": [
-                "Marcelo is de ervaren patissier, Milo de jonge creatieve chef. Ze zijn de twee personages uit de wereld van Momento: u kunt hun avonturen seizoen na seizoen volgen op Instagram en TikTok."
+                "Marcelo is de ervaren patissier, Milo de jonge creatieve chef. Ze zijn de twee personages uit de wereld van Momento: u kunt hun avonturen aflevering na aflevering volgen op Instagram en TikTok."
               ]
             },
             {
@@ -1150,7 +1078,7 @@
             {
               "q": "Waar vind ik Momento?",
               "a": [
-                "De creaties van Momento zijn verkrijgbaar bij onze partners in België. [Lijst van verkooppunten nog te bevestigen]"
+                "De creaties van Momento zijn verkrijgbaar bij onze partners in België."
               ]
             }
           ]
@@ -1167,13 +1095,13 @@
             {
               "q": "Hoe bewaar ik mijn dessert?",
               "a": [
-                "Gekoeld bewaren. [Bewaring en houdbaarheid nog te bevestigen]"
+                "Gekoeld bewaren."
               ]
             },
             {
-              "q": "Maakt u seizoenscreaties?",
+              "q": "Zijn uw creaties het hele jaar verkrijgbaar?",
               "a": [
-                "Ja. Sommige smaken komen en gaan met de seizoenen, elk met een eigen hoofdstuk in het verhaal van Marcelo & Milo. Volg Momento om ze als eerste te ontdekken."
+                "Ja. Al onze creaties zijn het hele jaar door verkrijgbaar."
               ]
             }
           ]
@@ -1181,30 +1109,6 @@
         "business": {
           "title": "Voor zaken",
           "items": [
-            {
-              "q": "Is er een minimumbestelling?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
-            {
-              "q": "Kan ik zelf kiezen welke smaken ik bestel?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
-            {
-              "q": "Kan ik seizoenscreaties bestellen?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
-            {
-              "q": "Hoe worden de desserts geleverd?",
-              "a": [
-                "[Nog te bevestigen]"
-              ]
-            },
             {
               "q": "Neemt u bestellingen aan voor evenementen?",
               "a": [
@@ -1257,9 +1161,9 @@
       "details": {
         "eyebrow": "Contactgegevens",
         "email": "E-mail",
-        "emailValue": "[E-mailadres nog te bevestigen]",
+        "emailValue": "",
         "phone": "Telefoon",
-        "phoneValue": "[Telefoonnummer nog te bevestigen]"
+        "phoneValue": ""
       },
       "social": {
         "title": "Volg ons",
@@ -1276,12 +1180,6 @@
       "privacy": {
         "title": "Privacy<accent>beleid</accent>",
         "articles": [
-          {
-            "title": "Wie wij zijn",
-            "body": [
-              "Momento [naam van de rechtspersoon, adres en registratienummer nog te bevestigen]."
-            ]
-          },
           {
             "title": "Welke gegevens we verzamelen",
             "body": [
@@ -1321,7 +1219,7 @@
           {
             "title": "Hoe lang we ze bewaren",
             "body": [
-              "Niet langer dan nodig is voor de bovenstaande doeleinden. [Bewaartermijnen nog te bevestigen]"
+              "Niet langer dan nodig is voor de bovenstaande doeleinden."
             ]
           },
           {
@@ -1403,12 +1301,6 @@
             ]
           },
           {
-            "title": "Over Momento",
-            "body": [
-              "[Officiële naam, adres, ondernemingsnummer en contactgegevens nog te bevestigen]"
-            ]
-          },
-          {
             "title": "Gebruik van de website",
             "body": [
               "Uitsluitend voor persoonlijk en wettig gebruik."
@@ -1423,7 +1315,7 @@
           {
             "title": "Productinformatie",
             "body": [
-              "We doen ons best om productinformatie, beelden en beschikbaarheid correct te houden. Producten kunnen licht afwijken van de foto’s. De beschikbaarheid kan per seizoen verschillen."
+              "We doen ons best om productinformatie, beelden en beschikbaarheid correct te houden. Producten kunnen licht afwijken van de foto’s."
             ]
           },
           {
@@ -1473,7 +1365,6 @@
       "table": {
         "eyebrow": "Allergenen",
         "title": "Allergenen per <accent>creatie</accent>",
-        "draft": "[Alle waarden aan te vullen op basis van de officiële recepten. Niet publiceren vóór controle.]",
         "product": "Product",
         "columns": {
           "milk": "Melk",
@@ -1488,21 +1379,19 @@
         "values": {
           "yes": "Bevat",
           "traces": "Sporen",
-          "no": "—",
-          "tbc": "[n.t.b.]"
+          "no": "—"
         },
         "legend": "Bevat: de creatie bevat dit allergeen. Sporen: ze kan er sporen van bevatten. —: niet vermeld.",
         "other": {
           "fish": "Vis",
           "lupin": "Lupine",
-          "sulphites": "Sulfieten",
-          "tbc": "[n.t.b.]"
+          "sulphites": "Sulfieten"
         }
       },
       "nutrition": {
         "eyebrow": "Voeding",
         "title": "<accent>Voedingswaarden</accent>",
-        "note": "Waarden per 100 g. [Alle waarden aan te vullen op basis van laboratorium- of receptanalyse.]",
+        "note": "Waarden per 100 g.",
         "columns": {
           "product": "Product",
           "portion": "Portiegrootte",
@@ -1514,11 +1403,10 @@
           "protein": "Eiwitten",
           "salt": "Zout"
         },
-        "tbc": "[n.t.b.]",
         "grams": "{value} g"
       },
       "contact": {
-        "text": "Vragen over allergenen? Contacteer ons via [e-mailadres nog te bevestigen].",
+        "text": "Vragen over allergenen? Schrijf ons, we helpen u graag verder.",
         "button": "Contacteer ons"
       }
     },

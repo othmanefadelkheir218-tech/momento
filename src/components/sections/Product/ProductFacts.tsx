@@ -19,7 +19,7 @@ export default function ProductFacts({ creation }: { creation: Creation }) {
 
     const rows = [
         { label: t("format"), value: format },
-        { label: t("availability"), value: t(`availabilityValues.${creation.type}`) },
+        { label: t("availability"), value: t("availabilityValue") },
         // allergens: shown in full in the next section (ProductInside)
         { label: t("storage"), value: t("storageValue") },
     ];

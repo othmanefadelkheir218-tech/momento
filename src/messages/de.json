@@ -580,12 +580,10 @@
       "eyebrow": "Partner werden",
       "title": "Momento-<accent>Partner</accent> werden",
       "text": "Werden Sie Teil einer Marke, die eine Geschichte erzählt: hausgemachte Desserts, ein klares Sortiment und eine Welt, die bei Ihnen lebendig wird.",
-      "listPlaceholder": "[Zu ergänzen: Liste der Boutiquen und Öffnungszeiten]",
       "cta": "Boutique finden",
       "countriesLabel": "Land wählen",
       "belgium": "Belgien",
       "shopName": "Momento-Boutique",
-      "shopPlaceholder": "[Zu ergänzen: Adresse, Öffnungszeiten, Telefon]",
       "pitch": "Café, Restaurant, Hotel oder Feinkostladen: Schenken Sie Ihren Gästen einen Genussmoment. Erzählen Sie uns von Ihrem Betrieb.",
       "imageAlt": "Marcelo spritzt Schokoladencreme in einen Momento-Becher",
       "form": {
@@ -605,7 +603,7 @@
     "episodes": {
       "eyebrow": "Folgen Sie den Episoden",
       "title": "Die Geschichte geht weiter auf Instagram, TikTok und <accent>Facebook</accent>.",
-      "text": "Jeder große Moment des Jahres hat seine eigene Miniserie. Begleiten Sie Marcelo und Milo, Episode für Episode.",
+      "text": "Begleiten Sie Marcelo und Milo, Episode für Episode. Neue Geschichten sind unterwegs.",
       "episode": "Episode {number}",
       "ep1": "Eine Idee in der Küche",
       "ep2": "Die Geburt des Konzepts",
@@ -613,7 +611,15 @@
       "ep4": "Willkommen bei Momento",
       "instagram": "Instagram",
       "tiktok": "TikTok",
-      "facebook": "Facebook"
+      "facebook": "Facebook",
+      "soon": "Demnächst",
+      "watch": "Episode ansehen",
+      "about": {
+        "ep1": "Marcelo und Milo testen Rezepte, und eine neue Idee entsteht.",
+        "ep2": "Milo schlägt Einzelbecher vor, und Marcelo lässt sich überzeugen.",
+        "ep3": "Die ersten Desserts nehmen in der Küche Gestalt an.",
+        "ep4": "Die ersten Becher stehen auf der Theke, und die Marke wird enthüllt."
+      }
     },
     "creations": {
       "hero": {
@@ -626,7 +632,6 @@
         "search": "Suchen",
         "searchPlaceholder": "Dessert suchen…",
         "category": "Kategorie",
-        "type": "Art",
         "sort": "Sortieren nach",
         "view": "Ansicht",
         "all": "Alle",
@@ -635,10 +640,6 @@
           "fruity": "Fruchtig",
           "chocolatey": "Schokoladig",
           "crunchy": "Knusprig"
-        },
-        "types": {
-          "everyday": "Standardsortiment",
-          "seasonal": "Saisonspezialitäten"
         },
         "sorts": {
           "az": "Name (A bis Z)",
@@ -665,12 +666,6 @@
         "text": "Marcelo und Milo hatten eine Idee: ein Dessert, das man überallhin mitnehmen kann. Individuell, großzügig und leicht zu tragen, ist jeder Becher bereit, wann immer Ihr Moment gekommen ist.",
         "imageAlt": "Drei Momento-Becher aus der Nähe, ihre Schichten durch den klaren Becher sichtbar"
       },
-      "seasonal": {
-        "eyebrow": "Saisonal",
-        "title": "Saisonale <accent>Spezialitäten</accent>",
-        "text": "Manche Sorten kommen und gehen mit den Jahreszeiten. Folgen Sie Momento und entdecken Sie jedes neue Kapitel.",
-        "cta": "Saisonspezialitäten ansehen"
-      },
       "product": {
         "back": "Zurück zu unseren Kreationen",
         "badges": {
@@ -683,12 +678,9 @@
         "formatValue": "Einzelbecher",
         "formatWeight": "Einzelbecher, {weight}",
         "availability": "Verfügbarkeit",
-        "availabilityValues": {
-          "everyday": "Standardsortiment",
-          "seasonal": "Saisonal"
-        },
+        "availabilityValue": "Ganzjährig erhältlich",
         "storage": "Aufbewahrung",
-        "storageValue": "Gekühlt aufbewahren. [Haltbarkeit noch zu bestätigen]",
+        "storageValue": "Gekühlt aufbewahren.",
         "sayEyebrow": "Marcelo & Milo sagen",
         "names": {
           "marcelo": "Marcelo",
@@ -709,7 +701,6 @@
         "contains": "Enthält",
         "traces": "Kann Spuren enthalten von",
         "none": "Keine angegeben",
-        "tbc": "[Noch zu bestätigen]",
         "nutritionTitle": "Nährwerte pro 100 g",
         "seeTable": "Alle Kreationen vergleichen"
       },
@@ -828,54 +819,8 @@
       },
       "series": {
         "eyebrow": "Die Geschichte bisher",
-        "title": "Sehen Sie, wie sich die Geschichte <accent>entfaltet</accent>",
-        "text": "Jede Jahreszeit bringt ein neues Kapitel. Jede Miniserie hat einen Anfang, eine Mitte und ein Ende, und jedes Dessert hat seinen Platz in der Geschichte.",
-        "watch": "Episoden ansehen",
-        "soon": "Demnächst",
-        "items": {
-          "christmas": {
-            "season": "Weihnachten",
-            "title": "Die Geburt von Momento",
-            "text": "Wie Marcelo und Milo auf die Idee zu Momento kamen."
-          },
-          "valentine": {
-            "season": "Valentinstag",
-            "title": "Marcelo bereitet eine Überraschung vor",
-            "text": "Teilen und Momente zu zweit."
-          },
-          "ramadan": {
-            "season": "Ramadan",
-            "title": "Süße am Abend",
-            "text": "Desserts und gemeinsame Abende."
-          },
-          "easter": {
-            "season": "Ostern",
-            "title": "Die Jagd nach neuen Aromen",
-            "text": "Eine saisonale Kreation."
-          },
-          "summer": {
-            "season": "Frühling / Sommer",
-            "title": "Milos köstliche Abenteuer",
-            "text": "Sommerliche Aromen und Kreationen."
-          },
-          "backToSchool": {
-            "season": "Schulbeginn",
-            "title": "Zurück in die Küche",
-            "text": "Neue Kreationen und ein frischer Start."
-          }
-        }
-      },
-      "seasons": {
-        "eyebrow": "Jahreszeiten in der Küche",
-        "title": "Die Küche wandelt sich mit den <accent>Jahreszeiten</accent>",
-        "text": "Weihnachtslichter, Frühlingsblumen, Sommerfarben. Die Küche bleibt immer dasselbe Zuhause, passend zur Jahreszeit geschmückt.",
-        "items": {
-          "winter": "Winter",
-          "spring": "Frühling",
-          "summer": "Sommer",
-          "autumn": "Herbst"
-        },
-        "imageAlt": "Die Momento-Küche, geschmückt für diese Jahreszeit: {season}"
+        "title": "Die Geburt von <accent>Momento</accent>",
+        "text": "Wie zwei Köche, Marcelo und Milo, Momento erschaffen haben."
       },
       "follow": {
         "eyebrow": "Folgen Sie der Geschichte",
@@ -939,7 +884,7 @@
       "cta": {
         "eyebrow": "Auf dem Bildschirm",
         "title": "Erleben Sie die beiden in <accent>Aktion</accent>.",
-        "text": "Jede Jahreszeit eine neue Miniserie aus der Momento-Küche.",
+        "text": "Die erste Miniserie aus der Momento-Küche kommt demnächst.",
         "button": "Die Momento-Welt besuchen"
       }
     },
@@ -1008,10 +953,10 @@
         "title": "Desserts, die Ihre Gäste <accent>lieben</accent> werden",
         "text": "Momento-Kreationen sind handgemacht, großzügig und in Einzelbecher abgefüllt: leicht zu präsentieren, leicht zu servieren und leicht zu verkaufen. Dahinter steht eine Marke mit eigenen Figuren und einer Geschichte, der man gern folgt.",
         "points": [
-          "Eine große Sortenvielfalt, die mit den Jahreszeiten wechselt",
+          "Eine große Sortenvielfalt, ganzjährig erhältlich",
           "Einzelbecher, fertig zum Verkaufen oder Servieren",
           "Handgemachte Qualität mit einer wiedererkennbaren Marke",
-          "Saisonale Kreationen, die Ihr Angebot abwechslungsreich halten"
+          "Ein verlässliches Sortiment, zu dem Ihre Gäste gern zurückkehren"
         ],
         "imageAlt": "Momento-Becher auf der Theke eines Partnercafés"
       },
@@ -1023,19 +968,18 @@
           "Restaurants und Hotels",
           "Lebensmittel- und Feinkostgeschäfte",
           "Firmenkunden und Büros",
-          "Event- und Cateringunternehmen",
-          "[Weitere Betriebsarten noch zu bestätigen]"
+          "Event- und Cateringunternehmen"
         ]
       },
       "offer": {
         "eyebrow": "Was Sie erhalten",
         "title": "Alles, was Sie für den <accent>Start</accent> brauchen",
         "items": [
-          "Zugang zum gesamten Momento-Sortiment und zu den Saisonkreationen",
-          "Großhandelspreise [noch zu bestätigen]",
-          "Regelmäßige oder einmalige Bestellungen [noch zu bestätigen]",
-          "Markenmotive und Präsentationsmaterial [noch zu bestätigen]",
-          "Eine feste Ansprechperson für Ihre Bestellungen [noch zu bestätigen]"
+          "Zugang zum gesamten Momento-Sortiment, das ganze Jahr über",
+          "Großhandelspreise",
+          "Regelmäßige oder einmalige Bestellungen",
+          "Markenmotive und Präsentationsmaterial",
+          "Eine feste Ansprechperson für Ihre Bestellungen"
         ]
       },
       "steps": {
@@ -1046,7 +990,7 @@
           "Wir melden uns, um Ihren Bedarf zu verstehen",
           "Sie erhalten unsere Produktliste und Großhandelskonditionen",
           "Geben Sie Ihre erste Bestellung auf",
-          "Lieferung oder Abholung [noch zu bestätigen]"
+          "Lieferung oder Abholung"
         ],
         "imageAlt": "Milo liefert eine Kiste Momento-Becher"
       },
@@ -1055,24 +999,8 @@
         "title": "Die praktische <accent>Seite</accent>",
         "rows": [
           {
-            "label": "Mindestbestellmenge",
-            "value": "[Noch zu bestätigen]"
-          },
-          {
-            "label": "Bestellrhythmus",
-            "value": "[Noch zu bestätigen]"
-          },
-          {
             "label": "Lagerung und Handhabung",
-            "value": "Gekühlt aufbewahren. [Details noch zu bestätigen]"
-          },
-          {
-            "label": "Lieferung",
-            "value": "[Noch zu bestätigen]"
-          },
-          {
-            "label": "Zahlungsbedingungen",
-            "value": "[Noch zu bestätigen]"
+            "value": "Gekühlt aufbewahren."
           }
         ]
       },
@@ -1137,7 +1065,7 @@
             {
               "q": "Wer sind Marcelo und Milo?",
               "a": [
-                "Marcelo ist der erfahrene Konditor, Milo der junge kreative Koch. Sie sind die beiden Figuren der Momento-Welt: Verfolgen Sie ihre Abenteuer, Jahreszeit für Jahreszeit, auf Instagram und TikTok."
+                "Marcelo ist der erfahrene Konditor, Milo der junge kreative Koch. Sie sind die beiden Figuren der Momento-Welt: Verfolgen Sie ihre Abenteuer, Folge für Folge, auf Instagram und TikTok."
               ]
             },
             {
@@ -1150,7 +1078,7 @@
             {
               "q": "Wo finde ich Momento?",
               "a": [
-                "Momento-Kreationen sind bei unseren Partnern in Belgien erhältlich. [Liste der Verkaufsstellen noch zu bestätigen]"
+                "Momento-Kreationen sind bei unseren Partnern in Belgien erhältlich."
               ]
             }
           ]
@@ -1167,13 +1095,13 @@
             {
               "q": "Wie bewahre ich mein Dessert auf?",
               "a": [
-                "Gekühlt aufbewahren. [Lagerung und Haltbarkeit noch zu bestätigen]"
+                "Gekühlt aufbewahren."
               ]
             },
             {
-              "q": "Gibt es saisonale Kreationen?",
+              "q": "Sind Ihre Kreationen ganzjährig erhältlich?",
               "a": [
-                "Ja. Manche Sorten kommen und gehen mit den Jahreszeiten, jede mit ihrem eigenen Kapitel der Geschichte von Marcelo & Milo. Folgen Sie Momento, um sie als Erste zu entdecken."
+                "Ja. Alle unsere Kreationen sind das ganze Jahr über erhältlich."
               ]
             }
           ]
@@ -1181,30 +1109,6 @@
         "business": {
           "title": "Für Betriebe",
           "items": [
-            {
-              "q": "Gibt es eine Mindestbestellmenge?",
-              "a": [
-                "[Noch zu bestätigen]"
-              ]
-            },
-            {
-              "q": "Kann ich die bestellten Sorten selbst wählen?",
-              "a": [
-                "[Noch zu bestätigen]"
-              ]
-            },
-            {
-              "q": "Kann ich saisonale Kreationen bestellen?",
-              "a": [
-                "[Noch zu bestätigen]"
-              ]
-            },
-            {
-              "q": "Wie werden die Desserts geliefert?",
-              "a": [
-                "[Noch zu bestätigen]"
-              ]
-            },
             {
               "q": "Nehmen Sie Bestellungen für Veranstaltungen an?",
               "a": [
@@ -1257,9 +1161,9 @@
       "details": {
         "eyebrow": "Kontaktdaten",
         "email": "E-Mail",
-        "emailValue": "[E-Mail noch zu bestätigen]",
+        "emailValue": "",
         "phone": "Telefon",
-        "phoneValue": "[Telefonnummer noch zu bestätigen]"
+        "phoneValue": ""
       },
       "social": {
         "title": "Folgen Sie uns",
@@ -1276,12 +1180,6 @@
       "privacy": {
         "title": "Datenschutz<accent>erklärung</accent>",
         "articles": [
-          {
-            "title": "Wer wir sind",
-            "body": [
-              "Momento [Firmenname, Anschrift und Registernummer noch zu bestätigen]."
-            ]
-          },
           {
             "title": "Welche Daten wir erheben",
             "body": [
@@ -1321,7 +1219,7 @@
           {
             "title": "Wie lange wir sie speichern",
             "body": [
-              "Nur so lange, wie es für die genannten Zwecke erforderlich ist. [Speicherfristen noch zu bestätigen]"
+              "Nur so lange, wie es für die genannten Zwecke erforderlich ist."
             ]
           },
           {
@@ -1403,12 +1301,6 @@
             ]
           },
           {
-            "title": "Über Momento",
-            "body": [
-              "[Firmenname, Anschrift, Unternehmensnummer und Kontakt noch zu bestätigen]"
-            ]
-          },
-          {
             "title": "Nutzung der Website",
             "body": [
               "Nur zur persönlichen und rechtmäßigen Nutzung."
@@ -1423,7 +1315,7 @@
           {
             "title": "Produktinformationen",
             "body": [
-              "Wir bemühen uns, Produktinformationen, Bilder und Angaben zur Verfügbarkeit korrekt zu halten. Die Produkte können leicht von den Fotos abweichen. Die Verfügbarkeit kann je nach Jahreszeit variieren."
+              "Wir bemühen uns, Produktinformationen, Bilder und Angaben zur Verfügbarkeit korrekt zu halten. Die Produkte können leicht von den Fotos abweichen."
             ]
           },
           {
@@ -1473,7 +1365,6 @@
       "table": {
         "eyebrow": "Allergene",
         "title": "Allergene je <accent>Kreation</accent>",
-        "draft": "[Alle Werte sind anhand der offiziellen Rezepte zu ergänzen. Erst nach Prüfung veröffentlichen.]",
         "product": "Produkt",
         "columns": {
           "milk": "Milch",
@@ -1488,21 +1379,19 @@
         "values": {
           "yes": "Enthält",
           "traces": "Spuren",
-          "no": "—",
-          "tbc": "[offen]"
+          "no": "—"
         },
         "legend": "Enthält: Die Kreation enthält dieses Allergen. Spuren: Sie kann Spuren davon enthalten. —: nicht aufgeführt.",
         "other": {
           "fish": "Fisch",
           "lupin": "Lupine",
-          "sulphites": "Sulfite",
-          "tbc": "[offen]"
+          "sulphites": "Sulfite"
         }
       },
       "nutrition": {
         "eyebrow": "Nährwerte",
         "title": "Unsere <accent>Nährwerte</accent>",
-        "note": "Werte je 100 g. [Alle Werte sind anhand von Labor- oder Rezeptanalysen zu ergänzen.]",
+        "note": "Werte je 100 g.",
         "columns": {
           "product": "Produkt",
           "portion": "Portionsgröße",
@@ -1514,11 +1403,10 @@
           "protein": "Eiweiß",
           "salt": "Salz"
         },
-        "tbc": "[offen]",
         "grams": "{value} g"
       },
       "contact": {
-        "text": "Fragen zu Allergenen? Schreiben Sie uns an [E-Mail noch zu bestätigen].",
+        "text": "Fragen zu Allergenen? Schreiben Sie uns, wir helfen Ihnen gerne weiter.",
         "button": "Kontakt aufnehmen"
       }
     },

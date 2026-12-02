@@ -2,11 +2,11 @@
 
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { CATEGORIES, CREATIONS, TYPES, type CreationCategory, type CreationType } from "@/Data/creations";
+import { CATEGORIES, CREATIONS, type CreationCategory } from "@/Data/creations";
 
 // The catalogue's search, filters, sort and view, kept in the page address
-// (e.g. /creations?type=seasonal&view=list), so a filtered list can be shared or linked to
-// (the "See seasonal specials" button does that). Default values are left out of the address.
+// (e.g. /creations?category=fruity&view=list), so a filtered list can be shared or linked to.
+// Default values are left out of the address.
 
 export type Sort = "az" | "za" | "newest";
 export type View = "grid" | "list";
@@ -15,13 +15,12 @@ export const SORTS: Sort[] = ["az", "za", "newest"];
 export type Filters = {
     q: string;
     category: CreationCategory | "all";
-    type: CreationType | "all";
     sort: Sort;
     view: View;
 };
 
-const DEFAULTS: Filters = { q: "", category: "all", type: "all", sort: "az", view: "grid" };
-const KEYS: Record<keyof Filters, string> = { q: "q", category: "category", type: "type", sort: "sort", view: "view" };
+const DEFAULTS: Filters = { q: "", category: "all", sort: "az", view: "grid" };
+const KEYS: Record<keyof Filters, string> = { q: "q", category: "category", sort: "sort", view: "view" };
 
 const pick = <T extends string>(value: string | null, allowed: readonly T[], fallback: T): T =>
     allowed.includes(value as T) ? (value as T) : fallback;
@@ -44,7 +43,6 @@ export function useCatalogueFilters() {
     const filters: Filters = {
         q: params.get("q") ?? "",
         category: pick(params.get("category"), ["all", ...CATEGORIES] as const, "all"),
-        type: pick(params.get("type"), ["all", ...TYPES] as const, "all"),
         sort: pick(params.get("sort"), SORTS, "az"),
         view: pick(params.get("view"), ["grid", "list"] as const, "grid"),
     };
@@ -54,7 +52,6 @@ export function useCatalogueFilters() {
     const query = plain(filters.q.trim());
 
     const results = CREATIONS.filter((c) => filters.category === "all" || c.categories.includes(filters.category as CreationCategory))
-        .filter((c) => filters.type === "all" || c.type === filters.type)
         .filter((c) => !query || plain(`${t(`${c.key}.name`)} ${t(`${c.key}.short`)}`).includes(query))
         .sort((a, b) => {
             if (filters.sort === "newest") return b.order - a.order;
@@ -62,8 +59,8 @@ export function useCatalogueFilters() {
             return filters.sort === "za" ? -byName : byName;
         });
 
-    const isFiltered = filters.q !== "" || filters.category !== "all" || filters.type !== "all";
-    const reset = () => setFilters({ q: "", category: "all", type: "all" });
+    const isFiltered = filters.q !== "" || filters.category !== "all";
+    const reset = () => setFilters({ q: "", category: "all" });
 
     return { filters, results, isFiltered, reset };
 }

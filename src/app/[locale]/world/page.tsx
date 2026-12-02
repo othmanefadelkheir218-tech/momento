@@ -2,8 +2,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import PageHero from "@/components/sections/PageHero/PageHero";
 import TextSplit from "@/components/sections/TextSplit/TextSplit";
-import MiniSeriesList from "@/components/sections/World/MiniSeriesList";
-import SeasonsGallery from "@/components/sections/World/SeasonsGallery";
+import StoryEpisodes from "@/components/sections/World/StoryEpisodes";
 import FollowStory from "@/components/sections/World/FollowStory";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
@@ -17,8 +16,7 @@ export default function WorldPage() {
         <PageShell>
             <PageHero ns="Sections.world.hero" image={PAGE_IMAGES.worldHero} aspect="aspect-[16/10]" focus="45% 50%" />
             <TextSplit ns="Sections.world.kitchen" image={PAGE_IMAGES.worldKitchen} aspect="aspect-[16/9]" reverse />
-            <MiniSeriesList />
-            <SeasonsGallery />
+            <StoryEpisodes />
             <FollowStory />
         </PageShell>
     );

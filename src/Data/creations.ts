@@ -9,17 +9,13 @@ import { MOMENTO_PRODUCT_SOURCES, images, type MomentoNutrition } from "./Moment
 // src/Data/allergens.ts.
 
 export type CreationCategory = "creamy" | "fruity" | "chocolatey" | "crunchy";
-export type CreationType = "everyday" | "seasonal";
 
 export const CATEGORIES: CreationCategory[] = ["creamy", "fruity", "chocolatey", "crunchy"];
-export const TYPES: CreationType[] = ["everyday", "seasonal"];
 
 type Entry = {
     key: string;
     slug: string;
     categories: CreationCategory[];
-    /** all creations are always available ("everyday"); none is seasonal for now */
-    type: CreationType;
     /** true = not shown anywhere on the site (no card, no page, not in the tables) */
     hidden?: boolean;
     /** product folder key in MomentoProducts.ts, or null when there is no folder yet */
@@ -29,22 +25,22 @@ type Entry = {
 };
 
 const ENTRIES: Entry[] = [
-    { key: "speculoosSaltedCaramel", slug: "speculoos-salted-caramel", categories: ["creamy", "crunchy"], type: "everyday", source: "speculoosSaltedCaramel", voice: "marcelo" },
-    { key: "speculoos", slug: "speculoos", categories: ["creamy"], type: "everyday", source: "speculoosTiramisu", voice: "marcelo" },
-    { key: "tiramisuClassique", slug: "tiramisu-classique", categories: ["creamy"], type: "everyday", source: "classicTiramisu", voice: "marcelo" },
-    { key: "oreo", slug: "oreo", categories: ["creamy", "crunchy"], type: "everyday", source: "oreoCrumble", voice: "milo" },
-    { key: "snickers", slug: "snickers", categories: ["chocolatey", "crunchy"], type: "everyday", source: "tiramisuSnickers", voice: "milo" },
-    { key: "pistache", slug: "pistache", categories: ["creamy"], type: "everyday", source: "tiramisuPistachio", voice: "marcelo" },
-    { key: "bueno", slug: "bueno", categories: ["creamy", "chocolatey"], type: "everyday", source: "tiramisuBueno", voice: "milo" },
-    { key: "citron", slug: "citron", categories: ["fruity"], type: "everyday", source: "lemonCheesecake", voice: "marcelo" },
-    { key: "mangue", slug: "mangue", categories: ["fruity"], type: "everyday", source: "mangoCheesecake", voice: "milo" },
-    { key: "framboise", slug: "framboise", categories: ["fruity"], type: "everyday", source: "raspberryCheesecake", voice: "marcelo" },
-    { key: "nutellaCrousti", slug: "nutella-crousti", categories: ["chocolatey", "crunchy"], type: "everyday", source: "nutellaCrousti", voice: "milo" },
-    { key: "redVelvet", slug: "red-velvet", categories: ["creamy"], type: "everyday", source: "redVelvet", voice: "marcelo" },
-    { key: "mousseAuChocolat", slug: "mousse-au-chocolat", categories: ["chocolatey"], type: "everyday", source: "chocolateMousse", voice: "marcelo" },
+    { key: "speculoosSaltedCaramel", slug: "speculoos-salted-caramel", categories: ["creamy", "crunchy"], source: "speculoosSaltedCaramel", voice: "marcelo" },
+    { key: "speculoos", slug: "speculoos", categories: ["creamy"], source: "speculoosTiramisu", voice: "marcelo" },
+    { key: "tiramisuClassique", slug: "tiramisu-classique", categories: ["creamy"], source: "classicTiramisu", voice: "marcelo" },
+    { key: "oreo", slug: "oreo", categories: ["creamy", "crunchy"], source: "oreoCrumble", voice: "milo" },
+    { key: "snickers", slug: "snickers", categories: ["chocolatey", "crunchy"], source: "tiramisuSnickers", voice: "milo" },
+    { key: "pistache", slug: "pistache", categories: ["creamy"], source: "tiramisuPistachio", voice: "marcelo" },
+    { key: "bueno", slug: "bueno", categories: ["creamy", "chocolatey"], source: "tiramisuBueno", voice: "milo" },
+    { key: "citron", slug: "citron", categories: ["fruity"], source: "lemonCheesecake", voice: "marcelo" },
+    { key: "mangue", slug: "mangue", categories: ["fruity"], source: "mangoCheesecake", voice: "milo" },
+    { key: "framboise", slug: "framboise", categories: ["fruity"], source: "raspberryCheesecake", voice: "marcelo" },
+    { key: "nutellaCrousti", slug: "nutella-crousti", categories: ["chocolatey", "crunchy"], source: "nutellaCrousti", voice: "milo" },
+    { key: "redVelvet", slug: "red-velvet", categories: ["creamy"], source: "redVelvet", voice: "marcelo" },
+    { key: "mousseAuChocolat", slug: "mousse-au-chocolat", categories: ["chocolatey"], source: "chocolateMousse", voice: "marcelo" },
     // Hidden for now: Cookies is a bag of 6 cookie-dough balls to bake at home, not a pot like the
     // others. To show it again, remove `hidden: true` (it still needs its texts in the messages files).
-    { key: "cookies", slug: "cookies", categories: ["crunchy"], type: "everyday", source: null, voice: "milo", hidden: true },
+    { key: "cookies", slug: "cookies", categories: ["crunchy"], source: null, voice: "milo", hidden: true },
 ];
 
 // Cookies has no product folder yet: only photos with their background.

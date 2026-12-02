@@ -37,3 +37,10 @@ export const ALLERGEN_TABLE: Record<string, Row> = {
     mousseAuChocolat: { milk: "yes", eggs: "yes", gluten: "no", nuts: "no", peanuts: "no", soy: "yes", sesame: "no", other: [] },
     cookies: TBC,
 };
+
+/** True when this creation's allergens are known. The site only shows confirmed values, so a
+ *  creation without them is left out of the allergen table and its product page shows no allergen block. */
+export const hasAllergens = (key: string) => {
+    const row = ALLERGEN_TABLE[key];
+    return !!row && !ALLERGENS.every((a) => row[a] === "tbc");
+};

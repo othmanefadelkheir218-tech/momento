@@ -580,12 +580,10 @@
       "eyebrow": "Become a partner",
       "title": "Become a Momento <accent>partner</accent>",
       "text": "Join a brand with a story to tell: homemade desserts, a clear range and a world ready to come to life in your space.",
-      "listPlaceholder": "[To be completed: list of shops and opening hours]",
       "cta": "Find a shop",
       "countriesLabel": "Choose a country",
       "belgium": "Belgium",
       "shopName": "Momento shop",
-      "shopPlaceholder": "[To be completed: address, opening hours, phone]",
       "pitch": "Café, restaurant, hotel or delicatessen: give your guests a moment worth savouring. Tell us about your business.",
       "imageAlt": "Marcelo piping chocolate cream into a Momento pot",
       "form": {
@@ -605,7 +603,7 @@
     "episodes": {
       "eyebrow": "Follow the episodes",
       "title": "The story continues on Instagram, TikTok and <accent>Facebook</accent>.",
-      "text": "Every big moment of the year has its own mini-series. Follow Marcelo and Milo, episode after episode.",
+      "text": "Follow Marcelo and Milo, episode after episode. New stories are on the way.",
       "episode": "Episode {number}",
       "ep1": "An idea in the kitchen",
       "ep2": "The birth of the concept",
@@ -613,7 +611,15 @@
       "ep4": "Welcome to Momento",
       "instagram": "Instagram",
       "tiktok": "TikTok",
-      "facebook": "Facebook"
+      "facebook": "Facebook",
+      "soon": "Coming soon",
+      "watch": "Watch the episode",
+      "about": {
+        "ep1": "Marcelo and Milo test recipes, and a new idea appears.",
+        "ep2": "Milo suggests individual pots, and Marcelo comes round to the idea.",
+        "ep3": "The first desserts take shape in the kitchen.",
+        "ep4": "The first pots are on the counter and the brand is revealed."
+      }
     },
     "creations": {
       "hero": {
@@ -626,7 +632,6 @@
         "search": "Search",
         "searchPlaceholder": "Search a dessert…",
         "category": "Category",
-        "type": "Type",
         "sort": "Sort by",
         "view": "View",
         "all": "All",
@@ -635,10 +640,6 @@
           "fruity": "Fruity",
           "chocolatey": "Chocolatey",
           "crunchy": "Crunchy"
-        },
-        "types": {
-          "everyday": "Everyday range",
-          "seasonal": "Seasonal specials"
         },
         "sorts": {
           "az": "Name (A to Z)",
@@ -665,12 +666,6 @@
         "text": "Marcelo and Milo had one idea: a dessert you can take anywhere. Individual, generous and easy to carry, each pot is ready whenever your moment is.",
         "imageAlt": "Three Momento pots up close, their layers showing through the clear pot"
       },
-      "seasonal": {
-        "eyebrow": "Seasonal",
-        "title": "Seasonal <accent>specials</accent>",
-        "text": "Some flavours come and go with the seasons. Follow Momento to discover each new chapter.",
-        "cta": "See seasonal specials"
-      },
       "product": {
         "back": "Back to our creations",
         "badges": {
@@ -683,12 +678,9 @@
         "formatValue": "Individual pot",
         "formatWeight": "Individual pot, {weight}",
         "availability": "Availability",
-        "availabilityValues": {
-          "everyday": "Everyday range",
-          "seasonal": "Seasonal"
-        },
+        "availabilityValue": "Available all year",
         "storage": "Storage",
-        "storageValue": "Keep refrigerated. [Shelf life to be confirmed]",
+        "storageValue": "Keep refrigerated.",
         "sayEyebrow": "Marcelo & Milo say",
         "names": {
           "marcelo": "Marcelo",
@@ -709,7 +701,6 @@
         "contains": "Contains",
         "traces": "May contain traces of",
         "none": "None listed",
-        "tbc": "[To be confirmed]",
         "nutritionTitle": "Nutrition per 100 g",
         "seeTable": "Compare all our creations"
       },
@@ -828,54 +819,8 @@
       },
       "series": {
         "eyebrow": "The story so far",
-        "title": "Watch the story <accent>unfold</accent>",
-        "text": "Every season brings a new chapter. Each mini-series has a beginning, a middle and an end, and every dessert has its place in the story.",
-        "watch": "Watch the episodes",
-        "soon": "Coming soon",
-        "items": {
-          "christmas": {
-            "season": "Christmas",
-            "title": "The Birth of Momento",
-            "text": "How Marcelo and Milo came up with the idea of Momento."
-          },
-          "valentine": {
-            "season": "Valentine's Day",
-            "title": "Marcelo Prepares a Surprise",
-            "text": "Sharing, and moments for two."
-          },
-          "ramadan": {
-            "season": "Ramadan",
-            "title": "Evening Sweetness",
-            "text": "Desserts and shared evenings together."
-          },
-          "easter": {
-            "season": "Easter",
-            "title": "The Hunt for New Flavours",
-            "text": "A seasonal creation."
-          },
-          "summer": {
-            "season": "Spring / Summer",
-            "title": "Milo's Tasty Adventures",
-            "text": "Summer flavours and creations."
-          },
-          "backToSchool": {
-            "season": "Back to school",
-            "title": "Back to the Kitchen",
-            "text": "New creations and a fresh start."
-          }
-        }
-      },
-      "seasons": {
-        "eyebrow": "Seasons in the kitchen",
-        "title": "The kitchen changes with the <accent>seasons</accent>",
-        "text": "Christmas lights, spring flowers, summer colours. The kitchen is always the same home, dressed for the season.",
-        "items": {
-          "winter": "Winter",
-          "spring": "Spring",
-          "summer": "Summer",
-          "autumn": "Autumn"
-        },
-        "imageAlt": "The Momento kitchen dressed for {season}"
+        "title": "The Birth of <accent>Momento</accent>",
+        "text": "How two chefs, Marcelo and Milo, created Momento."
       },
       "follow": {
         "eyebrow": "Follow the story",
@@ -939,7 +884,7 @@
       "cta": {
         "eyebrow": "On screen",
         "title": "See them in <accent>action</accent>.",
-        "text": "Every season, a new mini-series from the Momento kitchen.",
+        "text": "The first mini-series from the Momento kitchen is coming soon.",
         "button": "Visit The Momento World"
       }
     },
@@ -1008,10 +953,10 @@
         "title": "Desserts your customers will <accent>love</accent>",
         "text": "Momento creations are handmade, generous and packed in individual pots, easy to display, easy to serve and easy to sell. Behind them is a brand with its own characters and story that people enjoy following.",
         "points": [
-          "A wide range of flavours that changes with the seasons",
+          "A wide range of flavours, available all year",
           "Individual pots, ready to sell or serve",
           "Handmade quality with a recognisable brand",
-          "Seasonal creations to keep your offer fresh"
+          "A reliable range your customers can enjoy again and again"
         ],
         "imageAlt": "Momento pots displayed on the counter of a partner café"
       },
@@ -1023,19 +968,18 @@
           "Restaurants and hotels",
           "Grocery and delicatessen stores",
           "Corporate clients and offices",
-          "Event and catering companies",
-          "[Other business types to be confirmed]"
+          "Event and catering companies"
         ]
       },
       "offer": {
         "eyebrow": "What you get",
         "title": "Everything you need to <accent>start</accent>",
         "items": [
-          "Access to the full Momento range and seasonal creations",
-          "Wholesale prices [to be confirmed]",
-          "Regular or one-off orders [to be confirmed]",
-          "Brand visuals and display materials [to be confirmed]",
-          "A dedicated contact for your orders [to be confirmed]"
+          "Access to the full Momento range, all year",
+          "Wholesale prices",
+          "Regular or one-off orders",
+          "Brand visuals and display materials",
+          "A dedicated contact for your orders"
         ]
       },
       "steps": {
@@ -1046,7 +990,7 @@
           "We get in touch to understand your needs",
           "Receive our product list and wholesale conditions",
           "Place your first order",
-          "Delivery or collection [to be confirmed]"
+          "Delivery or collection"
         ],
         "imageAlt": "Milo delivering a crate of Momento pots"
       },
@@ -1055,24 +999,8 @@
         "title": "The practical <accent>side</accent>",
         "rows": [
           {
-            "label": "Minimum order",
-            "value": "[To be confirmed]"
-          },
-          {
-            "label": "Ordering frequency",
-            "value": "[To be confirmed]"
-          },
-          {
             "label": "Storage and handling",
-            "value": "Keep refrigerated. [Details to be confirmed]"
-          },
-          {
-            "label": "Delivery",
-            "value": "[To be confirmed]"
-          },
-          {
-            "label": "Payment terms",
-            "value": "[To be confirmed]"
+            "value": "Keep refrigerated."
           }
         ]
       },
@@ -1137,7 +1065,7 @@
             {
               "q": "Who are Marcelo and Milo?",
               "a": [
-                "Marcelo is the experienced pastry chef, Milo the young creative chef. They are the two characters of the Momento world: you can follow their adventures, season after season, on Instagram and TikTok."
+                "Marcelo is the experienced pastry chef, Milo the young creative chef. They are the two characters of the Momento world: you can follow their adventures, episode after episode, on Instagram and TikTok."
               ]
             },
             {
@@ -1150,7 +1078,7 @@
             {
               "q": "Where can I find Momento?",
               "a": [
-                "Momento creations are available through our partners in Belgium. [List of points of sale to be confirmed]"
+                "Momento creations are available through our partners in Belgium."
               ]
             }
           ]
@@ -1167,13 +1095,13 @@
             {
               "q": "How should I keep my dessert?",
               "a": [
-                "Keep refrigerated. [Storage and shelf life to be confirmed]"
+                "Keep refrigerated."
               ]
             },
             {
-              "q": "Do you make seasonal creations?",
+              "q": "Are your creations available all year?",
               "a": [
-                "Yes. Some flavours come and go with the seasons, each with its own chapter of the Marcelo & Milo story. Follow Momento to discover them first."
+                "Yes. All our creations are available all year round."
               ]
             }
           ]
@@ -1181,30 +1109,6 @@
         "business": {
           "title": "For businesses",
           "items": [
-            {
-              "q": "Is there a minimum order?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
-            {
-              "q": "Can I choose which flavours I order?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
-            {
-              "q": "Can I order seasonal creations?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
-            {
-              "q": "How are the desserts delivered?",
-              "a": [
-                "[To be confirmed]"
-              ]
-            },
             {
               "q": "Do you take orders for events?",
               "a": [
@@ -1257,9 +1161,9 @@
       "details": {
         "eyebrow": "Contact details",
         "email": "Email",
-        "emailValue": "[Email to be confirmed]",
+        "emailValue": "",
         "phone": "Phone",
-        "phoneValue": "[Phone to be confirmed]"
+        "phoneValue": ""
       },
       "social": {
         "title": "Follow us",
@@ -1276,12 +1180,6 @@
       "privacy": {
         "title": "Privacy <accent>Policy</accent>",
         "articles": [
-          {
-            "title": "Who we are",
-            "body": [
-              "Momento [legal entity name, address and registration number to be confirmed]."
-            ]
-          },
           {
             "title": "What data we collect",
             "body": [
@@ -1321,7 +1219,7 @@
           {
             "title": "How long we keep it",
             "body": [
-              "Only as long as needed for the purpose above. [Retention periods to be confirmed]"
+              "Only as long as needed for the purpose above."
             ]
           },
           {
@@ -1403,12 +1301,6 @@
             ]
           },
           {
-            "title": "About Momento",
-            "body": [
-              "[Legal name, address, company number, contact to be confirmed]"
-            ]
-          },
-          {
             "title": "Use of the website",
             "body": [
               "For personal, lawful use only."
@@ -1423,7 +1315,7 @@
           {
             "title": "Product information",
             "body": [
-              "We make every effort to keep product information, images and availability accurate. Products may vary slightly from photos. Availability may vary by season."
+              "We make every effort to keep product information, images and availability accurate. Products may vary slightly from photos."
             ]
           },
           {
@@ -1473,7 +1365,6 @@
       "table": {
         "eyebrow": "Allergens",
         "title": "Allergens per <accent>creation</accent>",
-        "draft": "[All values to be completed from the official recipes. Do not publish until verified.]",
         "product": "Product",
         "columns": {
           "milk": "Milk",
@@ -1488,21 +1379,19 @@
         "values": {
           "yes": "Contains",
           "traces": "Traces",
-          "no": "—",
-          "tbc": "[TBC]"
+          "no": "—"
         },
         "legend": "Contains: the creation contains this allergen. Traces: it may contain traces of it. —: not listed.",
         "other": {
           "fish": "Fish",
           "lupin": "Lupin",
-          "sulphites": "Sulphites",
-          "tbc": "[TBC]"
+          "sulphites": "Sulphites"
         }
       },
       "nutrition": {
         "eyebrow": "Nutrition",
         "title": "Nutritional <accent>values</accent>",
-        "note": "Values per 100 g. [All values to be completed from laboratory or recipe analysis.]",
+        "note": "Values per 100 g.",
         "columns": {
           "product": "Product",
           "portion": "Portion size",
@@ -1514,11 +1403,10 @@
           "protein": "Protein",
           "salt": "Salt"
         },
-        "tbc": "[TBC]",
         "grams": "{value} g"
       },
       "contact": {
-        "text": "Questions about allergens? Contact us at [email to be confirmed].",
+        "text": "Questions about allergens? Write to us, we will be happy to help.",
         "button": "Contact us"
       }
     },

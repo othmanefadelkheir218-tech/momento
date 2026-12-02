@@ -1,6 +1,12 @@
+// v1 (not imported): one line of MiniSeriesList.
+// Replaced on 2 December 2026 by StoryEpisodes: only the 4 episodes of "The Birth of Momento" are shown; the other
+// series (Valentine's Day, Ramadan, Easter, Spring / Summer, Back to school) are ideas without videos yet.
+// To switch back: move MiniSeriesList + SeriesRow back to World/, miniSeries.ts to src/Data/, and use <MiniSeriesList />
+// in world/page.tsx. Its texts (Sections.world.series.items) are in git history (before 2 Dec 2026).
+
 import Image from "next/image";
 import { HAIRLINE, LABEL, NUMBER, number } from "@/components/ui/Hairline";
-import type { MiniSeries } from "@/Data/miniSeries";
+import type { MiniSeries } from "./miniSeries";
 
 // One mini-series: number, season, title and what it is about; its cover picture when there is one;
 // a link to watch it (or "Coming soon" when there is nothing to watch yet).

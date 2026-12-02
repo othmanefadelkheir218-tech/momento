@@ -17,7 +17,7 @@ if (typeof window !== "undefined") {
 
 // ── "Nos créations": the products sit on an arc, the centre one right under the hero's falling crumbs ──
 //
-//  • The section overlaps the end of the hero, so the Spéculoos tiramisu (first product) appears under
+//  • The section overlaps the end of the hero, so the Spéculoos & salted butter caramel (first product) appears under
 //    the dripping cream; the other products then fan out from behind it along the arc.
 //  • The products never move on their own. The arc loops, so it never runs out of products.
 //  • The user moves them by dragging (mouse / finger), swiping sideways on a trackpad, or with the
@@ -26,9 +26,9 @@ if (typeof window !== "undefined") {
 //    briefly (PIN_VH of scroll), during which the scroll also moves them by SCROLL_PRODUCTS.
 //  • Phones (< 768px): the page scroll never moves the products and there is no scroll hold. They
 //    fan out once when the section comes into view; only a sideways swipe moves them.
-//  • When the section leaves the screen, everything resets: the Spéculoos is in the centre again.
+//  • When the section leaves the screen, everything resets: the Spéculoos & salted butter caramel is in the centre again.
 
-const FIRST_KEY = "speculoosTiramisu"; // the product facing the hero's last frame
+const FIRST_KEY = "speculoosSaltedCaramel"; // the product facing the hero's last frame (was "speculoosTiramisu")
 const PIN_VH = 30; // desktop: how long the section holds the page, in vh of scroll (short, on purpose)
 const SCROLL_PRODUCTS = 3; // how many products the scroll moves during that hold
 const OVERLAP_SVH = 16; // how far the section slides up under the end of the hero
@@ -60,7 +60,7 @@ export default function CreationsArc() {
     const t = useTranslations("Desserts");
     const tHome = useTranslations("HomeV2");
 
-    // Only the products that already have a page; the Spéculoos tiramisu goes first.
+    // Only the products that already have a page; FIRST_KEY (Spéculoos & salted butter caramel) goes first.
     const items = useMemo(() => {
         const list = MOMENTO_PRODUCT_SOURCES.filter((s) => s.legacyKey);
         const first = list.find((s) => s.key === FIRST_KEY);
@@ -204,7 +204,7 @@ export default function CreationsArc() {
                 scrollTrigger: { trigger: section, start: "top top", end: "bottom bottom", scrub: reduce ? true : 0.6 },
             });
 
-            // 3) User away from the showcase → back to the default: the Spéculoos in the centre.
+            // 3) User away from the showcase → back to the default: the FIRST_KEY product in the centre.
             //    "Away" = the section is mostly off screen (its top below 75% of the screen, or its bottom
             //    above 25%) — not "fully off screen", which never happens at the bottom of the page.
             //    The drag cancels whatever the scroll has moved (0 when leaving above, SCROLL_PRODUCTS when
@@ -227,7 +227,7 @@ export default function CreationsArc() {
             s.scroll = 0;
             if (reduce) s.spread = 1;
             // In view → the products fan out once (not tied to the scroll).
-            // Out of view → back to the default: Spéculoos in the centre, products stacked again,
+            // Out of view → back to the default: the FIRST_KEY product in the centre, products stacked again,
             // so they fan out again next time.
             ScrollTrigger.create({
                 trigger: section,

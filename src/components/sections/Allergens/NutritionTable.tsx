@@ -7,7 +7,7 @@ import { CREATIONS } from "@/Data/creations";
 import DataTable from "./DataTable";
 
 // Nutrition per 100 g of every creation (figures from the supplier spec sheets, through
-// src/Data/MomentoProducts.ts). "[TBC]" where there is no figure yet.
+// src/Data/MomentoProducts.ts). Creations without confirmed figures are left out.
 
 const COLUMNS = ["product", "portion", "energy", "fat", "saturates", "carbs", "sugars", "protein", "salt"] as const;
 
@@ -17,15 +17,14 @@ export default function NutritionTable() {
     const names = useTranslations("Sections.creations.products");
     const g = (value: number) => t("grams", { value: value.toLocaleString(locale) });
 
-    const rows = CREATIONS.map((c) => {
+    const rows = CREATIONS.flatMap((c) => {
         const n = c.nutrition;
-        const portion = c.weight ? c.weight.replace(/(\d)\s*g$/, "$1 g") : t("tbc");
-        return {
+        if (!n) return [];
+        const portion = c.weight ? c.weight.replace(/(\d)\s*g$/, "$1 g") : "—";
+        return [{
             key: c.key,
-            cells: n
-                ? [names(`${c.key}.name`), portion, `${n.energyKcal} / ${n.energyKj}`, g(n.fat), g(n.saturatedFat), g(n.carbohydrates), g(n.sugars), g(n.protein), g(n.salt)]
-                : [names(`${c.key}.name`), portion, ...Array(7).fill(t("tbc"))],
-        };
+            cells: [names(`${c.key}.name`), portion, `${n.energyKcal} / ${n.energyKj}`, g(n.fat), g(n.saturatedFat), g(n.carbohydrates), g(n.sugars), g(n.protein), g(n.salt)],
+        }];
     });
 
     return (

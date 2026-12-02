@@ -6,12 +6,6 @@ export const PAGE_IMAGES = {
     // The Momento World (/world)
     worldHero: "/Cozy_Bakery_Kitchen_with_Dessert_Cups.png", // wanted: /pages/world/hero.jpg
     worldKitchen: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png", // wanted: /pages/world/kitchen.jpg
-    worldSeasons: {
-        winter: "/Cozy_Bakery_Kitchen_with_Dessert_Cups.png", // wanted: /pages/world/season-winter.jpg
-        spring: null as string | null, // wanted: /pages/world/season-spring.jpg
-        summer: null as string | null, // wanted: /pages/world/season-summer.jpg
-        autumn: null as string | null, // wanted: /pages/world/season-autumn.jpg
-    },
 
     // Meet Marcelo & Milo (/marcelo-and-milo)
     charactersHero: "/Back-to-Back-chf.png",

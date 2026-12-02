@@ -5,6 +5,7 @@ import FadeIn from "@/components/ui/FadeIn";
 import Section from "@/components/ui/Section";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { ROUTES } from "@/Data/routes";
+import { hasAllergens } from "@/Data/allergens";
 import type { Creation } from "@/Data/creations";
 import ProductAllergens from "./ProductAllergens";
 import ProductNutrition from "./ProductNutrition";
@@ -15,6 +16,8 @@ import ProductNutrition from "./ProductNutrition";
 
 export default function ProductInside({ creation }: { creation: Creation }) {
     const t = useTranslations("Sections.creations.inside");
+    // Nothing confirmed yet for this creation (no allergens, no nutrition): no section at all.
+    if (!hasAllergens(creation.key) && !creation.nutrition) return null;
 
     return (
         <Section aria-label={t("eyebrow")}>

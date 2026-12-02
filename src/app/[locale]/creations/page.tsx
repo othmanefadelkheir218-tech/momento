@@ -3,7 +3,6 @@ import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import CreationsIntro from "@/components/sections/Creations/CreationsIntro";
 import CreationsCatalogue from "@/components/sections/Creations/CreationsCatalogue";
-import SeasonalCallout from "@/components/sections/Creations/SeasonalCallout";
 import TextSplit from "@/components/sections/TextSplit/TextSplit";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
@@ -22,7 +21,6 @@ export default function CreationsPage() {
                 <CreationsCatalogue />
             </Suspense>
             <TextSplit ns="Sections.creations.whyPot" image={PAGE_IMAGES.whyPot} aspect="aspect-[4/5] md:aspect-[5/4]" reverse tone="warm" fade="both" />
-            <SeasonalCallout />
         </PageShell>
     );
 }

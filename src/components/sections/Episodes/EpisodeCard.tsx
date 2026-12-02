@@ -1,8 +1,10 @@
 import Image from "next/image";
 import type { Episode } from "@/Data/episodes";
+import EpisodeStatus from "./EpisodeStatus";
 
 // One episode: a clean portrait picture (nothing printed on it), then "Épisode 01" and its title
 // underneath, like a page of a storybook. Desktop: the picture drifts inside its frame while scrolling.
+// No video yet: the picture is blurred (it only holds the place) and "Coming soon" shows under the title.
 
 type Props = { episode: Episode; label: string; title: string; className?: string };
 
@@ -17,7 +19,7 @@ export default function EpisodeCard({ episode, label, title, className = "" }: P
                         alt=""
                         fill
                         sizes="(max-width: 767px) 46vw, 280px"
-                        className="object-cover transition-transform duration-1200 ease-out group-hover:scale-[1.04]"
+                        className={`object-cover ${episode.video ? "transition-transform duration-1200 ease-out group-hover:scale-[1.04]" : "scale-[1.2] blur-[14px]"}`}
                         style={{ objectPosition: episode.focus }}
                     />
                 </div>
@@ -26,6 +28,9 @@ export default function EpisodeCard({ episode, label, title, className = "" }: P
                 <span className="block font-body font-semibold text-[11px] uppercase tracking-[.18em] text-caramel">{label}</span>
                 <span className="mt-2 block font-display font-medium text-[clamp(20px,1.8vw,24px)] leading-snug text-burgundy">
                     {title}
+                </span>
+                <span className="mt-2 block">
+                    <EpisodeStatus episode={episode} />
                 </span>
             </figcaption>
         </figure>
