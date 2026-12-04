@@ -962,7 +962,7 @@
       },
       "who": {
         "eyebrow": "Pour qui",
-        "title": "Pour tous les lieux qui aiment les doux <accent>moments</accent>",
+        "title": "Pour tout les lieux qui aiment les <accent> moments</accent> gourmands. ",
         "items": [
           "Cafés et salons de thé",
           "Restaurants et hôtels",
@@ -978,7 +978,6 @@
           "Accès à la gamme complète Momento, toute l'année",
           "Tarifs de gros",
           "Commandes régulières ou ponctuelles",
-          "Visuels de marque et matériel d'affichage",
           "Un contact dédié pour vos commandes"
         ]
       },
