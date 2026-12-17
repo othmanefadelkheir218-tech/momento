@@ -34,8 +34,13 @@ export default function StoryScene({ className = "" }: { className?: string }) {
                         src={STORY_IMAGE}
                         alt={t("imageAlt")}
                         fill
-                        sizes="100vw"
+                        // phones: this scene is hidden (StoryStacked shows instead), so they only get a tiny copy
+                        sizes="(max-width: 767px) 1px, 100vw"
                         quality={90}
+                        // downloaded from the start (quietly, after the rest), so it is there before
+                        // the visitor scrolls down to it instead of arriving while they look at it
+                        loading="eager"
+                        fetchPriority="low"
                         className="object-cover"
                         style={{ objectPosition: "72% 0%" }}
                     />

@@ -29,7 +29,7 @@ export default function NotFoundMessage() {
                     <p className="mt-12 font-display text-[20px] text-chocolate/80">{t("line")}</p>
                 </FadeIn>
                 <FadeIn delay={0.15} className="-mx-5 md:col-span-6 md:mx-0 md:-mr-12">
-                    <SoftImage src={PAGE_IMAGES.notFound} alt={t("imageAlt")} sizes="(max-width: 767px) 100vw, 720px" className="aspect-[16/10]" focus="80% 50%" feather={10} />
+                    <SoftImage src={PAGE_IMAGES.notFound} alt={t("imageAlt")} sizes="(max-width: 767px) 100vw, 720px" className="aspect-[16/10]" focus="80% 50%" feather={10} priority />
                 </FadeIn>
             </div>
         </section>

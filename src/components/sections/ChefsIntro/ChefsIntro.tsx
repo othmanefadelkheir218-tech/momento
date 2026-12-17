@@ -44,7 +44,7 @@ export default function ChefsIntro({ className = "" }: { className?: string }) {
                 <FadeIn delay={0.15} className="-mx-5 md:col-span-7 md:mx-0 md:-mr-16">
                     <RevealImage>
                         <SoftImage
-                            src="/Back-to-Back-chf.png"
+                            src="/Back-to-Back-chf.jpg" // before: /Back-to-Back-chf.png (2.4 MB)
                             alt={t("imageAlt")}
                             sizes="(max-width: 767px) 100vw, 760px"
                             className="aspect-1680/1000"

@@ -8,10 +8,10 @@ export const PAGE_IMAGES = {
     worldKitchen: "/pages/world-kitchen.jpg", // before: /Milo_and_Marcelo_Whipped_Kitchen_Adventure.png
 
     // Meet Marcelo & Milo (/marcelo-and-milo)
-    charactersHero: "/Back-to-Back-chf.png",
+    charactersHero: "/Back-to-Back-chf.jpg", // light copy; before: /Back-to-Back-chf.png (2.4 MB)
     marcelo: "/pages/marcelo.jpg", // before: /ChefCoocking.png
     milo: "/pages/milo.jpg", // before: /sections/why-momento/one-moment-milo.jpg
-    duo: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.png",
+    duo: "/Milo_and_Marcelo_Whipped_Kitchen_Adventure.jpg", // light copy; before: the .png (2 MB)
     beginning: "/new_heroImage.jpeg",
 
     // Our Story (/our-story)
@@ -20,9 +20,9 @@ export const PAGE_IMAGES = {
     storyIdea: "/pages/story-moment.jpg", // before: /sections/why-momento/one-moment-milo.jpg
 
     // Become a Partner (/become-a-partner)
-    partnerHero: "/handshake.png",
-    partnerWhy: "/partners_display.png",
-    partnerDelivery: "/The_delivery.png",
+    partnerHero: "/handshake.jpg", // light copy; before: /handshake.png (2.3 MB)
+    partnerWhy: "/partners_display.jpg", // light copy; before: /partners_display.png (2.1 MB)
+    partnerDelivery: "/The_delivery.jpg", // light copy; before: /The_delivery.png (2 MB)
 
     // Home page, "Become a Momento partner" section (FindUs / PartnerPicture)
     partnerPiping: "/pages/partner-piping.jpg", // before: /ChefCoocking.png

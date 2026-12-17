@@ -50,6 +50,7 @@ export default function PageHero({ ns, image, focus, aspect = "aspect-[4/3]", ch
                             className={aspect}
                             focus={focus}
                             feather={10}
+                            priority
                         />
                     </FadeIn>
                 )}

@@ -30,6 +30,9 @@ export default function LivingPicture({ active }: { active: number }) {
                                 alt=""
                                 fill
                                 sizes="(max-width: 767px) 92vw, 1px"
+                                // all three ready before they slide in (they wait outside the window,
+                                // where lazy loading would only start them as they arrive)
+                                loading="eager"
                                 className={`object-cover ${ZOOM} ${i === active ? "scale-100" : "scale-[1.1]"}`}
                                 style={{ objectPosition: focus }}
                             />

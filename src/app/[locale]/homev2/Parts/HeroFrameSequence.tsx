@@ -159,6 +159,8 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef,
                 const i = rest.shift();
                 if (i === undefined || disposed) return;
                 const im = images[i];
+                // low priority: the pictures of the page itself (sections below) are served first
+                im.fetchPriority = "low";
                 im.onload = () => {
                     render();
                     loadNext();
