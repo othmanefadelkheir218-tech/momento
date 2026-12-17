@@ -25,7 +25,16 @@ export async function generateMetadata({ params }: Params) {
     const creation = findCreation(slug);
     if (!creation) return {};
     const t = await getTranslations({ locale, namespace: `Sections.creations.products.${creation.key}` });
-    return pageMetadata(params, "creation", { name: t("name"), short: t("short") });
+    const meta = await pageMetadata(params, "creation", { name: t("name"), short: t("short") });
+    // The share picture is the product itself: ./opengraph-image.ts (not the Momento picture).
+    const { title, description } = meta.openGraph ?? {};
+    return {
+        ...meta,
+        openGraph: { title, description },
+        // X / Twitter: the product's name and text too (else the layout's site-wide ones show).
+        // With no picture given here, X uses the og:image, i.e. the product picture.
+        twitter: { card: "summary_large_image" as const, title: meta.title ?? undefined, description: meta.description ?? undefined },
+    };
 }
 
 export default async function CreationPage({ params }: Params) {
