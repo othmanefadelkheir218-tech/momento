@@ -16,7 +16,7 @@ export const isBlurred = (episode: Episode) => !episode.cover && !episode.video;
 
 export const EPISODES: Episode[] = [
     { key: "ep1", image: "/episodes/ep1-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "https://www.instagram.com/reel/Dg5XWythAml/", cover: true },
-    { key: "ep2", image: "/episodes/ep2-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "", cover: true },
+    { key: "ep2", image: "/episodes/ep2-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "https://www.instagram.com/reel/DhDjxEWCjkQ/", cover: true },
     { key: "ep3", image: "/partners_display.png", focus: "50% 45%", video: "" },
     { key: "ep4", image: "/guests_moment.png", focus: "50% 55%", video: "" },
 ];
