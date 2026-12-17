@@ -7,7 +7,7 @@ import TextSplit from "@/components/sections/TextSplit/TextSplit";
 import ClosingPanel from "@/components/sections/ClosingPanel/ClosingPanel";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 import { ROUTES } from "@/Data/routes";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
 // Meet Marcelo & Milo (/marcelo-and-milo).
 
@@ -16,6 +16,7 @@ export const generateMetadata = ({ params }: Params) => pageMetadata(params, "ch
 
 export default async function CharactersPage({ params }: Params) {
     const { locale } = await params;
+    setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: "Sections.characters" });
     return (
         <PageShell>

@@ -26,5 +26,5 @@ export const EPISODES: Episode[] = [
 // Previous pictures (v1), to switch back:
 //   ep1 "/Cozy_Bakery_Kitchen_with_Dessert_Cups.png" (42% 50%)
 //   ep2 "/new_heroImage.jpeg" (46% 55%)
-//   ep3 "/heroSection/frame_000100.jpeg" (30% 60%)
+//   ep3 "/hero-frames/frame_000100.webp" (30% 60%)
 //   ep4 "/momento_product/Tiramisu speculoos 115g/images/Tiramisu speculoos - 1 face avec etiquette.jpg" (50% 55%)

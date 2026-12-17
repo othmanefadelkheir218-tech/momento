@@ -20,16 +20,25 @@ if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
 }
 
-// ── Frames (/public/heroSection/frame_000000.jpeg … frame_000360.jpeg) ──
+// ── Frames (/public/hero-frames/frame_000000.webp … frame_000360.webp) ──
 // Where each frame is drawn (cover + camera zoom / pan) is in heroCamera.ts.
+// WebP q82 copies of the original JPEG frames (same size, look the same): 47 MB instead of 87 MB.
+// The original JPEGs are kept in /archive/heroSection (not served). To switch back, move that
+// folder to /public/heroSection and use `/heroSection/frame_000000.jpeg` (same numbering) below.
 const FRAME_COUNT = 361;
-const frameSrc = (i: number) => `/heroSection/frame_${String(i).padStart(6, "0")}.jpeg`;
+const frameSrc = (i: number) => `/hero-frames/frame_${String(i).padStart(6, "0")}.webp`;
+// Desktop: how many frames download at the same time. Asking for all 361 at once filled the
+// connection, so the rest of the page (product photos, fonts…) waited behind the hero.
+const FRAME_DOWNLOADS_AT_ONCE = 6;
 
 // Tiny (32×18) blurred copy of frame 0, inlined so the hero is never empty while loading.
 const FRAME0_BLUR =
     "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAASACADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwA0RVe3AeTcqlggxtIOOuav20drFfSLJZhpCM72weDnoO/vWXp7SeUywXCBWxglSQTj9KlN1ercggRukMnDZGQPTHauWUtLI9KMNbs1EEM9yXJiYbcrIBg/TbWPqdraz2hkgU71bOeOmPSpEjvo5YvL2Iit8yeuamv7e5g05RK4XJO/K4B9ADUJ67jaVthdDUDTGwB99/5VNd/LNGy8E5yR3oookVEyZZZSTmRz16say3uJ2RkaaQqCcAscCiinEUj/2Q==";
 
-// ── Lighter frames for phones (/public/heroSection-mobile) ──
+// ── Lighter frames for phones (/archive/heroSection-mobile) ──
+// NOT USED right now: phones show one still picture (see `mobileImage` in HomeHero.tsx). The frames
+// were moved out of /public to /archive/heroSection-mobile. To bring the phone video back, move
+// that folder back to /public/heroSection-mobile and remove the `mobileImage` prop.
 // A phone only ever shows a vertical strip of the frame, so phones download a pre-cut copy:
 //  • only that strip: x = 470 → 1590 of the full frame (covers every phone up to a 0.8 width/height
 //    screen, over the whole CAMERA_MOBILE zoom + pan range, see heroCamera.ts),
@@ -144,10 +153,22 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef,
                 im.onload = () => render();
                 images[i] = im;
             }
+            // frame 0 first, then the rest a few at a time (coarse-to-fine order)
             const [, ...rest] = loadOrder(1);
+            const loadNext = () => {
+                const i = rest.shift();
+                if (i === undefined || disposed) return;
+                const im = images[i];
+                im.onload = () => {
+                    render();
+                    loadNext();
+                };
+                im.onerror = () => loadNext();
+                im.src = frameSrc(i);
+            };
             images[0].onload = () => {
                 render();
-                for (const i of rest) images[i].src = frameSrc(i);
+                for (let k = 0; k < FRAME_DOWNLOADS_AT_ONCE; k++) loadNext();
             };
             images[0].src = frameSrc(0);
         };
@@ -384,7 +405,10 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef,
             tween.kill();
             ScrollTrigger.removeEventListener("refreshInit", onRefreshInit);
             ScrollTrigger.removeEventListener("refresh", onRefresh);
-            images.forEach((im) => (im.onload = null));
+            images.forEach((im) => {
+                im.onload = null;
+                im.onerror = null;
+            });
             disposed = true;
             abort.abort();
             dropAllBitmaps();

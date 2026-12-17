@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import PartnerHero from "@/components/sections/Partner/PartnerHero";
@@ -17,7 +18,8 @@ import { PAGE_IMAGES } from "@/Data/pageImages";
 type Params = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: Params) => pageMetadata(params, "partner");
 
-export default function PartnerPage() {
+export default async function PartnerPage({ params }: Params) {
+    setRequestLocale((await params).locale);
     return (
         <PageShell>
             <PartnerHero />

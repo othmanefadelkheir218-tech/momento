@@ -46,7 +46,7 @@ export const CAMERA_DESKTOP: Camera = {
 // (1.8: the top ~44% is cropped). The camera goes straight DOWN onto the Spéculoos cup (no
 // sideways move), stays on the cup while it tips, and only then follows the cream to the left.
 // The pan points are where the view sits at zoom 1; the zoom grows around the centre of the view.
-// NOTE: if this pan range gets wider, regenerate /public/heroSection-mobile (see MOBILE_STRIP).
+// NOTE: if this pan range gets wider, regenerate /archive/heroSection-mobile (unused, see HeroFrameSequence.tsx) (see MOBILE_STRIP).
 export const CAMERA_MOBILE: Camera = {
     ...CAMERA_DESKTOP,
     zoom: 1.8,

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import PageHero from "@/components/sections/PageHero/PageHero";
@@ -11,7 +12,8 @@ import AllergenContact from "@/components/sections/Allergens/AllergenContact";
 type Params = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: Params) => pageMetadata(params, "allergens");
 
-export default function AllergensPage() {
+export default async function AllergensPage({ params }: Params) {
+    setRequestLocale((await params).locale);
     return (
         <PageShell>
             <PageHero ns="Sections.allergens.hero" />

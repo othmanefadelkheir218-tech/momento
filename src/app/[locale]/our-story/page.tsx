@@ -1,4 +1,4 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import MomentoButton from "@/components/ui/MomentoButton";
@@ -16,6 +16,7 @@ export const generateMetadata = ({ params }: Params) => pageMetadata(params, "st
 
 export default async function StoryPage({ params }: Params) {
     const { locale } = await params;
+    setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: "Sections.story" });
     return (
         <PageShell>

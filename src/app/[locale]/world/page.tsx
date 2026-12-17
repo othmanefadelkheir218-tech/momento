@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/lib/pageMetadata";
 import PageShell from "@/components/ui/PageShell";
 import PageHero from "@/components/sections/PageHero/PageHero";
@@ -11,7 +12,8 @@ import { PAGE_IMAGES } from "@/Data/pageImages";
 type Params = { params: Promise<{ locale: string }> };
 export const generateMetadata = ({ params }: Params) => pageMetadata(params, "world");
 
-export default function WorldPage() {
+export default async function WorldPage({ params }: Params) {
+    setRequestLocale((await params).locale);
     return (
         <PageShell>
             <PageHero ns="Sections.world.hero" image={PAGE_IMAGES.worldHero} aspect="aspect-[16/10]" focus="45% 50%" />

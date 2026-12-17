@@ -1,6 +1,6 @@
 import { SHARE_IMAGE } from "@/lib/shareImage";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -82,6 +82,13 @@ const geistMono = Geist_Mono({
 
 
 
+// The 4 languages are known in advance, so the pages can be pre-built once and served straight from
+// Vercel's cache (fast) instead of being rebuilt on every visit. Every page must also call
+// setRequestLocale(locale), or it falls back to reading the request.
+export function generateStaticParams() {
+    return routing.locales.map((locale) => ({ locale }));
+}
+
 export default async function LocaleLayout({
     children,
     params,
@@ -95,6 +102,7 @@ export default async function LocaleLayout({
     if (!routing.locales.includes(locale as "en" | "de" | "fr" | "nl")) {
         notFound();
     }
+    setRequestLocale(locale);
 
     // Providing all messages to the client
     // side is the easiest way to get started
