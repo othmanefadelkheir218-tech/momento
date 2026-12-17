@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { HAIRLINE, NUMBER, number } from "@/components/ui/Hairline";
-import type { Episode } from "@/Data/episodes";
+import { isBlurred, type Episode } from "@/Data/episodes";
 import EpisodeStatus from "../Episodes/EpisodeStatus";
 
-// One episode: number, title and what happens, its picture (blurred until the video exists), and
+// One episode: number, title and what happens, its picture (blurred while it is only a stand-in, see src/Data/episodes.ts), and
 // "Coming soon" or the link to watch it.
 
 type Props = { index: number; episode: Episode; title: string; text: string };
@@ -22,8 +22,8 @@ export default function EpisodeRow({ index, episode, title, text }: Props) {
                     alt=""
                     fill
                     sizes="(max-width: 767px) 90vw, 320px"
-                    className={`object-cover ${episode.video ? "" : "scale-[1.2] blur-[14px]"}`}
-                    style={{ objectPosition: episode.focus }}
+                    className={`object-cover ${isBlurred(episode) ? "scale-[1.2] blur-[14px]" : ""}`}
+                    style={{ objectPosition: episode.focusWide ?? episode.focus }}
                 />
             </div>
             <div className="md:col-span-3 md:text-right">

@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from "@/lib/shareImage";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 
@@ -13,5 +14,5 @@ export async function pageMetadata(
     const t = await getTranslations({ locale, namespace: `Metadata.${key}` });
     const title = t("title", values);
     const description = t("description", values);
-    return { title, description, openGraph: { title, description, images: ["/share.jpg"] } };
+    return { title, description, openGraph: { title, description, images: [SHARE_IMAGE] } };
 }

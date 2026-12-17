@@ -1,14 +1,14 @@
 // ── Email and phone: change them HERE only ──
 // The footer and the Contact page both read them (through CONTACT_DETAILS below).
 // Leave one empty ("") to hide it everywhere.
-export const COMPANY_EMAIL: string = "contact@momento.com" // PLACEHOLDER: put the real address
-export const COMPANY_PHONE: string = "+216 55 55 55 55" // PLACEHOLDER: put the real number
+export const COMPANY_EMAIL: string = "" // hidden on purpose: visitors write through the contact form
+export const COMPANY_PHONE: string = "" // hidden on purpose: visitors write through the contact form
 
 export const COMPANY_ADDRESS = "123 Main St, Anytown, USA"
 export const COMPANY_NAME = "Momento"
 export const COMPANY_INSTAGRAM = "https://www.instagram.com/momento_desserts"
-export const COMPANY_TIKTOK = "https://www.tiktok.com/@momento_desserts" // TO CONFIRM: same name as Instagram, check it is the real Momento TikTok page
-export const COMPANY_FACEBOOK = "https://web.facebook.com/momentodesserts/?_rdc=1&_rdr"
+export const COMPANY_TIKTOK = "https://www.tiktok.com/@momento.desserts"
+export const COMPANY_FACEBOOK = "https://web.facebook.com/momentodesserts/"
 export const COMPANY_TWITTER = "#"
 export const COMPANY_LINKEDIN = "#"
 export const COMPANY_YOUTUBE = "#"

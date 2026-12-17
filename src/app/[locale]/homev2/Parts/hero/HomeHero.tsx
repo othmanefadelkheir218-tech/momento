@@ -15,6 +15,10 @@ if (typeof window !== "undefined") {
 
 const CREAM = "#F7EFE2";
 
+// Phones show this one still picture instead of the frame video (same scroll animation).
+// Set to undefined to bring the frame video back on phones.
+const MOBILE_HERO_IMAGE: string | undefined = "/mobileHeroSection.jpeg";
+
 // ── Hero version switch ──
 //   "v2" → (live) the picture fills the first screen with no text; on scroll it shrinks into a
 //          frame and the title rides down with the frame's top edge (HeroV2Title).
@@ -163,7 +167,7 @@ export default function HomeHero() {
     }, { scope: heroV1CopyRef });
 
     return (
-        <HeroFrameSequence backgroundColor={CREAM} stageRef={heroStageRef}>
+        <HeroFrameSequence backgroundColor={CREAM} stageRef={heroStageRef} mobileImage={MOBILE_HERO_IMAGE}>
             {HERO_VERSION === "v2" ? (
                 <HeroV2Title titleRef={heroV2TitleRef} eyebrow={t("heroEyebrow")} title={t.raw("heroTitle") as string} />
             ) : (

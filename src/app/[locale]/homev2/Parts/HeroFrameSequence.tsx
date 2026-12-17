@@ -46,13 +46,19 @@ type Props = {
     backgroundColor?: string;
     /** Ref to the wrapper around the picture, so the page can animate it (e.g. shrink it into a frame). */
     stageRef?: RefObject<HTMLDivElement | null>;
+    /**
+     * Phones only (< 768px): one still picture instead of the frame video. The scroll (pin + the
+     * page's animations on the stage) stays the same; it simply always shows this one "frame".
+     * Remove the prop to bring the frame video back on phones.
+     */
+    mobileImage?: string;
 };
 
 /**
  * Full-screen hero driven by scroll: the section is 2.5 screens tall (phones: 3.3), the picture
  * stays pinned and plays every frame over the first 1.2 screens of scroll (phones: 2).
  */
-export default function HeroFrameSequence({ children, backgroundColor, stageRef }: Props) {
+export default function HeroFrameSequence({ children, backgroundColor, stageRef, mobileImage }: Props) {
     const sectionRef = useRef<HTMLElement>(null);
     const canvasRef = useRef<HTMLCanvasElement>(null);
     const placeholderRef = useRef<HTMLDivElement>(null);
@@ -123,6 +129,9 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
             return order;
         };
 
+        // Phones with a still picture (mobileImage): no frames to load or draw.
+        const stillOnPhone = () => !!mobileImage && window.innerWidth < 768;
+
         const abort = new AbortController();
         let fullStarted = false;
         const startFull = () => {
@@ -172,6 +181,7 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
         };
 
         const resize = () => {
+            if (stillOnPhone()) return;
             // Phones: 1.5× is enough — a phone shows only a ~500px-wide slice of the frame, enlarged,
             // so more canvas pixels add no detail, only cost.
             const W0 = canvas.clientWidth;
@@ -294,6 +304,7 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
         let scrollProgress = () => state.p;
         const render = () => {
             if (refreshing) return; // see onRefreshInit / onRefresh below
+            if (stillOnPhone()) return;
             const exact = state.p * (FRAME_COUNT - 1);
             const idx = Math.round(exact);
             const tgt = Math.round(scrollProgress() * (FRAME_COUNT - 1));
@@ -378,10 +389,15 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
             abort.abort();
             dropAllBitmaps();
         };
-    }, []);
+    }, [mobileImage]);
 
     return (
-        <section ref={sectionRef} className="relative h-[330vh] md:h-[250vh] w-full" style={{ backgroundColor }}>
+        <section
+            ref={sectionRef}
+            // phones with a still picture: one screen tall (nothing to play while pinned)
+            className={`relative ${mobileImage ? "mb-16 h-[100svh] md:mb-0" : "h-[330vh]"} md:h-[250vh] w-full`}
+            style={{ backgroundColor }}
+        >
             <div className="sticky top-0 h-[100svh] w-full overflow-hidden">
                 {/* The "stage" holds the picture. The page can animate it (scale / clip / radius)
                     through `stageRef` without touching the canvas drawing. */}
@@ -394,7 +410,11 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
                         paint — so the switch blur → frame 0 → canvas never moves or resizes the picture.
                         (Before, they used plain object-cover on the untrimmed frame: the canvas then
                         drew it ~1.2% bigger and shifted, and the picture visibly "settled" on reload.) */}
-                    <div ref={placeholderRef} aria-hidden className="absolute inset-0 overflow-hidden [container-type:size]">
+                    <div
+                        ref={placeholderRef}
+                        aria-hidden
+                        className={`absolute inset-0 overflow-hidden [container-type:size] ${mobileImage ? "hidden md:block" : ""}`}
+                    >
                         <div
                             className="hv2-frame0 absolute"
                             // 1) instant: tiny blurred preview of frame 0 (no download needed)
@@ -419,7 +439,34 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef 
                         `}</style>
                     </div>
                     {/* 3) the scroll-driven canvas on top — no fade, so there's no visible switch */}
-                    <canvas ref={canvasRef} aria-hidden className="absolute inset-0 h-full w-full" />
+                    <canvas
+                        ref={canvasRef}
+                        aria-hidden
+                        className={`absolute inset-0 h-full w-full ${mobileImage ? "hidden md:block" : ""}`}
+                    />
+                    {/* Phones only: the still picture (mobileImage) in place of the frames */}
+                    {mobileImage && (
+                        <>
+                        <NextImage
+                            src={mobileImage}
+                            alt=""
+                            aria-hidden
+                            fill
+                            priority
+                            sizes="(max-width: 767px) 100vw, 1px"
+                            className="object-cover md:hidden"
+                        />
+                        {/* soft cream fades at the top (under the header) and the bottom, so the
+                            picture melts into the page instead of ending on a hard edge */}
+                        <div
+                            aria-hidden
+                            className="pointer-events-none absolute inset-0 md:hidden"
+                            style={{
+                                background: `linear-gradient(to bottom, ${backgroundColor ?? "#F7EFE2"} 12%, ${backgroundColor ?? "#F7EFE2"}00 30%, ${backgroundColor ?? "#F7EFE2"}00 78%, ${backgroundColor ?? "#F7EFE2"} 100%)`,
+                            }}
+                        />
+                        </>
+                    )}
                     {/* Phones only: cream cover over the top of the picture, fading out between the
                         --ts and --te vars the page animates (0% / 0% = invisible). Used instead of a
                         mask + clip-path, which phones mis-place while scrolling. */}

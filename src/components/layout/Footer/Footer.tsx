@@ -21,6 +21,12 @@ const NAV = [
     { href: ROUTES.contact, key: "contact" },
 ] as const;
 
+// the "Contact" column when no phone / email is shown: the two ways to write to us
+const CONTACT_FALLBACK = [
+    { href: ROUTES.contact, key: "contact" },
+    { href: ROUTES.partner, key: "partner" },
+] as const;
+
 // the small line of legal pages at the very bottom
 const LEGAL = [
     { href: ROUTES.privacy, key: "privacy" },
@@ -58,13 +64,16 @@ export default function Footer() {
                         </p>
                     </div>
 
-                    {/* phone and email: src/Data/socialmedia.ts */}
+                    {/* phone and email: src/Data/socialmedia.ts. While both are empty (hidden on purpose),
+                        this column points to the contact form and the "become a partner" page instead. */}
                     <div>
                         <p className={LABEL}>{t("contact")}</p>
                         <div className={LIST}>
-                            {CONTACT_DETAILS.map((d) => (
-                                <FooterLink key={d.key} href={d.href} label={d.value} className={d.key === "email" ? "decoration-white/40" : ""} />
-                            ))}
+                            {CONTACT_DETAILS.length > 0
+                                ? CONTACT_DETAILS.map((d) => (
+                                      <FooterLink key={d.key} href={d.href} label={d.value} className={d.key === "email" ? "decoration-white/40" : ""} />
+                                  ))
+                                : CONTACT_FALLBACK.map((item) => <FooterLink key={item.href} href={item.href} label={nav(item.key)} />)}
                         </div>
                     </div>
 

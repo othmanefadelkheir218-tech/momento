@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from "@/lib/shareImage";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -47,9 +48,7 @@ export async function generateMetadata({
             siteName: "Momento",
             images: [
                 {
-                    url: "/share.jpg",
-                    width: 4168,
-                    height: 1405,
+                    ...SHARE_IMAGE,
                     alt: t("title"),
                 },
             ],
@@ -58,20 +57,16 @@ export async function generateMetadata({
             card: "summary_large_image",
             title: t("title"),
             description: t("description"),
-            images: ["/share.jpg"],
+            images: [SHARE_IMAGE.url],
         },
         manifest: "/meta/site.webmanifest",
         icons: {
             icon: [
                 { url: "/favicon.ico", sizes: "any" },
-                { url: "/meta/favicon.svg", type: "image/svg+xml" },
                 { url: "/meta/favicon-32x32.png", sizes: "32x32", type: "image/png" },
                 { url: "/meta/favicon-16x16.png", sizes: "16x16", type: "image/png" },
             ],
             apple: [{ url: "/meta/apple-touch-icon.png", sizes: "180x180" }],
-            other: [
-                { rel: "mask-icon", url: "/meta/safari-pinned-tab.svg", color: "#751B32" },
-            ],
         },
     };
 }

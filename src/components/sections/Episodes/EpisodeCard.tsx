@@ -1,10 +1,10 @@
 import Image from "next/image";
-import type { Episode } from "@/Data/episodes";
+import { isBlurred, type Episode } from "@/Data/episodes";
 import EpisodeStatus from "./EpisodeStatus";
 
 // One episode: a clean portrait picture (nothing printed on it), then "Épisode 01" and its title
 // underneath, like a page of a storybook. Desktop: the picture drifts inside its frame while scrolling.
-// No video yet: the picture is blurred (it only holds the place) and "Coming soon" shows under the title.
+// A stand-in picture (no cover, no video yet) is blurred; "Coming soon" shows under the title until the video exists.
 
 type Props = { episode: Episode; label: string; title: string; className?: string };
 
@@ -19,7 +19,7 @@ export default function EpisodeCard({ episode, label, title, className = "" }: P
                         alt=""
                         fill
                         sizes="(max-width: 767px) 46vw, 280px"
-                        className={`object-cover ${episode.video ? "transition-transform duration-1200 ease-out group-hover:scale-[1.04]" : "scale-[1.2] blur-[14px]"}`}
+                        className={`object-cover ${isBlurred(episode) ? "scale-[1.2] blur-[14px]" : "transition-transform duration-1200 ease-out group-hover:scale-[1.04]"}`}
                         style={{ objectPosition: episode.focus }}
                     />
                 </div>

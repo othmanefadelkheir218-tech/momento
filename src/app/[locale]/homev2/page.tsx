@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from "@/lib/shareImage";
 import { getTranslations } from "next-intl/server";
 import HomeV2Content from "./Parts/HomeV2Content";
 
@@ -11,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         openGraph: {
             title: t("title"),
             description: t("description"),
-            images: ["/share.jpg"],
+            images: [SHARE_IMAGE],
         },
     };
 }

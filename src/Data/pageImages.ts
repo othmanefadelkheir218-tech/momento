@@ -24,11 +24,14 @@ export const PAGE_IMAGES = {
     partnerWhy: "/partners_display.png",
     partnerDelivery: "/The_delivery.png",
 
+    // Home page, "Become a Momento partner" section (FindUs / PartnerPicture)
+    partnerPiping: "/pages/partner-piping.jpg", // before: /ChefCoocking.png
+
     // Our Creations (/creations)
     whyPot: "/sections/why-momento/layers-pots.jpg",
 
     // Contact (/contact)
-    contact: "/pages/contact-letter.jpg", // before: /sections/why-momento/homemade-marcelo.jpg
+    contact: "/pages/contact-call.jpg", // before: /pages/contact-letter.jpg
 
     // 404
     notFound: "/pages/404-confused.jpg", // before: /Milo_and_Marcelo_Whipped_Kitchen_Adventure.png

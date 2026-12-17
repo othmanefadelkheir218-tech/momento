@@ -4,7 +4,7 @@ import SoftImage from "@/components/ui/SoftImage";
 import { CONTACT_DETAILS, SOCIAL_LINKS } from "@/Data/socialmedia";
 import { PAGE_IMAGES } from "@/Data/pageImages";
 
-// Beside the contact form: a picture of Marcelo and Milo reading a letter, the email and phone, and the social
+// Beside the contact form: a picture of Marcelo on the phone while Milo takes notes, the email and phone, and the social
 // links. Social links that don't exist yet ("#") are not shown, nor an email or phone left
 // empty. All of them are set in src/Data/socialmedia.ts.
 
