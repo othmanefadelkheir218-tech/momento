@@ -8,13 +8,13 @@ import ProductFacts from "@/components/sections/Product/ProductFacts";
 import ProductInside from "@/components/sections/Product/ProductInside";
 import ProductQuote from "@/components/sections/Product/ProductQuote";
 import RelatedCreations from "@/components/sections/Product/RelatedCreations";
-import { CREATIONS, findCreation } from "@/Data/creations";
+import { findCreation } from "@/Data/creations";
 
 // One creation (/creations/<slug>).
+// Rendered on demand like every other page: the layout reads the request (locale, headers),
+// so pre-building it as a static page made it crash in production (DYNAMIC_SERVER_USAGE).
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
-
-export const generateStaticParams = () => CREATIONS.map((c) => ({ slug: c.slug }));
 
 export async function generateMetadata({ params }: Params) {
     const { locale, slug } = await params;
