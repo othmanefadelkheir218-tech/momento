@@ -13,7 +13,6 @@ import "../globals.css";
 import Footer from "@/components/layout/Footer/Footer";
 import ScrollToTopFloating from "@/components/ui/ScrollToTopFloating";
 import type { Metadata } from "next";
-import { COMING_SOON } from "@/lib/comingSoon";
 
 export async function generateMetadata({
     params,
@@ -111,9 +110,6 @@ export default async function LocaleLayout({
                     <style>{`[data-fade]{visibility:visible!important}`}</style>
                 </noscript>
                 <NextIntlClientProvider messages={messages}>
-                    {COMING_SOON ? (
-                        <main className="min-h-screen">{children}</main>
-                    ) : (
                     <SmoothScroll>
                         <ThemeProvider
                             attribute="class"
@@ -133,7 +129,6 @@ export default async function LocaleLayout({
                             <ScrollToTopFloating />
                         </ThemeProvider>
                     </SmoothScroll>
-                    )}
                 </NextIntlClientProvider>
                 <Analytics />
             </body>

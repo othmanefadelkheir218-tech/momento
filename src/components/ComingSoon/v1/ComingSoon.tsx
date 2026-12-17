@@ -1,3 +1,9 @@
+// ── DRAFT (not used) ── the old "Coming soon" page, taken off the site on 2026-12-17.
+// Nothing imports it. Its texts are still in the messages files (ComingSoon.*).
+// To bring it back: in src/app/[locale]/page.tsx return <ComingSoon locale={locale} /> instead of
+// <HomeV2Content />; in src/app/[locale]/layout.tsx show only <main>{children}</main> (no header /
+// footer); and in src/middleware.ts redirect every other page to "/{locale}" (see git history
+// before that date: it was switched on by NEXT_PUBLIC_APP_MODE=prod).
 import { getTranslations } from "next-intl/server";
 import { Playfair_Display, Jost } from "next/font/google";
 import Image, { getImageProps } from "next/image";

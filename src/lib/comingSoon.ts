@@ -1,13 +1,8 @@
-// Site mode, controlled by NEXT_PUBLIC_APP_MODE:
-//   "prod" (default) → "Coming soon" mode: every route redirects to the
-//                       localized home page, which shows the ComingSoon screen.
-//   "dev"            → the full site with all pages.
-// No pages are deleted — switching to "dev" brings everything back.
-export const APP_MODE = process.env.NEXT_PUBLIC_APP_MODE === "dev" ? "dev" : "prod";
+// The "Coming soon" page was taken off the site on 2026-12-17: the full site always shows
+// (NEXT_PUBLIC_APP_MODE no longer changes anything). The page is kept as a draft in
+// src/components/ComingSoon/v1/ComingSoon.tsx, with how to bring it back.
 
-export const COMING_SOON = APP_MODE === "prod";
-
-// ── Rebuild mode (only applies when the full site is on, i.e. not "coming soon") ──
+// ── Rebuild mode ──
 // The old pages were removed; only the rebuilt pages exist.
 // The new home (built in /homev2) is shown as the official home at "/{locale}".
 // Only the routes listed in REBUILD_PAGES stay reachable ("" = the home); everything else
