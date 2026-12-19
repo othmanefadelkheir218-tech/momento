@@ -1415,6 +1415,14 @@
       "creations": "Voir Nos Créations",
       "line": "Chaque moment a sa douceur, même celui-ci.",
       "imageAlt": "Marcelo fouillant un placard avec une lampe de poche tandis que Milo cache un pot vide derrière son dos"
+    },
+    "errorPage": {
+      "eyebrow": "Une petite pause",
+      "title": "Un petit <accent>contretemps</accent> en cuisine",
+      "text": "Cette page n’est pas sortie comme prévu. Tout le reste est prêt et vous attend.",
+      "home": "Retour à l'Accueil",
+      "creations": "Voir Nos Créations",
+      "line": "Une douceur n’est jamais bien loin."
     }
   },
   "SiteFooter": {

@@ -1415,6 +1415,14 @@
       "creations": "See Our Creations",
       "line": "Every moment has its sweetness, even this one.",
       "imageAlt": "Marcelo searching a cupboard with a torch while Milo hides an empty pot behind his back"
+    },
+    "errorPage": {
+      "eyebrow": "A small pause",
+      "title": "A little <accent>hiccup</accent> in the kitchen",
+      "text": "This page did not come out quite as planned. Everything else is ready and waiting for you.",
+      "home": "Back to Home",
+      "creations": "See Our Creations",
+      "line": "Something sweet is never far away."
     }
   },
   "SiteFooter": {

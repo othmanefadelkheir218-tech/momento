@@ -1415,6 +1415,14 @@
       "creations": "Unsere Kreationen ansehen",
       "line": "Jeder Moment hat seine Süße, sogar dieser.",
       "imageAlt": "Marcelo durchsucht einen Schrank mit einer Taschenlampe, während Milo einen leeren Becher hinter seinem Rücken versteckt"
+    },
+    "errorPage": {
+      "eyebrow": "Eine kleine Pause",
+      "title": "Ein kleines <accent>Missgeschick</accent> in der Küche",
+      "text": "Diese Seite ist nicht ganz wie geplant gelungen. Alles andere ist bereit und wartet auf Sie.",
+      "home": "Zur Startseite",
+      "creations": "Unsere Kreationen ansehen",
+      "line": "Etwas Süßes ist nie weit entfernt."
     }
   },
   "SiteFooter": {

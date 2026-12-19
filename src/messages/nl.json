@@ -1415,6 +1415,14 @@
       "creations": "Bekijk onze creaties",
       "line": "Elk moment heeft zijn zoetheid, zelfs dit.",
       "imageAlt": "Marcelo doorzoekt een kast met een zaklamp terwijl Milo een leeg potje achter zijn rug verstopt"
+    },
+    "errorPage": {
+      "eyebrow": "Even een pauze",
+      "title": "Een klein <accent>ongelukje</accent> in de keuken",
+      "text": "Deze pagina is niet helemaal gelukt. Al de rest staat klaar en wacht op u.",
+      "home": "Terug naar de startpagina",
+      "creations": "Bekijk onze creaties",
+      "line": "Iets zoets is nooit ver weg."
     }
   },
   "SiteFooter": {
