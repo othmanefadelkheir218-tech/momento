@@ -1,16 +1,16 @@
 // ── Hero camera: where each frame of the hero video is drawn on the canvas ──
 //
-// The frames are drawn like `object-fit: cover`, plus a "camera" that zooms in and pans while
-// the video plays, so the chefs' faces (frames 31 → ~213) stay out of the picture.
-// Frame numbers are the file numbers (frame_000031.jpeg = frame 31).
+// The frames are drawn like `object-fit: cover`, plus an optional "camera" that zooms in and pans
+// while the video plays. Which frames (size, camera move) is set in heroFrames/index.ts.
+// Frame numbers are the file numbers (frame_000031.webp = frame 31).
+import { HERO_FRAMES, type Camera } from "./heroFrames";
 
 // ── Source frames ──
-export const SRC_W = 1928;
-export const SRC_H = 1072;
-// The frames have a dark strip ~40px wide on their right edge that looks like a border once the
-// picture is framed. It is never drawn.
-export const TRIM_RIGHT_PX = 44;
-/** Usable width of a frame (without the dark right strip). */
+export const SRC_W = HERO_FRAMES.width;
+export const SRC_H = HERO_FRAMES.height;
+/** Pixels never drawn on the right edge (see heroFrames). */
+export const TRIM_RIGHT_PX = HERO_FRAMES.trimRight;
+/** Usable width of a frame (without the trimmed right strip). */
 export const FULL_W = SRC_W - TRIM_RIGHT_PX;
 
 // ── Resting framing (no camera move) ──
@@ -20,35 +20,21 @@ export const FOCUS_X_DESKTOP = 0.5;
 export const FOCUS_X_MOBILE = 0.6;
 export const FOCUS_Y = 0.5;
 
-type Camera = {
-    inStart: number; // zoom-in starts at this frame…
-    inEnd: number; // …and is complete here
-    outStart: number; // zoom-out starts at this frame…
-    outEnd: number; // …and is back to the full scene here
-    zoom: number; // how far in (1 = no zoom)
-    focusX: number; // horizontal focus while zoomed (when there is no panX)
-    focusY: number; // vertical focus while zoomed (1 = the bottom of the frame: the counter)
-    /** Phones: [frame, focusX] points the camera pans through (replaces focusX). */
-    panX?: [number, number][];
-};
-
-export const CAMERA_DESKTOP: Camera = {
-    inStart: 0, // start right away, so the move is long and gentle
-    inEnd: 31, // fully zoomed by the first face frame
-    outStart: 200,
-    outEnd: 265, // the video's own camera has moved down by now
-    zoom: 1.6, // the top ~37% of the frame is off screen
-    focusX: 0.6, // the tipping Spéculoos cup stays in the centre
-    focusY: 1,
-};
+export const CAMERA_DESKTOP: Camera = HERO_FRAMES.cameraDesktop;
 
 // Phones show the full frame height, so they need more zoom to push the faces off the top
 // (1.8: the top ~44% is cropped). The camera goes straight DOWN onto the Spéculoos cup (no
 // sideways move), stays on the cup while it tips, and only then follows the cream to the left.
 // The pan points are where the view sits at zoom 1; the zoom grows around the centre of the view.
 // NOTE: if this pan range gets wider, regenerate /archive/heroSection-mobile (unused, see HeroFrameSequence.tsx) (see MOBILE_STRIP).
+// Made for the v1 frames (heroFrames/v1Frames.ts). Not used right now: phones show a still picture.
 export const CAMERA_MOBILE: Camera = {
-    ...CAMERA_DESKTOP,
+    inStart: 0,
+    inEnd: 31,
+    outStart: 200,
+    outEnd: 265,
+    focusX: 0.6,
+    focusY: 1,
     zoom: 1.8,
     panX: [
         [0, 0.68], // straight down onto the Spéculoos cup…

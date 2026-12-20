@@ -15,25 +15,22 @@ import {
     SRC_W,
     placeFrame,
 } from "./heroCamera";
+import { HERO_FRAMES, heroFrameSrc } from "./heroFrames";
 
 if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
 }
 
-// ── Frames (/public/hero-frames/frame_000000.webp … frame_000360.webp) ──
+// ── Frames: which ones (folder, count, size, blurred preview) is set in heroFrames/index.ts ──
 // Where each frame is drawn (cover + camera zoom / pan) is in heroCamera.ts.
-// WebP q82 copies of the original JPEG frames (same size, look the same): 47 MB instead of 87 MB.
-// The original JPEGs are kept in /archive/heroSection (not served). To switch back, move that
-// folder to /public/heroSection and use `/heroSection/frame_000000.jpeg` (same numbering) below.
-const FRAME_COUNT = 361;
-const frameSrc = (i: number) => `/hero-frames/frame_${String(i).padStart(6, "0")}.webp`;
+const FRAME_COUNT = HERO_FRAMES.count;
+const frameSrc = heroFrameSrc;
 // Desktop: how many frames download at the same time. Asking for all 361 at once filled the
 // connection, so the rest of the page (product photos, fonts…) waited behind the hero.
 const FRAME_DOWNLOADS_AT_ONCE = 6;
 
-// Tiny (32×18) blurred copy of frame 0, inlined so the hero is never empty while loading.
-const FRAME0_BLUR =
-    "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAASACADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwA0RVe3AeTcqlggxtIOOuav20drFfSLJZhpCM72weDnoO/vWXp7SeUywXCBWxglSQTj9KlN1ercggRukMnDZGQPTHauWUtLI9KMNbs1EEM9yXJiYbcrIBg/TbWPqdraz2hkgU71bOeOmPSpEjvo5YvL2Iit8yeuamv7e5g05RK4XJO/K4B9ADUJ67jaVthdDUDTGwB99/5VNd/LNGy8E5yR3oookVEyZZZSTmRz16say3uJ2RkaaQqCcAscCiinEUj/2Q==";
+// Tiny blurred copy of frame 0, inlined so the hero is never empty while loading.
+const FRAME0_BLUR = HERO_FRAMES.blur;
 
 // ── Lighter frames for phones (/archive/heroSection-mobile) ──
 // NOT USED right now: phones show one still picture (see `mobileImage` in HomeHero.tsx). The frames
@@ -45,6 +42,7 @@ const FRAME0_BLUR =
 //  • scaled to 80% (896×858), JPEG q74,
 //  • every 2nd frame only (frame_000000, 000002, …, 000360) — still ~4px of scroll per frame.
 // 15 MB instead of 87 MB, and ~4× less to decode. Generated with PIL from /public/heroSection.
+// They are cut from the v1 frames: only valid with HERO_FRAMES_VERSION = "v1" (heroFrames/index.ts).
 const MOBILE_STRIP = { x: 470, w: 1120 };
 const MOBILE_STEP = 2;
 const mobileFrameSrc = (i: number) => `/heroSection-mobile/frame_${String(i).padStart(6, "0")}.jpg`;
