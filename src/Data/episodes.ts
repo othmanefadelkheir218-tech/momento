@@ -17,14 +17,14 @@ export const isBlurred = (episode: Episode) => !episode.cover && !episode.video;
 export const EPISODES: Episode[] = [
     { key: "ep1", image: "/episodes/ep1-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "https://www.instagram.com/reel/Dg5XWythAml/", cover: true },
     { key: "ep2", image: "/episodes/ep2-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "https://www.instagram.com/reel/DhDjxEWCjkQ/", cover: true },
-    { key: "ep3", image: "/partners_display.jpg", focus: "50% 45%", video: "" },
+    { key: "ep3", image: "/episodes/ep3-cover.jpg", focus: "50% 50%", focusWide: "50% 44.5%", video: "https://www.instagram.com/reel/DhN9t2xBrnN/", cover: true },
     { key: "ep4", image: "/guests_moment.jpg", focus: "50% 55%", video: "" },
 ];
 
-// ep3 / ep4: light JPG copies of partners_display.png / guests_moment.png (same pictures, 2 MB each).
-// ep2-cover.jpg was made lighter (900px wide); the original is in /archive/episodes/.
-// Pictures before the official covers (ep1, ep2), to switch back:
-//   ep1 "/The_delivery.png" (50% 40%) · ep2 "/handshake.png" (50% 45%)
+// ep4 (and ep3 before its cover): light JPG copies of partners_display.png / guests_moment.png (same pictures, 2 MB each).
+// ep2-cover.jpg and ep3-cover.jpg were made lighter (900px wide); the originals are in /archive/episodes/.
+// Pictures before the official covers (ep1, ep2, ep3), to switch back:
+//   ep1 "/The_delivery.png" (50% 40%) · ep2 "/handshake.png" (50% 45%) · ep3 "/partners_display.jpg" (50% 45%)
 // Previous pictures (v1), to switch back:
 //   ep1 "/Cozy_Bakery_Kitchen_with_Dessert_Cups.png" (42% 50%)
 //   ep2 "/new_heroImage.jpeg" (46% 55%)

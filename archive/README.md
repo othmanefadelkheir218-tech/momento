@@ -10,3 +10,5 @@ Old files kept on purpose, so a change can be undone. Nothing in this folder is 
 - `heroSection-mobile/`: the pre-cut phone frames. Unused since phones show one still picture.
 - `episodes/ep2-cover.jpg`: the original episode 2 cover (1080x1920, 693 KB). The site now uses a lighter
   copy (900px wide, ~105 KB) at `public/episodes/ep2-cover.jpg`. To switch back, copy this file there.
+- `episodes/ep3-cover.jpg`: the original episode 3 cover (1080x1920, 729 KB). The site uses a lighter copy
+  (900px wide, ~170 KB) at `public/episodes/ep3-cover.jpg`. To switch back, copy this file there.

@@ -1,4 +1,7 @@
-// ── Hero frames v2 (live on desktop: the chefs, the Spéculoos cup, the cream pours and swirls) ──
+// ── Hero frames v2 (previous video: the chefs, the Spéculoos cup, the cream pours and swirls) ──
+// Not live. Its WebP files in /public/hero-frames-v2 were deleted (2026-12-21); to switch back, recreate
+// them from /archive/hero_frames_2 (WebP q88, frame_000000 = ezgif-frame-001), then set
+// HERO_FRAMES_VERSION = "v2" in ./index.ts.
 // Files: /public/hero-frames-v2/frame_000000.webp … frame_000240.webp
 // WebP q88 copies of /archive/hero_frames_2/ezgif-frame-001.jpg … 241.jpg (same pixels, 14 MB instead
 // of 42 MB). File frame_000000 = ezgif-frame-001.
