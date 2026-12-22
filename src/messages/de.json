@@ -1034,6 +1034,7 @@
         "required": "Bitte füllen Sie dieses Feld aus.",
         "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
         "consentRequired": "Bitte stimmen Sie zu, damit wir Ihnen antworten können.",
+        "missing": "Einige Felder sind noch auszufüllen oder zu korrigieren: Sie sind oben markiert.",
         "sending": "Wird gesendet…",
         "error": "Etwas ist schiefgelaufen, Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es gleich noch einmal.",
         "again": "Weitere Nachricht senden"
@@ -1152,6 +1153,7 @@
         "required": "Bitte füllen Sie dieses Feld aus.",
         "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
         "consentRequired": "Bitte stimmen Sie zu, damit wir Ihnen antworten können.",
+        "missing": "Einige Felder sind noch auszufüllen oder zu korrigieren: Sie sind oben markiert.",
         "sending": "Wird gesendet…",
         "error": "Etwas ist schiefgelaufen, Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es gleich noch einmal.",
         "again": "Weitere Nachricht senden",

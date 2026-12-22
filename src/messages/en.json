@@ -1034,6 +1034,7 @@
         "required": "Please fill in this field.",
         "invalidEmail": "Please enter a valid email address.",
         "consentRequired": "Please accept so we can answer you.",
+        "missing": "A few fields still need your attention: they are marked above.",
         "sending": "Sending…",
         "error": "Something went wrong and your message was not sent. Please try again in a moment.",
         "again": "Send another message"
@@ -1152,6 +1153,7 @@
         "required": "Please fill in this field.",
         "invalidEmail": "Please enter a valid email address.",
         "consentRequired": "Please accept so we can answer you.",
+        "missing": "A few fields still need your attention: they are marked above.",
         "sending": "Sending…",
         "error": "Something went wrong and your message was not sent. Please try again in a moment.",
         "again": "Send another message",

@@ -13,7 +13,8 @@ import { usePathname } from "@/i18n/navigation";
 //
 // It draws in the empty space the footer's top margin leaves (same heights: h-24 sm:h-32 lg:h-44),
 // so the wobble never covers the section above. Fill = burgundy (the footer surface), rim = a thin
-// cream-dark line.
+// cream-dark line. The band reaches 2px into the footer: drawn edge to edge, the two left a thin
+// light seam on some screens / zoom levels (rounding).
 // With prefers-reduced-motion the edge is simply flat.
 
 // Filled shape + the same top edge as an open line (for the rim). Same commands in the same order,
@@ -107,7 +108,7 @@ export default function FooterBounce() {
         <div
             ref={bandRef}
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-full h-24 sm:h-32 lg:h-44 text-burgundy"
+            className="pointer-events-none absolute inset-x-0 bottom-[calc(100%-2px)] h-24 sm:h-32 lg:h-44 text-burgundy"
         >
             {/* "none" stretches the shape to any screen width; the stroke stays 1.5px thanks to non-scaling-stroke */}
             <svg viewBox="0 0 2278 683" preserveAspectRatio="none" className="block h-full w-full overflow-visible">

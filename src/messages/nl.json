@@ -1034,6 +1034,7 @@
         "required": "Vul dit veld in.",
         "invalidEmail": "Voer een geldig e-mailadres in.",
         "consentRequired": "Ga akkoord zodat we u kunnen antwoorden.",
+        "missing": "Enkele velden moeten nog worden ingevuld of verbeterd: ze staan hierboven aangeduid.",
         "sending": "Bezig met verzenden…",
         "error": "Er ging iets mis en uw bericht is niet verzonden. Probeer het zo meteen opnieuw.",
         "again": "Nog een bericht versturen"
@@ -1152,6 +1153,7 @@
         "required": "Vul dit veld in.",
         "invalidEmail": "Voer een geldig e-mailadres in.",
         "consentRequired": "Ga akkoord zodat we u kunnen antwoorden.",
+        "missing": "Enkele velden moeten nog worden ingevuld of verbeterd: ze staan hierboven aangeduid.",
         "sending": "Bezig met verzenden…",
         "error": "Er ging iets mis en uw bericht is niet verzonden. Probeer het zo meteen opnieuw.",
         "again": "Nog een bericht versturen",

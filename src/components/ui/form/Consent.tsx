@@ -10,12 +10,13 @@ import { ROUTES } from "@/Data/routes";
 export default function Consent({ ns, error }: { ns: string; error?: string }) {
     const t = useTranslations(ns);
     return (
-        <div>
+        <div data-invalid={error ? "" : undefined}>
             <label className="flex items-start gap-3 font-body text-[14px] leading-relaxed text-chocolate/85">
                 <input
                     type="checkbox"
                     name="consent"
                     required
+                    aria-invalid={Boolean(error)}
                     className="mt-1 h-4 w-4 shrink-0 accent-burgundy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-caramel"
                 />
                 <span>
@@ -28,7 +29,7 @@ export default function Consent({ ns, error }: { ns: string; error?: string }) {
                     })}
                 </span>
             </label>
-            {error && <p className="mt-2 font-body text-[13px] text-burgundy">{error}</p>}
+            {error && <p className="mt-2 font-body text-[13px] font-medium text-burgundy">{error}</p>}
         </div>
     );
 }

@@ -39,7 +39,7 @@ export default function ClientForm() {
     };
 
     return (
-        <FormShell ns={NS} state={state} onSubmit={submit} onAgain={reset} consentError={errors.consent}>
+        <FormShell ns={NS} state={state} onSubmit={submit} onAgain={reset} errors={errors}>
             <Choices
                 name="type"
                 label={t("fields.type")}

@@ -47,7 +47,7 @@ export default function FranchiseForm() {
     };
 
     return (
-        <FormShell ns={NS} state={state} onSubmit={submit} onAgain={reset} consentError={errors.consent}>
+        <FormShell ns={NS} state={state} onSubmit={submit} onAgain={reset} errors={errors}>
             <div className="grid gap-9 sm:grid-cols-2 sm:gap-x-8">
                 <Field name="name" label={t("fields.name")} required error={errors.name} autoComplete="name" className="sm:col-span-2" />
                 <Field name="email" type="email" label={t("fields.email")} required error={errors.email} autoComplete="email" />

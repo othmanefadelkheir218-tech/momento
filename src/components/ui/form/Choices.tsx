@@ -5,6 +5,7 @@ import { LABEL } from "../Hairline";
 
 // A choice among a few options (business type, subject, contact method): a row of small outlined
 // buttons, the chosen one filled in burgundy. Works like radio buttons (keyboard + screen readers).
+// With an error, the outlines turn solid burgundy and the message shows under them (data-invalid).
 
 type Props = {
     name: string;
@@ -18,7 +19,7 @@ type Props = {
 
 export default function Choices({ name, label, options, value, onChange, error, className = "" }: Props) {
     return (
-        <fieldset className={className}>
+        <fieldset className={className} data-invalid={error ? "" : undefined} aria-describedby={error ? `${name}-error` : undefined}>
             <legend className={LABEL}>
                 {label}
                 <span aria-hidden> *</span>
@@ -30,7 +31,7 @@ export default function Choices({ name, label, options, value, onChange, error, 
                         <label
                             key={option.value}
                             className={`cursor-pointer rounded-2xl border px-4 py-2.5 leading-none ${NAV_TEXT} transition-colors duration-300 has-focus-visible:outline-2 has-focus-visible:outline-offset-[3px] has-focus-visible:outline-caramel ${
-                                checked ? "border-burgundy bg-burgundy text-cream" : "border-burgundy/30 text-burgundy hover:border-burgundy"
+                                checked ? "border-burgundy bg-burgundy text-cream" : `${error ? "border-burgundy" : "border-burgundy/30"} text-burgundy hover:border-burgundy`
                             }`}
                         >
                             <input
@@ -46,7 +47,11 @@ export default function Choices({ name, label, options, value, onChange, error, 
                     );
                 })}
             </div>
-            {error && <p className="mt-2 font-body text-[13px] text-burgundy">{error}</p>}
+            {error && (
+                <p id={`${name}-error`} className="mt-2 font-body text-[13px] font-medium text-burgundy">
+                    {error}
+                </p>
+            )}
         </fieldset>
     );
 }

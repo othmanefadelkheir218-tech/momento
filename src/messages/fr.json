@@ -1034,6 +1034,7 @@
         "required": "Veuillez remplir ce champ.",
         "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
         "consentRequired": "Veuillez accepter pour que nous puissions vous répondre.",
+        "missing": "Certains champs sont encore à compléter ou à corriger : ils sont indiqués plus haut.",
         "sending": "Envoi…",
         "error": "Quelque chose s'est mal passé et votre message n'a pas été envoyé. Veuillez réessayer dans un moment.",
         "again": "Envoyer un autre message"
@@ -1152,6 +1153,7 @@
         "required": "Veuillez remplir ce champ.",
         "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
         "consentRequired": "Veuillez accepter pour que nous puissions vous répondre.",
+        "missing": "Certains champs sont encore à compléter ou à corriger : ils sont indiqués plus haut.",
         "sending": "Envoi…",
         "error": "Quelque chose s'est mal passé et votre message n'a pas été envoyé. Veuillez réessayer dans un moment.",
         "again": "Envoyer un autre message",
