@@ -16,6 +16,7 @@ import {
     placeFrame,
 } from "./heroCamera";
 import { HERO_FRAMES, heroFrameSrc } from "./heroFrames";
+import { createFrameQueue } from "./heroFrames/frameQueue";
 
 if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
@@ -151,10 +152,12 @@ export default function HeroFrameSequence({ children, backgroundColor, stageRef,
                 im.onload = () => render();
                 images[i] = im;
             }
-            // frame 0 first, then the rest a few at a time (coarse-to-fine order)
-            const [, ...rest] = loadOrder(1);
+            // frame 0 first, then a few at a time: every 16th and 8th frame, then the frames just ahead
+            // of the scroll, then the rest coarse-to-fine (see heroFrames/frameQueue.ts)
+            const queue = createFrameQueue(loadOrder(1), FRAME_COUNT, loadOrder(8).length);
+            queue.take(0);
             const loadNext = () => {
-                const i = rest.shift();
+                const i = queue.next(wanted, target, direction);
                 if (i === undefined || disposed) return;
                 const im = images[i];
                 // low priority: the pictures of the page itself (sections below) are served first

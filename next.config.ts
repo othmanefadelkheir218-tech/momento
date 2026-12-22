@@ -16,6 +16,18 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Home hero frames: the browser keeps them for a year and never asks the server again. Without this,
+  // Vercel serves /public files with "max-age=0": every visit (and every new deploy) re-checked all the
+  // frames, and the hero skipped the ones not back yet (it held a frame, then jumped).
+  // ⚠ So NEVER replace frames in an existing folder: put a new video in a new folder (hero-frames-v4…),
+  // as with v1 / v3 (heroFrames/index.ts).
+  async headers() {
+    const year = [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }];
+    return [
+      { source: "/hero-frames/:file*", headers: year },
+      { source: "/hero-frames-v3/:file*", headers: year },
+    ];
+  },
   // Old page addresses → the new ones (the pages were renamed). Temporary (307) during the rebuild.
   async redirects() {
     const locale = ":locale(nl|fr|de|en)";

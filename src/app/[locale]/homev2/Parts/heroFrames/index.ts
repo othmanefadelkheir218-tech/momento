@@ -2,6 +2,7 @@
 //   "v3" → (live) the newest video, /public/hero-frames-v3 (v3Frames.ts)
 //   "v2" → the previous video (files deleted, see v2Frames.ts to bring them back)
 //   "v1" → the first video, /public/hero-frames (v1Frames.ts)
+// A new video always goes in a NEW folder: browsers keep the frames for a year (headers() in next.config.ts).
 // To switch, change the value below. Phones are not affected: they show one still picture
 // (MOBILE_HERO_IMAGE in hero/HomeHero.tsx).
 import { HERO_FRAMES_V1 } from "./v1Frames";
