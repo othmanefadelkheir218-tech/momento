@@ -60,7 +60,7 @@ export default function Footer() {
                         </p>
                         <p className="mt-2 flex flex-wrap items-baseline gap-x-1 text-xs text-white/60">
                             {t("createdBy")}
-                            <FooterLink href="https://zakariya-devloper-profile.vercel.app/" label="Zakariya Zouazou" external className="text-white/90" />
+                            <FooterLink href="https://www.flk-groupe.com" label="FLK Group" external className="text-white/90" />
                         </p>
                     </div>
 
